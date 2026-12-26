@@ -104,8 +104,14 @@
 | chats-page-2 | `/chats?show=no&page=2` | phone | chats-page-2-phone.png |  |
 | chats-search | `/chats?q=contact` | desktop | chats-search-desktop.png |  |
 | chats-search | `/chats?q=contact` | phone | chats-search-phone.png |  |
+| chats-selected | `/chats` | desktop | chats-selected-desktop.png |  |
+| chats-selected | `/chats` | phone | chats-selected-phone.png |  |
+| chats-selected-dark | `/chats` | desktop | chats-selected-dark-desktop.png |  |
+| chats-selected-dark | `/chats` | phone | chats-selected-dark-phone.png |  |
 | chats-kept-out | `/chats?show=out` | desktop | chats-kept-out-desktop.png |  |
 | chats-kept-out | `/chats?show=out` | phone | chats-kept-out-phone.png |  |
+| chats-kept-out-dark | `/chats?show=out` | desktop | chats-kept-out-dark-desktop.png |  |
+| chats-kept-out-dark | `/chats?show=out` | phone | chats-kept-out-dark-phone.png |  |
 | chats-left-out | `/chats?show=left` | desktop | chats-left-out-desktop.png |  |
 | chats-left-out | `/chats?show=left` | phone | chats-left-out-phone.png |  |
 | chats-changed | `/chats?done=no&at=c1` | desktop | chats-changed-desktop.png |  |
@@ -116,6 +122,8 @@
 | chat | `/chats/1` | phone | chat-phone.png |  |
 | chat-dark | `/chats/1` | desktop | chat-dark-desktop.png |  |
 | chat-dark | `/chats/1` | phone | chat-dark-phone.png |  |
+| chat-kept-out | `/chats/1` | desktop | chat-kept-out-desktop.png |  |
+| chat-kept-out | `/chats/1` | phone | chat-kept-out-phone.png |  |
 | chat-delete | `/chats/1/delete` | desktop | chat-delete-desktop.png |  |
 | chat-delete | `/chats/1/delete` | phone | chat-delete-phone.png |  |
 | import-history | `/import/history` | desktop | import-history-desktop.png |  |
