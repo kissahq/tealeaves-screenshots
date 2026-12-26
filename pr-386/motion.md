@@ -25,11 +25,12 @@
 | desktop | the menu stays still | yes |
 | desktop | two presses on a link open that page | yes |
 | desktop | a second press during the fade presses nothing on the new page | yes |
-| desktop | choosing out says so on the same page, fading in | yes |
-| desktop | the choice stays, with the focus on it | yes |
-| desktop | choosing night says so on the same page, fading in | yes |
-| desktop | the choice stays, with the focus on it | yes |
-| desktop | the list stays where it was | yes |
+| desktop | a switch turned off says so on the same page, fading in | yes |
+| desktop | it stays so, with the focus on it | yes |
+| desktop | the row stays where it was | yes |
+| desktop | a switch turned on says so on the same page, fading in | yes |
+| desktop | it stays so, with the focus on it | yes |
+| desktop | the row stays where it was | yes |
 | desktop | with nothing changed, there is nothing to save | yes |
 | desktop | the settings a Yes brings and the save bar slide in | yes |
 | desktop | the bar counts the change | yes |
@@ -46,11 +47,12 @@
 | desktop, reduced motion | Saved stays | yes |
 | desktop, reduced motion | one page replaces the other at once | yes |
 | desktop, reduced motion | two presses on a link open that page | yes |
-| desktop, reduced motion | choosing out says so on the same page | yes |
-| desktop, reduced motion | the choice stays, with the focus on it | yes |
-| desktop, reduced motion | choosing night says so on the same page | yes |
-| desktop, reduced motion | the choice stays, with the focus on it | yes |
-| desktop, reduced motion | the list stays where it was | yes |
+| desktop, reduced motion | a switch turned off says so on the same page | yes |
+| desktop, reduced motion | it stays so, with the focus on it | yes |
+| desktop, reduced motion | the row stays where it was | yes |
+| desktop, reduced motion | a switch turned on says so on the same page | yes |
+| desktop, reduced motion | it stays so, with the focus on it | yes |
+| desktop, reduced motion | the row stays where it was | yes |
 | desktop, reduced motion | with nothing changed, there is nothing to save | yes |
 | desktop, reduced motion | the settings a Yes brings and the save bar show at once | yes |
 | desktop, reduced motion | the bar counts the change | yes |
@@ -82,11 +84,12 @@
 | phone | the menu stays still | yes |
 | phone | two presses on a link open that page | yes |
 | phone | a second press during the fade presses nothing on the new page | yes |
-| phone | choosing out says so on the same page, fading in | yes |
-| phone | the choice stays, with the focus on it | yes |
-| phone | choosing night says so on the same page, fading in | yes |
-| phone | the choice stays, with the focus on it | yes |
-| phone | the list stays where it was | yes |
+| phone | a switch turned off says so on the same page, fading in | yes |
+| phone | it stays so, with the focus on it | yes |
+| phone | the row stays where it was | yes |
+| phone | a switch turned on says so on the same page, fading in | yes |
+| phone | it stays so, with the focus on it | yes |
+| phone | the row stays where it was | yes |
 | phone | with nothing changed, there is nothing to save | yes |
 | phone | the settings a Yes brings and the save bar slide in | yes |
 | phone | the bar counts the change | yes |
@@ -103,11 +106,12 @@
 | phone, reduced motion | Saved stays | yes |
 | phone, reduced motion | one page replaces the other at once | yes |
 | phone, reduced motion | two presses on a link open that page | yes |
-| phone, reduced motion | choosing out says so on the same page | yes |
-| phone, reduced motion | the choice stays, with the focus on it | yes |
-| phone, reduced motion | choosing night says so on the same page | yes |
-| phone, reduced motion | the choice stays, with the focus on it | yes |
-| phone, reduced motion | the list stays where it was | yes |
+| phone, reduced motion | a switch turned off says so on the same page | yes |
+| phone, reduced motion | it stays so, with the focus on it | yes |
+| phone, reduced motion | the row stays where it was | yes |
+| phone, reduced motion | a switch turned on says so on the same page | yes |
+| phone, reduced motion | it stays so, with the focus on it | yes |
+| phone, reduced motion | the row stays where it was | yes |
 | phone, reduced motion | with nothing changed, there is nothing to save | yes |
 | phone, reduced motion | the settings a Yes brings and the save bar show at once | yes |
 | phone, reduced motion | the bar counts the change | yes |
