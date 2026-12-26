@@ -171,6 +171,10 @@
 | chats-search | nothing is wider than the screen, from 320 px | yes |
 | chats-search | every table has a name | yes |
 | chats-search | Tab reaches every control, each with a ring and in view | yes |
+| chats-selected | axe finds nothing, in light and dark, on a desktop and a phone | yes |
+| chats-selected | nothing is wider than the screen, from 320 px | yes |
+| chats-selected | every table has a name | yes |
+| chats-selected | Tab reaches every control, each with a ring and in view | yes |
 | chats-kept-out | axe finds nothing, in light and dark, on a desktop and a phone | yes |
 | chats-kept-out | nothing is wider than the screen, from 320 px | yes |
 | chats-kept-out | every table has a name | yes |
@@ -191,6 +195,10 @@
 | chat | nothing is wider than the screen, from 320 px | yes |
 | chat | every table has a name | yes |
 | chat | Tab reaches every control, each with a ring and in view | yes |
+| chat-kept-out | axe finds nothing, in light and dark, on a desktop and a phone | yes |
+| chat-kept-out | nothing is wider than the screen, from 320 px | yes |
+| chat-kept-out | every table has a name | yes |
+| chat-kept-out | Tab reaches every control, each with a ring and in view | yes |
 | chat-delete | axe finds nothing, in light and dark, on a desktop and a phone | yes |
 | chat-delete | nothing is wider than the screen, from 320 px | yes |
 | chat-delete | every table has a name | yes |
