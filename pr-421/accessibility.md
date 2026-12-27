@@ -13,6 +13,12 @@
 | overview | page numbers are as wide as their list | yes |
 | overview | every table has a name | yes |
 | overview | Tab reaches every control, each with a ring and in view | yes |
+| overview-nothing-open | axe finds nothing, in light and dark, on a desktop and a phone | yes |
+| overview-nothing-open | nothing is wider than the screen, from 320 px | yes |
+| overview-nothing-open | nor with a font a tenth wider | yes |
+| overview-nothing-open | page numbers are as wide as their list | yes |
+| overview-nothing-open | every table has a name | yes |
+| overview-nothing-open | Tab reaches every control, each with a ring and in view | yes |
 | overview-jobs-waiting | axe finds nothing, in light and dark, on a desktop and a phone | yes |
 | overview-jobs-waiting | nothing is wider than the screen, from 320 px | yes |
 | overview-jobs-waiting | nor with a font a tenth wider | yes |
@@ -127,6 +133,18 @@
 | person | page numbers are as wide as their list | yes |
 | person | every table has a name | yes |
 | person | Tab reaches every control, each with a ring and in view | yes |
+| person-how-made | axe finds nothing, in light and dark, on a desktop and a phone | yes |
+| person-how-made | nothing is wider than the screen, from 320 px | yes |
+| person-how-made | nor with a font a tenth wider | yes |
+| person-how-made | page numbers are as wide as their list | yes |
+| person-how-made | every table has a name | yes |
+| person-how-made | Tab reaches every control, each with a ring and in view | yes |
+| you-how-made | axe finds nothing, in light and dark, on a desktop and a phone | yes |
+| you-how-made | nothing is wider than the screen, from 320 px | yes |
+| you-how-made | nor with a font a tenth wider | yes |
+| you-how-made | page numbers are as wide as their list | yes |
+| you-how-made | every table has a name | yes |
+| you-how-made | Tab reaches every control, each with a ring and in view | yes |
 | person-long-names | axe finds nothing, in light and dark, on a desktop and a phone | yes |
 | person-long-names | nothing is wider than the screen, from 320 px | yes |
 | person-long-names | nor with a font a tenth wider | yes |
@@ -631,24 +649,42 @@
 | settings-sharing-yes | page numbers are as wide as their list | yes |
 | settings-sharing-yes | every table has a name | yes |
 | settings-sharing-yes | Tab reaches every control, each with a ring and in view | yes |
+| settings-models | axe finds nothing, in light and dark, on a desktop and a phone | yes |
+| settings-models | nothing is wider than the screen, from 320 px | yes |
+| settings-models | nor with a font a tenth wider | yes |
+| settings-models | page numbers are as wide as their list | yes |
+| settings-models | every table has a name | yes |
+| settings-models | Tab reaches every control, each with a ring and in view | yes |
+| settings-models-wrong | axe finds nothing, in light and dark, on a desktop and a phone | yes |
+| settings-models-wrong | nothing is wider than the screen, from 320 px | yes |
+| settings-models-wrong | nor with a font a tenth wider | yes |
+| settings-models-wrong | page numbers are as wide as their list | yes |
+| settings-models-wrong | every table has a name | yes |
+| settings-models-wrong | Tab reaches every control, each with a ring and in view | yes |
+| settings-models-new | axe finds nothing, in light and dark, on a desktop and a phone | yes |
+| settings-models-new | nothing is wider than the screen, from 320 px | yes |
+| settings-models-new | nor with a font a tenth wider | yes |
+| settings-models-new | page numbers are as wide as their list | yes |
+| settings-models-new | every table has a name | yes |
+| settings-models-new | Tab reaches every control, each with a ring and in view | yes |
+| settings-models-word-list | axe finds nothing, in light and dark, on a desktop and a phone | yes |
+| settings-models-word-list | nothing is wider than the screen, from 320 px | yes |
+| settings-models-word-list | nor with a font a tenth wider | yes |
+| settings-models-word-list | page numbers are as wide as their list | yes |
+| settings-models-word-list | every table has a name | yes |
+| settings-models-word-list | Tab reaches every control, each with a ring and in view | yes |
 | settings-server | axe finds nothing, in light and dark, on a desktop and a phone | yes |
 | settings-server | nothing is wider than the screen, from 320 px | yes |
 | settings-server | nor with a font a tenth wider | yes |
 | settings-server | page numbers are as wide as their list | yes |
 | settings-server | every table has a name | yes |
 | settings-server | Tab reaches every control, each with a ring and in view | yes |
-| settings-server-outside | axe finds nothing, in light and dark, on a desktop and a phone | yes |
-| settings-server-outside | nothing is wider than the screen, from 320 px | yes |
-| settings-server-outside | nor with a font a tenth wider | yes |
-| settings-server-outside | page numbers are as wide as their list | yes |
-| settings-server-outside | every table has a name | yes |
-| settings-server-outside | Tab reaches every control, each with a ring and in view | yes |
-| settings-server-embedding-outside | axe finds nothing, in light and dark, on a desktop and a phone | yes |
-| settings-server-embedding-outside | nothing is wider than the screen, from 320 px | yes |
-| settings-server-embedding-outside | nor with a font a tenth wider | yes |
-| settings-server-embedding-outside | page numbers are as wide as their list | yes |
-| settings-server-embedding-outside | every table has a name | yes |
-| settings-server-embedding-outside | Tab reaches every control, each with a ring and in view | yes |
+| settings-models-outside | axe finds nothing, in light and dark, on a desktop and a phone | yes |
+| settings-models-outside | nothing is wider than the screen, from 320 px | yes |
+| settings-models-outside | nor with a font a tenth wider | yes |
+| settings-models-outside | page numbers are as wide as their list | yes |
+| settings-models-outside | every table has a name | yes |
+| settings-models-outside | Tab reaches every control, each with a ring and in view | yes |
 | settings-analysis-env | axe finds nothing, in light and dark, on a desktop and a phone | yes |
 | settings-analysis-env | nothing is wider than the screen, from 320 px | yes |
 | settings-analysis-env | nor with a font a tenth wider | yes |
