@@ -382,6 +382,26 @@
 | settings-importing | nor with a font a tenth wider | yes |
 | settings-importing | every table has a name | yes |
 | settings-importing | Tab reaches every control, each with a ring and in view | yes |
+| settings-schedules | axe finds nothing, in light and dark, on a desktop and a phone | yes |
+| settings-schedules | nothing is wider than the screen, from 320 px | yes |
+| settings-schedules | nor with a font a tenth wider | yes |
+| settings-schedules | every table has a name | yes |
+| settings-schedules | Tab reaches every control, each with a ring and in view | yes |
+| settings-schedules-hours | axe finds nothing, in light and dark, on a desktop and a phone | yes |
+| settings-schedules-hours | nothing is wider than the screen, from 320 px | yes |
+| settings-schedules-hours | nor with a font a tenth wider | yes |
+| settings-schedules-hours | every table has a name | yes |
+| settings-schedules-hours | Tab reaches every control, each with a ring and in view | yes |
+| settings-schedules-zones | axe finds nothing, in light and dark, on a desktop and a phone | yes |
+| settings-schedules-zones | nothing is wider than the screen, from 320 px | yes |
+| settings-schedules-zones | nor with a font a tenth wider | yes |
+| settings-schedules-zones | every table has a name | yes |
+| settings-schedules-zones | Tab reaches every control, each with a ring and in view | yes |
+| settings-schedules-waiting | axe finds nothing, in light and dark, on a desktop and a phone | yes |
+| settings-schedules-waiting | nothing is wider than the screen, from 320 px | yes |
+| settings-schedules-waiting | nor with a font a tenth wider | yes |
+| settings-schedules-waiting | every table has a name | yes |
+| settings-schedules-waiting | Tab reaches every control, each with a ring and in view | yes |
 | settings-analysis | axe finds nothing, in light and dark, on a desktop and a phone | yes |
 | settings-analysis | nothing is wider than the screen, from 320 px | yes |
 | settings-analysis | nor with a font a tenth wider | yes |
