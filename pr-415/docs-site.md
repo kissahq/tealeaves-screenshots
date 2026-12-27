@@ -1,4 +1,4 @@
 # The docs website
 
-35 pages, at 2 widths, in light and dark.
+36 pages, at 2 widths, in light and dark.
 Nothing asks another site for anything, and every page fits its screen.
