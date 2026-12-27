@@ -57,6 +57,11 @@
 | status-embedding-outside | nor with a font a tenth wider | yes |
 | status-embedding-outside | every table has a name | yes |
 | status-embedding-outside | Tab reaches every control, each with a ring and in view | yes |
+| status-names-unchecked | axe finds nothing, in light and dark, on a desktop and a phone | yes |
+| status-names-unchecked | nothing is wider than the screen, from 320 px | yes |
+| status-names-unchecked | nor with a font a tenth wider | yes |
+| status-names-unchecked | every table has a name | yes |
+| status-names-unchecked | Tab reaches every control, each with a ring and in view | yes |
 | people | axe finds nothing, in light and dark, on a desktop and a phone | yes |
 | people | nothing is wider than the screen, from 320 px | yes |
 | people | nor with a font a tenth wider | yes |
@@ -232,6 +237,11 @@
 | ask-waiting-gpu-held | nor with a font a tenth wider | yes |
 | ask-waiting-gpu-held | every table has a name | yes |
 | ask-waiting-gpu-held | Tab reaches every control, each with a ring and in view | yes |
+| ask-waiting-names-unchecked | axe finds nothing, in light and dark, on a desktop and a phone | yes |
+| ask-waiting-names-unchecked | nothing is wider than the screen, from 320 px | yes |
+| ask-waiting-names-unchecked | nor with a font a tenth wider | yes |
+| ask-waiting-names-unchecked | every table has a name | yes |
+| ask-waiting-names-unchecked | Tab reaches every control, each with a ring and in view | yes |
 | ask-all | axe finds nothing, in light and dark, on a desktop and a phone | yes |
 | ask-all | nothing is wider than the screen, from 320 px | yes |
 | ask-all | nor with a font a tenth wider | yes |
@@ -392,6 +402,11 @@
 | requests-checks | nor with a font a tenth wider | yes |
 | requests-checks | every table has a name | yes |
 | requests-checks | Tab reaches every control, each with a ring and in view | yes |
+| requests-checks-outside | axe finds nothing, in light and dark, on a desktop and a phone | yes |
+| requests-checks-outside | nothing is wider than the screen, from 320 px | yes |
+| requests-checks-outside | nor with a font a tenth wider | yes |
+| requests-checks-outside | every table has a name | yes |
+| requests-checks-outside | Tab reaches every control, each with a ring and in view | yes |
 | requests-checks-text | axe finds nothing, in light and dark, on a desktop and a phone | yes |
 | requests-checks-text | nothing is wider than the screen, from 320 px | yes |
 | requests-checks-text | nor with a font a tenth wider | yes |
