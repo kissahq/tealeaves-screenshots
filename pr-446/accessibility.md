@@ -67,6 +67,11 @@
 | people-done | nor with a font a tenth wider | yes |
 | people-done | every table has a name | yes |
 | people-done | Tab reaches every control, each with a ring and in view | yes |
+| people-figures-left | axe finds nothing, in light and dark, on a desktop and a phone | yes |
+| people-figures-left | nothing is wider than the screen, from 320 px | yes |
+| people-figures-left | nor with a font a tenth wider | yes |
+| people-figures-left | every table has a name | yes |
+| people-figures-left | Tab reaches every control, each with a ring and in view | yes |
 | people-merge | axe finds nothing, in light and dark, on a desktop and a phone | yes |
 | people-merge | nothing is wider than the screen, from 320 px | yes |
 | people-merge | nor with a font a tenth wider | yes |

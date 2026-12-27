@@ -30,6 +30,8 @@
 | people-tracked-selected | `/people?tracked=all#tracked` | phone | people-tracked-selected-phone.png |  |
 | people-done | `/people?done=track&ids=2.3#done` | desktop | people-done-desktop.png |  |
 | people-done | `/people?done=track&ids=2.3#done` | phone | people-done-phone.png |  |
+| people-figures-left | `/people?msg=Forgotten.+212+messages+and+everything+made+from+them+are+deleted%2C+and+later+imports+leave+this+person+out.+Still+there%3A+their+figures+for+the+Grafana+dashboards%2C+because+http%3A%2F%2F192.168.1.10%3A8428+didn%27t+answer+or+refused.+If+you+still+have+that+VictoriaMetrics%2C+delete+the+series+%7Bjob%3D~%22tealeaves_.%2A%22%2Cperson%3D%22p017%22%7D+in+it%2C+as+the+dashboards+guide+shows.` | desktop | people-figures-left-desktop.png |  |
+| people-figures-left | `/people?msg=Forgotten.+212+messages+and+everything+made+from+them+are+deleted%2C+and+later+imports+leave+this+person+out.+Still+there%3A+their+figures+for+the+Grafana+dashboards%2C+because+http%3A%2F%2F192.168.1.10%3A8428+didn%27t+answer+or+refused.+If+you+still+have+that+VictoriaMetrics%2C+delete+the+series+%7Bjob%3D~%22tealeaves_.%2A%22%2Cperson%3D%22p017%22%7D+in+it%2C+as+the+dashboards+guide+shows.` | phone | people-figures-left-phone.png |  |
 | people-merge | `/people/merge?id=2&id=3&id=4` | desktop | people-merge-desktop.png |  |
 | people-merge | `/people/merge?id=2&id=3&id=4` | phone | people-merge-phone.png |  |
 | person | `/people/2` | desktop | person-desktop.png |  |
