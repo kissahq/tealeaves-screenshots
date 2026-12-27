@@ -32,6 +32,16 @@
 | status-backup-failed | nor with a font a tenth wider | yes |
 | status-backup-failed | every table has a name | yes |
 | status-backup-failed | Tab reaches every control, each with a ring and in view | yes |
+| recovery | axe finds nothing, in light and dark, on a desktop and a phone | yes |
+| recovery | nothing is wider than the screen, from 320 px | yes |
+| recovery | nor with a font a tenth wider | yes |
+| recovery | every table has a name | yes |
+| recovery | Tab reaches every control, each with a ring and in view | yes |
+| recovery-s3-old-try | axe finds nothing, in light and dark, on a desktop and a phone | yes |
+| recovery-s3-old-try | nothing is wider than the screen, from 320 px | yes |
+| recovery-s3-old-try | nor with a font a tenth wider | yes |
+| recovery-s3-old-try | every table has a name | yes |
+| recovery-s3-old-try | Tab reaches every control, each with a ring and in view | yes |
 | status-gpu-held | axe finds nothing, in light and dark, on a desktop and a phone | yes |
 | status-gpu-held | nothing is wider than the screen, from 320 px | yes |
 | status-gpu-held | nor with a font a tenth wider | yes |

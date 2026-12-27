@@ -12,6 +12,10 @@
 | menu-open | `/people` | phone | menu-open-phone.png |  |
 | status-backup-failed | `/status` | desktop | status-backup-failed-desktop.png |  |
 | status-backup-failed | `/status` | phone | status-backup-failed-phone.png |  |
+| recovery | `/status/recovery` | desktop | recovery-desktop.png |  |
+| recovery | `/status/recovery` | phone | recovery-phone.png |  |
+| recovery-s3-old-try | `/status/recovery` | desktop | recovery-s3-old-try-desktop.png |  |
+| recovery-s3-old-try | `/status/recovery` | phone | recovery-s3-old-try-phone.png |  |
 | status-gpu-held | `/status` | desktop | status-gpu-held-desktop.png |  |
 | status-gpu-held | `/status` | phone | status-gpu-held-phone.png |  |
 | people | `/people` | desktop | people-desktop.png |  |
