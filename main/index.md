@@ -210,8 +210,10 @@
 | requests-over-budget | `/requests` | phone | requests-over-budget-phone.png |  |
 | requests-preview | `/requests/waiting/7` | desktop | requests-preview-desktop.png |  |
 | requests-preview | `/requests/waiting/7` | phone | requests-preview-phone.png |  |
-| requests-preview-dark | `/requests/waiting/10` | desktop | requests-preview-dark-desktop.png |  |
-| requests-preview-dark | `/requests/waiting/10` | phone | requests-preview-dark-phone.png |  |
+| requests-preview-conversation | `/requests/waiting/11` | desktop | requests-preview-conversation-desktop.png |  |
+| requests-preview-conversation | `/requests/waiting/11` | phone | requests-preview-conversation-phone.png |  |
+| requests-preview-dark | `/requests/waiting/13` | desktop | requests-preview-dark-desktop.png |  |
+| requests-preview-dark | `/requests/waiting/13` | phone | requests-preview-dark-phone.png |  |
 | requests-sent | `/requests/sent` | desktop | requests-sent-desktop.png |  |
 | requests-sent | `/requests/sent` | phone | requests-sent-phone.png |  |
 | requests-sent-dark | `/requests/sent` | desktop | requests-sent-dark-desktop.png |  |

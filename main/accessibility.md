@@ -437,6 +437,11 @@
 | requests-preview | nor with a font a tenth wider | yes |
 | requests-preview | every table has a name | yes |
 | requests-preview | Tab reaches every control, each with a ring and in view | yes |
+| requests-preview-conversation | axe finds nothing, in light and dark, on a desktop and a phone | yes |
+| requests-preview-conversation | nothing is wider than the screen, from 320 px | yes |
+| requests-preview-conversation | nor with a font a tenth wider | yes |
+| requests-preview-conversation | every table has a name | yes |
+| requests-preview-conversation | Tab reaches every control, each with a ring and in view | yes |
 | requests-sent | axe finds nothing, in light and dark, on a desktop and a phone | yes |
 | requests-sent | nothing is wider than the screen, from 320 px | yes |
 | requests-sent | nor with a font a tenth wider | yes |
