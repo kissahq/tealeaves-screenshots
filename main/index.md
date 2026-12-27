@@ -18,6 +18,8 @@
 | recovery-s3-old-try | `/status/recovery` | phone | recovery-s3-old-try-phone.png |  |
 | status-gpu-held | `/status` | desktop | status-gpu-held-desktop.png |  |
 | status-gpu-held | `/status` | phone | status-gpu-held-phone.png |  |
+| status-embedding-outside | `/status` | desktop | status-embedding-outside-desktop.png |  |
+| status-embedding-outside | `/status` | phone | status-embedding-outside-phone.png |  |
 | people | `/people` | desktop | people-desktop.png |  |
 | people | `/people` | phone | people-phone.png |  |
 | people-tracked-all | `/people?tracked=all#tracked` | desktop | people-tracked-all-desktop.png |  |
@@ -88,6 +90,8 @@
 | ask-answered-outdated | `/ask/3` | phone | ask-answered-outdated-phone.png |  |
 | ask-kept-out | `/ask` | desktop | ask-kept-out-desktop.png |  |
 | ask-kept-out | `/ask` | phone | ask-kept-out-phone.png |  |
+| ask-embedding-outside | `/ask` | desktop | ask-embedding-outside-desktop.png |  |
+| ask-embedding-outside | `/ask` | phone | ask-embedding-outside-phone.png |  |
 | ask-refused | `/ask` | desktop | ask-refused-desktop.png |  |
 | ask-refused | `/ask` | phone | ask-refused-phone.png |  |
 | ask-waiting | `/ask/2` | desktop | ask-waiting-desktop.png |  |
@@ -210,6 +214,8 @@
 | settings-server-dark | `/settings/server` | phone | settings-server-dark-phone.png |  |
 | settings-server-outside | `/settings/server` | desktop | settings-server-outside-desktop.png |  |
 | settings-server-outside | `/settings/server` | phone | settings-server-outside-phone.png |  |
+| settings-server-embedding-outside | `/settings/server` | desktop | settings-server-embedding-outside-desktop.png |  |
+| settings-server-embedding-outside | `/settings/server` | phone | settings-server-embedding-outside-phone.png |  |
 | settings-analysis-env | `/settings/analysis` | desktop | settings-analysis-env-desktop.png |  |
 | settings-analysis-env | `/settings/analysis` | phone | settings-analysis-env-phone.png |  |
 | settings-importing-env | `/settings/importing` | desktop | settings-importing-env-desktop.png |  |
