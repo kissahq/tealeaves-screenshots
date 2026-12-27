@@ -64,8 +64,8 @@
 | conversation-gone | `/conversations/999999` | phone | conversation-gone-phone.png |  |
 | you-follow-ups-read-in-part | `/you/follow-ups` | desktop | you-follow-ups-read-in-part-desktop.png |  |
 | you-follow-ups-read-in-part | `/you/follow-ups` | phone | you-follow-ups-read-in-part-phone.png |  |
-| conversation-read-in-part | `/conversations/127` | desktop | conversation-read-in-part-desktop.png |  |
-| conversation-read-in-part | `/conversations/127` | phone | conversation-read-in-part-phone.png |  |
+| conversation-read-in-part | `/conversations/130` | desktop | conversation-read-in-part-desktop.png |  |
+| conversation-read-in-part | `/conversations/130` | phone | conversation-read-in-part-phone.png |  |
 | ask-read-in-part | `/ask/1` | desktop | ask-read-in-part-desktop.png |  |
 | ask-read-in-part | `/ask/1` | phone | ask-read-in-part-phone.png |  |
 | person-merge | `/people/2/merge` | desktop | person-merge-desktop.png |  |
@@ -98,8 +98,8 @@
 | ask-waiting-gpu-held | `/ask/2` | phone | ask-waiting-gpu-held-phone.png |  |
 | ask-all | `/ask/all` | desktop | ask-all-desktop.png |  |
 | ask-all | `/ask/all` | phone | ask-all-phone.png |  |
-| conversation | `/conversations/127` | desktop | conversation-desktop.png |  |
-| conversation | `/conversations/127` | phone | conversation-phone.png |  |
+| conversation | `/conversations/130` | desktop | conversation-desktop.png |  |
+| conversation | `/conversations/130` | phone | conversation-phone.png |  |
 | chats | `/chats` | desktop | chats-desktop.png |  |
 | chats | `/chats` | phone | chats-phone.png |  |
 | chats-dark | `/chats` | desktop | chats-dark-desktop.png |  |
