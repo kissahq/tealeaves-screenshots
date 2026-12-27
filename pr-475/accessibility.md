@@ -32,6 +32,11 @@
 | status-backup-failed | nor with a font a tenth wider | yes |
 | status-backup-failed | every table has a name | yes |
 | status-backup-failed | Tab reaches every control, each with a ring and in view | yes |
+| status-backup-no-weekly | axe finds nothing, in light and dark, on a desktop and a phone | yes |
+| status-backup-no-weekly | nothing is wider than the screen, from 320 px | yes |
+| status-backup-no-weekly | nor with a font a tenth wider | yes |
+| status-backup-no-weekly | every table has a name | yes |
+| status-backup-no-weekly | Tab reaches every control, each with a ring and in view | yes |
 | recovery | axe finds nothing, in light and dark, on a desktop and a phone | yes |
 | recovery | nothing is wider than the screen, from 320 px | yes |
 | recovery | nor with a font a tenth wider | yes |
@@ -187,6 +192,16 @@
 | ask-kept-out | nor with a font a tenth wider | yes |
 | ask-kept-out | every table has a name | yes |
 | ask-kept-out | Tab reaches every control, each with a ring and in view | yes |
+| ask-indexing-again | axe finds nothing, in light and dark, on a desktop and a phone | yes |
+| ask-indexing-again | nothing is wider than the screen, from 320 px | yes |
+| ask-indexing-again | nor with a font a tenth wider | yes |
+| ask-indexing-again | every table has a name | yes |
+| ask-indexing-again | Tab reaches every control, each with a ring and in view | yes |
+| ask-answered-indexing-again | axe finds nothing, in light and dark, on a desktop and a phone | yes |
+| ask-answered-indexing-again | nothing is wider than the screen, from 320 px | yes |
+| ask-answered-indexing-again | nor with a font a tenth wider | yes |
+| ask-answered-indexing-again | every table has a name | yes |
+| ask-answered-indexing-again | Tab reaches every control, each with a ring and in view | yes |
 | ask-embedding-outside | axe finds nothing, in light and dark, on a desktop and a phone | yes |
 | ask-embedding-outside | nothing is wider than the screen, from 320 px | yes |
 | ask-embedding-outside | nor with a font a tenth wider | yes |
@@ -292,6 +307,11 @@
 | chat-delete | nor with a font a tenth wider | yes |
 | chat-delete | every table has a name | yes |
 | chat-delete | Tab reaches every control, each with a ring and in view | yes |
+| person-forget | axe finds nothing, in light and dark, on a desktop and a phone | yes |
+| person-forget | nothing is wider than the screen, from 320 px | yes |
+| person-forget | nor with a font a tenth wider | yes |
+| person-forget | every table has a name | yes |
+| person-forget | Tab reaches every control, each with a ring and in view | yes |
 | import-history | axe finds nothing, in light and dark, on a desktop and a phone | yes |
 | import-history | nothing is wider than the screen, from 320 px | yes |
 | import-history | nor with a font a tenth wider | yes |

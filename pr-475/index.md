@@ -12,6 +12,8 @@
 | menu-open | `/people` | phone | menu-open-phone.png |  |
 | status-backup-failed | `/status` | desktop | status-backup-failed-desktop.png |  |
 | status-backup-failed | `/status` | phone | status-backup-failed-phone.png |  |
+| status-backup-no-weekly | `/status` | desktop | status-backup-no-weekly-desktop.png |  |
+| status-backup-no-weekly | `/status` | phone | status-backup-no-weekly-phone.png |  |
 | recovery | `/status/recovery` | desktop | recovery-desktop.png |  |
 | recovery | `/status/recovery` | phone | recovery-phone.png |  |
 | recovery-s3-old-try | `/status/recovery` | desktop | recovery-s3-old-try-desktop.png |  |
@@ -90,6 +92,10 @@
 | ask-answered-outdated | `/ask/3` | phone | ask-answered-outdated-phone.png |  |
 | ask-kept-out | `/ask` | desktop | ask-kept-out-desktop.png |  |
 | ask-kept-out | `/ask` | phone | ask-kept-out-phone.png |  |
+| ask-indexing-again | `/ask` | desktop | ask-indexing-again-desktop.png |  |
+| ask-indexing-again | `/ask` | phone | ask-indexing-again-phone.png |  |
+| ask-answered-indexing-again | `/ask/1` | desktop | ask-answered-indexing-again-desktop.png |  |
+| ask-answered-indexing-again | `/ask/1` | phone | ask-answered-indexing-again-phone.png |  |
 | ask-embedding-outside | `/ask` | desktop | ask-embedding-outside-desktop.png |  |
 | ask-embedding-outside | `/ask` | phone | ask-embedding-outside-phone.png |  |
 | ask-refused | `/ask` | desktop | ask-refused-desktop.png |  |
@@ -140,6 +146,8 @@
 | chat-kept-out | `/chats/1` | phone | chat-kept-out-phone.png |  |
 | chat-delete | `/chats/1/delete` | desktop | chat-delete-desktop.png |  |
 | chat-delete | `/chats/1/delete` | phone | chat-delete-phone.png |  |
+| person-forget | `/people/2` | desktop | person-forget-desktop.png |  |
+| person-forget | `/people/2` | phone | person-forget-phone.png |  |
 | import-history | `/import/history` | desktop | import-history-desktop.png |  |
 | import-history | `/import/history` | phone | import-history-phone.png |  |
 | import | `/import` | desktop | import-desktop.png |  |
