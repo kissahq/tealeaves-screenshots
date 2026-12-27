@@ -127,6 +127,26 @@
 | you-follow-ups | nor with a font a tenth wider | yes |
 | you-follow-ups | every table has a name | yes |
 | you-follow-ups | Tab reaches every control, each with a ring and in view | yes |
+| you-follow-ups-kept | axe finds nothing, in light and dark, on a desktop and a phone | yes |
+| you-follow-ups-kept | nothing is wider than the screen, from 320 px | yes |
+| you-follow-ups-kept | nor with a font a tenth wider | yes |
+| you-follow-ups-kept | every table has a name | yes |
+| you-follow-ups-kept | Tab reaches every control, each with a ring and in view | yes |
+| you-follow-ups-snoozed | axe finds nothing, in light and dark, on a desktop and a phone | yes |
+| you-follow-ups-snoozed | nothing is wider than the screen, from 320 px | yes |
+| you-follow-ups-snoozed | nor with a font a tenth wider | yes |
+| you-follow-ups-snoozed | every table has a name | yes |
+| you-follow-ups-snoozed | Tab reaches every control, each with a ring and in view | yes |
+| you-follow-ups-closed | axe finds nothing, in light and dark, on a desktop and a phone | yes |
+| you-follow-ups-closed | nothing is wider than the screen, from 320 px | yes |
+| you-follow-ups-closed | nor with a font a tenth wider | yes |
+| you-follow-ups-closed | every table has a name | yes |
+| you-follow-ups-closed | Tab reaches every control, each with a ring and in view | yes |
+| follow-up-new | axe finds nothing, in light and dark, on a desktop and a phone | yes |
+| follow-up-new | nothing is wider than the screen, from 320 px | yes |
+| follow-up-new | nor with a font a tenth wider | yes |
+| follow-up-new | every table has a name | yes |
+| follow-up-new | Tab reaches every control, each with a ring and in view | yes |
 | you-style | axe finds nothing, in light and dark, on a desktop and a phone | yes |
 | you-style | nothing is wider than the screen, from 320 px | yes |
 | you-style | nor with a font a tenth wider | yes |
@@ -312,6 +332,11 @@
 | chat | nor with a font a tenth wider | yes |
 | chat | every table has a name | yes |
 | chat | Tab reaches every control, each with a ring and in view | yes |
+| chat-older | axe finds nothing, in light and dark, on a desktop and a phone | yes |
+| chat-older | nothing is wider than the screen, from 320 px | yes |
+| chat-older | nor with a font a tenth wider | yes |
+| chat-older | every table has a name | yes |
+| chat-older | Tab reaches every control, each with a ring and in view | yes |
 | chat-kept-out | axe finds nothing, in light and dark, on a desktop and a phone | yes |
 | chat-kept-out | nothing is wider than the screen, from 320 px | yes |
 | chat-kept-out | nor with a font a tenth wider | yes |
@@ -417,6 +442,11 @@
 | requests-preview | nor with a font a tenth wider | yes |
 | requests-preview | every table has a name | yes |
 | requests-preview | Tab reaches every control, each with a ring and in view | yes |
+| requests-preview-conversation | axe finds nothing, in light and dark, on a desktop and a phone | yes |
+| requests-preview-conversation | nothing is wider than the screen, from 320 px | yes |
+| requests-preview-conversation | nor with a font a tenth wider | yes |
+| requests-preview-conversation | every table has a name | yes |
+| requests-preview-conversation | Tab reaches every control, each with a ring and in view | yes |
 | requests-sent | axe finds nothing, in light and dark, on a desktop and a phone | yes |
 | requests-sent | nothing is wider than the screen, from 320 px | yes |
 | requests-sent | nor with a font a tenth wider | yes |
