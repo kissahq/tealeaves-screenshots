@@ -305,7 +305,7 @@
 | apps-calls-dark | `/apps/calls` | desktop | apps-calls-dark-desktop.png |  |
 | apps-calls-dark | `/apps/calls` | phone | apps-calls-dark-phone.png |  |
 | runs | `/runs` | desktop | runs-desktop.png |  |
-| runs | `/runs` | phone | runs-phone.png | yes |
+| runs | `/runs` | phone | runs-phone.png |  |
 | run | `/runs/1` | desktop | run-desktop.png |  |
 | run | `/runs/1` | phone | run-phone.png |  |
 | run-checked | `/runs/2` | desktop | run-checked-desktop.png |  |
