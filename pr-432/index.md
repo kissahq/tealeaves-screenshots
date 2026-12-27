@@ -196,6 +196,8 @@
 | settings-schedules-hours | `/settings/schedules` | phone | settings-schedules-hours-phone.png |  |
 | settings-schedules-zones | `/settings/schedules` | desktop | settings-schedules-zones-desktop.png |  |
 | settings-schedules-zones | `/settings/schedules` | phone | settings-schedules-zones-phone.png |  |
+| settings-schedules-waiting | `/settings/schedules` | desktop | settings-schedules-waiting-desktop.png |  |
+| settings-schedules-waiting | `/settings/schedules` | phone | settings-schedules-waiting-phone.png |  |
 | settings-schedules-zones-dark | `/settings/schedules` | desktop | settings-schedules-zones-dark-desktop.png |  |
 | settings-schedules-zones-dark | `/settings/schedules` | phone | settings-schedules-zones-dark-phone.png |  |
 | settings-analysis | `/settings/analysis` | desktop | settings-analysis-desktop.png |  |

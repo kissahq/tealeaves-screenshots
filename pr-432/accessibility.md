@@ -377,6 +377,11 @@
 | settings-schedules-zones | nor with a font a tenth wider | yes |
 | settings-schedules-zones | every table has a name | yes |
 | settings-schedules-zones | Tab reaches every control, each with a ring and in view | yes |
+| settings-schedules-waiting | axe finds nothing, in light and dark, on a desktop and a phone | yes |
+| settings-schedules-waiting | nothing is wider than the screen, from 320 px | yes |
+| settings-schedules-waiting | nor with a font a tenth wider | yes |
+| settings-schedules-waiting | every table has a name | yes |
+| settings-schedules-waiting | Tab reaches every control, each with a ring and in view | yes |
 | settings-analysis | axe finds nothing, in light and dark, on a desktop and a phone | yes |
 | settings-analysis | nothing is wider than the screen, from 320 px | yes |
 | settings-analysis | nor with a font a tenth wider | yes |
