@@ -12,6 +12,8 @@
 | menu-open | `/people` | phone | menu-open-phone.png |  |
 | status-backup-failed | `/status` | desktop | status-backup-failed-desktop.png |  |
 | status-backup-failed | `/status` | phone | status-backup-failed-phone.png |  |
+| status-backup-no-weekly | `/status` | desktop | status-backup-no-weekly-desktop.png |  |
+| status-backup-no-weekly | `/status` | phone | status-backup-no-weekly-phone.png |  |
 | recovery | `/status/recovery` | desktop | recovery-desktop.png |  |
 | recovery | `/status/recovery` | phone | recovery-phone.png |  |
 | recovery-s3-old-try | `/status/recovery` | desktop | recovery-s3-old-try-desktop.png |  |
