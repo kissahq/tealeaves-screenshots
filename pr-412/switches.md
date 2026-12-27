@@ -60,7 +60,7 @@
 | phone | and nothing is selected any more | yes |
 | phone | a chat kept out shows that in place of its switch | yes |
 | phone | Include again brings the switch back, with the focus on it | yes |
-| phone | and the row is still selected | **no**: `None` |
+| phone | and the row is still selected | yes |
 | phone | a chat's own page has the switch too, off at one press | yes |
 | phone | a chat's own page has the switch too, on at one press | yes |
 | phone | Keep out is there, and takes the switch away | yes |
