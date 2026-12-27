@@ -18,6 +18,8 @@
 | recovery-s3-old-try | `/status/recovery` | phone | recovery-s3-old-try-phone.png |  |
 | status-gpu-held | `/status` | desktop | status-gpu-held-desktop.png |  |
 | status-gpu-held | `/status` | phone | status-gpu-held-phone.png |  |
+| status-embedding-outside | `/status` | desktop | status-embedding-outside-desktop.png |  |
+| status-embedding-outside | `/status` | phone | status-embedding-outside-phone.png |  |
 | people | `/people` | desktop | people-desktop.png |  |
 | people | `/people` | phone | people-phone.png |  |
 | people-tracked-all | `/people?tracked=all#tracked` | desktop | people-tracked-all-desktop.png |  |
@@ -88,6 +90,8 @@
 | ask-answered-outdated | `/ask/3` | phone | ask-answered-outdated-phone.png |  |
 | ask-kept-out | `/ask` | desktop | ask-kept-out-desktop.png |  |
 | ask-kept-out | `/ask` | phone | ask-kept-out-phone.png |  |
+| ask-embedding-outside | `/ask` | desktop | ask-embedding-outside-desktop.png |  |
+| ask-embedding-outside | `/ask` | phone | ask-embedding-outside-phone.png |  |
 | ask-refused | `/ask` | desktop | ask-refused-desktop.png |  |
 | ask-refused | `/ask` | phone | ask-refused-phone.png |  |
 | ask-waiting | `/ask/2` | desktop | ask-waiting-desktop.png |  |
@@ -198,6 +202,18 @@
 | settings-importing | `/settings/importing` | phone | settings-importing-phone.png |  |
 | settings-importing-dark | `/settings/importing` | desktop | settings-importing-dark-desktop.png |  |
 | settings-importing-dark | `/settings/importing` | phone | settings-importing-dark-phone.png |  |
+| settings-schedules | `/settings/schedules` | desktop | settings-schedules-desktop.png |  |
+| settings-schedules | `/settings/schedules` | phone | settings-schedules-phone.png |  |
+| settings-schedules-dark | `/settings/schedules` | desktop | settings-schedules-dark-desktop.png |  |
+| settings-schedules-dark | `/settings/schedules` | phone | settings-schedules-dark-phone.png |  |
+| settings-schedules-hours | `/settings/schedules` | desktop | settings-schedules-hours-desktop.png |  |
+| settings-schedules-hours | `/settings/schedules` | phone | settings-schedules-hours-phone.png |  |
+| settings-schedules-zones | `/settings/schedules` | desktop | settings-schedules-zones-desktop.png |  |
+| settings-schedules-zones | `/settings/schedules` | phone | settings-schedules-zones-phone.png |  |
+| settings-schedules-waiting | `/settings/schedules` | desktop | settings-schedules-waiting-desktop.png |  |
+| settings-schedules-waiting | `/settings/schedules` | phone | settings-schedules-waiting-phone.png |  |
+| settings-schedules-zones-dark | `/settings/schedules` | desktop | settings-schedules-zones-dark-desktop.png |  |
+| settings-schedules-zones-dark | `/settings/schedules` | phone | settings-schedules-zones-dark-phone.png |  |
 | settings-analysis | `/settings/analysis` | desktop | settings-analysis-desktop.png |  |
 | settings-analysis | `/settings/analysis` | phone | settings-analysis-phone.png |  |
 | settings-analysis-dark | `/settings/analysis` | desktop | settings-analysis-dark-desktop.png |  |
@@ -216,6 +232,8 @@
 | settings-server-dark | `/settings/server` | phone | settings-server-dark-phone.png |  |
 | settings-server-outside | `/settings/server` | desktop | settings-server-outside-desktop.png |  |
 | settings-server-outside | `/settings/server` | phone | settings-server-outside-phone.png |  |
+| settings-server-embedding-outside | `/settings/server` | desktop | settings-server-embedding-outside-desktop.png |  |
+| settings-server-embedding-outside | `/settings/server` | phone | settings-server-embedding-outside-phone.png |  |
 | settings-analysis-env | `/settings/analysis` | desktop | settings-analysis-env-desktop.png |  |
 | settings-analysis-env | `/settings/analysis` | phone | settings-analysis-env-phone.png |  |
 | settings-importing-env | `/settings/importing` | desktop | settings-importing-env-desktop.png |  |
