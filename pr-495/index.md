@@ -22,6 +22,8 @@
 | status-gpu-held | `/status` | phone | status-gpu-held-phone.png |  |
 | status-embedding-outside | `/status` | desktop | status-embedding-outside-desktop.png |  |
 | status-embedding-outside | `/status` | phone | status-embedding-outside-phone.png |  |
+| status-names-unchecked | `/status` | desktop | status-names-unchecked-desktop.png |  |
+| status-names-unchecked | `/status` | phone | status-names-unchecked-phone.png |  |
 | people | `/people` | desktop | people-desktop.png |  |
 | people | `/people` | phone | people-phone.png |  |
 | people-tracked-all | `/people?tracked=all#tracked` | desktop | people-tracked-all-desktop.png |  |
@@ -108,6 +110,8 @@
 | ask-gpu-held | `/ask` | phone | ask-gpu-held-phone.png |  |
 | ask-waiting-gpu-held | `/ask/2` | desktop | ask-waiting-gpu-held-desktop.png |  |
 | ask-waiting-gpu-held | `/ask/2` | phone | ask-waiting-gpu-held-phone.png |  |
+| ask-waiting-names-unchecked | `/ask/2` | desktop | ask-waiting-names-unchecked-desktop.png |  |
+| ask-waiting-names-unchecked | `/ask/2` | phone | ask-waiting-names-unchecked-phone.png |  |
 | ask-all | `/ask/all` | desktop | ask-all-desktop.png |  |
 | ask-all | `/ask/all` | phone | ask-all-phone.png |  |
 | conversation | `/conversations/130` | desktop | conversation-desktop.png |  |
@@ -152,6 +156,18 @@
 | person-forget | `/people/2` | phone | person-forget-phone.png |  |
 | import-history | `/import/history` | desktop | import-history-desktop.png |  |
 | import-history | `/import/history` | phone | import-history-phone.png |  |
+| import-one | `/import/history/1` | desktop | import-one-desktop.png |  |
+| import-one | `/import/history/1` | phone | import-one-phone.png |  |
+| import-one-pull | `/import/history/3` | desktop | import-one-pull-desktop.png |  |
+| import-one-pull | `/import/history/3` | phone | import-one-pull-phone.png |  |
+| import-one-pull-dark | `/import/history/4` | desktop | import-one-pull-dark-desktop.png |  |
+| import-one-pull-dark | `/import/history/4` | phone | import-one-pull-dark-phone.png |  |
+| import-one-running | `/import/history/5` | desktop | import-one-running-desktop.png |  |
+| import-one-running | `/import/history/5` | phone | import-one-running-phone.png |  |
+| import-names | `/import/history/6/names` | desktop | import-names-desktop.png |  |
+| import-names | `/import/history/6/names` | phone | import-names-phone.png |  |
+| import-one-older | `/import/history/1` | desktop | import-one-older-desktop.png |  |
+| import-one-older | `/import/history/1` | phone | import-one-older-phone.png |  |
 | import | `/import` | desktop | import-desktop.png |  |
 | import | `/import` | phone | import-phone.png |  |
 | import-dark | `/import` | desktop | import-dark-desktop.png |  |
@@ -192,6 +208,8 @@
 | requests-checks | `/requests/checks` | phone | requests-checks-phone.png |  |
 | requests-checks-dark | `/requests/checks` | desktop | requests-checks-dark-desktop.png |  |
 | requests-checks-dark | `/requests/checks` | phone | requests-checks-dark-phone.png |  |
+| requests-checks-outside | `/requests/checks` | desktop | requests-checks-outside-desktop.png |  |
+| requests-checks-outside | `/requests/checks` | phone | requests-checks-outside-phone.png |  |
 | requests-checks-text | `/requests/checks?text=Lunch+with+Mei+Ling+Tan+at+noon%3F` | desktop | requests-checks-text-desktop.png |  |
 | requests-checks-text | `/requests/checks?text=Lunch+with+Mei+Ling+Tan+at+noon%3F` | phone | requests-checks-text-phone.png |  |
 | requests-names | `/requests/names` | desktop | requests-names-desktop.png |  |
