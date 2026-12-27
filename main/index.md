@@ -160,6 +160,8 @@
 | chat | `/chats/1` | phone | chat-phone.png |  |
 | chat-dark | `/chats/1` | desktop | chat-dark-desktop.png |  |
 | chat-dark | `/chats/1` | phone | chat-dark-phone.png |  |
+| chat-older | `/chats/1?page=2` | desktop | chat-older-desktop.png |  |
+| chat-older | `/chats/1?page=2` | phone | chat-older-phone.png |  |
 | chat-kept-out | `/chats/1` | desktop | chat-kept-out-desktop.png |  |
 | chat-kept-out | `/chats/1` | phone | chat-kept-out-phone.png |  |
 | chat-delete | `/chats/1/delete` | desktop | chat-delete-desktop.png |  |

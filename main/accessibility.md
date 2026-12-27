@@ -332,6 +332,11 @@
 | chat | nor with a font a tenth wider | yes |
 | chat | every table has a name | yes |
 | chat | Tab reaches every control, each with a ring and in view | yes |
+| chat-older | axe finds nothing, in light and dark, on a desktop and a phone | yes |
+| chat-older | nothing is wider than the screen, from 320 px | yes |
+| chat-older | nor with a font a tenth wider | yes |
+| chat-older | every table has a name | yes |
+| chat-older | Tab reaches every control, each with a ring and in view | yes |
 | chat-kept-out | axe finds nothing, in light and dark, on a desktop and a phone | yes |
 | chat-kept-out | nothing is wider than the screen, from 320 px | yes |
 | chat-kept-out | nor with a font a tenth wider | yes |
