@@ -48,6 +48,10 @@
 | person | `/people/2` | phone | person-phone.png |  |
 | person-dark | `/people/2` | desktop | person-dark-desktop.png |  |
 | person-dark | `/people/2` | phone | person-dark-phone.png |  |
+| person-how-made | `/people/2` | desktop | person-how-made-desktop.png |  |
+| person-how-made | `/people/2` | phone | person-how-made-phone.png |  |
+| you-how-made | `/you` | desktop | you-how-made-desktop.png |  |
+| you-how-made | `/you` | phone | you-how-made-phone.png |  |
 | person-long-names | `/people/2` | desktop | person-long-names-desktop.png |  |
 | person-long-names | `/people/2` | phone | person-long-names-phone.png |  |
 | people-long-names | `/people` | desktop | people-long-names-desktop.png |  |

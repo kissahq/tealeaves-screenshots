@@ -107,6 +107,16 @@
 | person | nor with a font a tenth wider | yes |
 | person | every table has a name | yes |
 | person | Tab reaches every control, each with a ring and in view | yes |
+| person-how-made | axe finds nothing, in light and dark, on a desktop and a phone | yes |
+| person-how-made | nothing is wider than the screen, from 320 px | yes |
+| person-how-made | nor with a font a tenth wider | yes |
+| person-how-made | every table has a name | yes |
+| person-how-made | Tab reaches every control, each with a ring and in view | yes |
+| you-how-made | axe finds nothing, in light and dark, on a desktop and a phone | yes |
+| you-how-made | nothing is wider than the screen, from 320 px | yes |
+| you-how-made | nor with a font a tenth wider | yes |
+| you-how-made | every table has a name | yes |
+| you-how-made | Tab reaches every control, each with a ring and in view | yes |
 | person-long-names | axe finds nothing, in light and dark, on a desktop and a phone | yes |
 | person-long-names | nothing is wider than the screen, from 320 px | yes |
 | person-long-names | nor with a font a tenth wider | yes |
