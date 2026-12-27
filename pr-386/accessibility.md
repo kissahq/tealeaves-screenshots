@@ -75,6 +75,10 @@
 | you | nothing is wider than the screen, from 320 px | yes |
 | you | every table has a name | yes |
 | you | Tab reaches every control, each with a ring and in view | yes |
+| you-follow-ups | axe finds nothing, in light and dark, on a desktop and a phone | yes |
+| you-follow-ups | nothing is wider than the screen, from 320 px | yes |
+| you-follow-ups | every table has a name | yes |
+| you-follow-ups | Tab reaches every control, each with a ring and in view | yes |
 | you-style | axe finds nothing, in light and dark, on a desktop and a phone | yes |
 | you-style | nothing is wider than the screen, from 320 px | yes |
 | you-style | every table has a name | yes |
@@ -83,10 +87,22 @@
 | person-read-in-part | nothing is wider than the screen, from 320 px | yes |
 | person-read-in-part | every table has a name | yes |
 | person-read-in-part | Tab reaches every control, each with a ring and in view | yes |
-| you-owed-read-in-part | axe finds nothing, in light and dark, on a desktop and a phone | yes |
-| you-owed-read-in-part | nothing is wider than the screen, from 320 px | yes |
-| you-owed-read-in-part | every table has a name | yes |
-| you-owed-read-in-part | Tab reaches every control, each with a ring and in view | yes |
+| person-source-gone | axe finds nothing, in light and dark, on a desktop and a phone | yes |
+| person-source-gone | nothing is wider than the screen, from 320 px | yes |
+| person-source-gone | every table has a name | yes |
+| person-source-gone | Tab reaches every control, each with a ring and in view | yes |
+| you-follow-ups-source-gone | axe finds nothing, in light and dark, on a desktop and a phone | yes |
+| you-follow-ups-source-gone | nothing is wider than the screen, from 320 px | yes |
+| you-follow-ups-source-gone | every table has a name | yes |
+| you-follow-ups-source-gone | Tab reaches every control, each with a ring and in view | yes |
+| conversation-gone | axe finds nothing, in light and dark, on a desktop and a phone | yes |
+| conversation-gone | nothing is wider than the screen, from 320 px | yes |
+| conversation-gone | every table has a name | yes |
+| conversation-gone | Tab reaches every control, each with a ring and in view | yes |
+| you-follow-ups-read-in-part | axe finds nothing, in light and dark, on a desktop and a phone | yes |
+| you-follow-ups-read-in-part | nothing is wider than the screen, from 320 px | yes |
+| you-follow-ups-read-in-part | every table has a name | yes |
+| you-follow-ups-read-in-part | Tab reaches every control, each with a ring and in view | yes |
 | conversation-read-in-part | axe finds nothing, in light and dark, on a desktop and a phone | yes |
 | conversation-read-in-part | nothing is wider than the screen, from 320 px | yes |
 | conversation-read-in-part | every table has a name | yes |
