@@ -8,6 +8,10 @@
 | overview-dark | `/` | phone | overview-dark-phone.png |  |
 | overview-nothing-open | `/` | desktop | overview-nothing-open-desktop.png |  |
 | overview-nothing-open | `/` | phone | overview-nothing-open-phone.png |  |
+| overview-setting-up | `/` | desktop | overview-setting-up-desktop.png |  |
+| overview-setting-up | `/` | phone | overview-setting-up-phone.png |  |
+| overview-setting-up-dark | `/` | desktop | overview-setting-up-dark-desktop.png |  |
+| overview-setting-up-dark | `/` | phone | overview-setting-up-dark-phone.png |  |
 | overview-jobs-waiting | `/` | desktop | overview-jobs-waiting-desktop.png |  |
 | overview-jobs-waiting | `/` | phone | overview-jobs-waiting-phone.png |  |
 | status | `/status` | desktop | status-desktop.png |  |
