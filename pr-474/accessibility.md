@@ -32,6 +32,11 @@
 | status-backup-failed | nor with a font a tenth wider | yes |
 | status-backup-failed | every table has a name | yes |
 | status-backup-failed | Tab reaches every control, each with a ring and in view | yes |
+| status-backup-no-weekly | axe finds nothing, in light and dark, on a desktop and a phone | yes |
+| status-backup-no-weekly | nothing is wider than the screen, from 320 px | yes |
+| status-backup-no-weekly | nor with a font a tenth wider | yes |
+| status-backup-no-weekly | every table has a name | yes |
+| status-backup-no-weekly | Tab reaches every control, each with a ring and in view | yes |
 | recovery | axe finds nothing, in light and dark, on a desktop and a phone | yes |
 | recovery | nothing is wider than the screen, from 320 px | yes |
 | recovery | nor with a font a tenth wider | yes |
@@ -52,6 +57,11 @@
 | status-embedding-outside | nor with a font a tenth wider | yes |
 | status-embedding-outside | every table has a name | yes |
 | status-embedding-outside | Tab reaches every control, each with a ring and in view | yes |
+| status-names-unchecked | axe finds nothing, in light and dark, on a desktop and a phone | yes |
+| status-names-unchecked | nothing is wider than the screen, from 320 px | yes |
+| status-names-unchecked | nor with a font a tenth wider | yes |
+| status-names-unchecked | every table has a name | yes |
+| status-names-unchecked | Tab reaches every control, each with a ring and in view | yes |
 | people | axe finds nothing, in light and dark, on a desktop and a phone | yes |
 | people | nothing is wider than the screen, from 320 px | yes |
 | people | nor with a font a tenth wider | yes |
@@ -82,6 +92,11 @@
 | people-done | nor with a font a tenth wider | yes |
 | people-done | every table has a name | yes |
 | people-done | Tab reaches every control, each with a ring and in view | yes |
+| people-figures-left | axe finds nothing, in light and dark, on a desktop and a phone | yes |
+| people-figures-left | nothing is wider than the screen, from 320 px | yes |
+| people-figures-left | nor with a font a tenth wider | yes |
+| people-figures-left | every table has a name | yes |
+| people-figures-left | Tab reaches every control, each with a ring and in view | yes |
 | people-merge | axe finds nothing, in light and dark, on a desktop and a phone | yes |
 | people-merge | nothing is wider than the screen, from 320 px | yes |
 | people-merge | nor with a font a tenth wider | yes |
@@ -222,6 +237,11 @@
 | ask-waiting-gpu-held | nor with a font a tenth wider | yes |
 | ask-waiting-gpu-held | every table has a name | yes |
 | ask-waiting-gpu-held | Tab reaches every control, each with a ring and in view | yes |
+| ask-waiting-names-unchecked | axe finds nothing, in light and dark, on a desktop and a phone | yes |
+| ask-waiting-names-unchecked | nothing is wider than the screen, from 320 px | yes |
+| ask-waiting-names-unchecked | nor with a font a tenth wider | yes |
+| ask-waiting-names-unchecked | every table has a name | yes |
+| ask-waiting-names-unchecked | Tab reaches every control, each with a ring and in view | yes |
 | ask-all | axe finds nothing, in light and dark, on a desktop and a phone | yes |
 | ask-all | nothing is wider than the screen, from 320 px | yes |
 | ask-all | nor with a font a tenth wider | yes |

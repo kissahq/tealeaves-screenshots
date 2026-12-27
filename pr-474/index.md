@@ -12,6 +12,8 @@
 | menu-open | `/people` | phone | menu-open-phone.png |  |
 | status-backup-failed | `/status` | desktop | status-backup-failed-desktop.png |  |
 | status-backup-failed | `/status` | phone | status-backup-failed-phone.png |  |
+| status-backup-no-weekly | `/status` | desktop | status-backup-no-weekly-desktop.png |  |
+| status-backup-no-weekly | `/status` | phone | status-backup-no-weekly-phone.png |  |
 | recovery | `/status/recovery` | desktop | recovery-desktop.png |  |
 | recovery | `/status/recovery` | phone | recovery-phone.png |  |
 | recovery-s3-old-try | `/status/recovery` | desktop | recovery-s3-old-try-desktop.png |  |
@@ -20,6 +22,8 @@
 | status-gpu-held | `/status` | phone | status-gpu-held-phone.png |  |
 | status-embedding-outside | `/status` | desktop | status-embedding-outside-desktop.png |  |
 | status-embedding-outside | `/status` | phone | status-embedding-outside-phone.png |  |
+| status-names-unchecked | `/status` | desktop | status-names-unchecked-desktop.png |  |
+| status-names-unchecked | `/status` | phone | status-names-unchecked-phone.png |  |
 | people | `/people` | desktop | people-desktop.png |  |
 | people | `/people` | phone | people-phone.png |  |
 | people-tracked-all | `/people?tracked=all#tracked` | desktop | people-tracked-all-desktop.png |  |
@@ -36,6 +40,8 @@
 | people-tracked-selected | `/people?tracked=all#tracked` | phone | people-tracked-selected-phone.png |  |
 | people-done | `/people?done=track&ids=2.3#done` | desktop | people-done-desktop.png |  |
 | people-done | `/people?done=track&ids=2.3#done` | phone | people-done-phone.png |  |
+| people-figures-left | `/people?msg=Forgotten.+212+messages+and+everything+made+from+them+are+deleted%2C+and+later+imports+leave+this+person+out.+Still+there%3A+their+figures+for+the+Grafana+dashboards%2C+because+http%3A%2F%2F192.168.1.10%3A8428+didn%27t+answer+or+refused.+If+you+still+have+that+VictoriaMetrics%2C+delete+the+series+%7Bjob%3D~%22tealeaves_.%2A%22%2Cperson%3D%22p017%22%7D+in+it%2C+as+the+dashboards+guide+shows.` | desktop | people-figures-left-desktop.png |  |
+| people-figures-left | `/people?msg=Forgotten.+212+messages+and+everything+made+from+them+are+deleted%2C+and+later+imports+leave+this+person+out.+Still+there%3A+their+figures+for+the+Grafana+dashboards%2C+because+http%3A%2F%2F192.168.1.10%3A8428+didn%27t+answer+or+refused.+If+you+still+have+that+VictoriaMetrics%2C+delete+the+series+%7Bjob%3D~%22tealeaves_.%2A%22%2Cperson%3D%22p017%22%7D+in+it%2C+as+the+dashboards+guide+shows.` | phone | people-figures-left-phone.png |  |
 | people-merge | `/people/merge?id=2&id=3&id=4` | desktop | people-merge-desktop.png |  |
 | people-merge | `/people/merge?id=2&id=3&id=4` | phone | people-merge-phone.png |  |
 | person | `/people/2` | desktop | person-desktop.png |  |
@@ -104,6 +110,8 @@
 | ask-gpu-held | `/ask` | phone | ask-gpu-held-phone.png |  |
 | ask-waiting-gpu-held | `/ask/2` | desktop | ask-waiting-gpu-held-desktop.png |  |
 | ask-waiting-gpu-held | `/ask/2` | phone | ask-waiting-gpu-held-phone.png |  |
+| ask-waiting-names-unchecked | `/ask/2` | desktop | ask-waiting-names-unchecked-desktop.png |  |
+| ask-waiting-names-unchecked | `/ask/2` | phone | ask-waiting-names-unchecked-phone.png |  |
 | ask-all | `/ask/all` | desktop | ask-all-desktop.png |  |
 | ask-all | `/ask/all` | phone | ask-all-phone.png |  |
 | conversation | `/conversations/130` | desktop | conversation-desktop.png |  |
