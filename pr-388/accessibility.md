@@ -71,11 +71,11 @@
 | people-long-names | nothing is wider than the screen, from 320 px | yes |
 | people-long-names | every table has a name | yes |
 | people-long-names | Tab reaches every control, each with a ring and in view | yes |
-| you | axe finds nothing, in light and dark, on a desktop and a phone | **no**: `['desktop, light: target-size on 4: a[href="/conversations/127"], a[href="/conversations/252"], a[href="/conversations/251"]', 'desktop, dark: target-size on 4: a[href="/conversations/127"], a[href="/conversations/252"], a[href="/conversations/251"]', 'phone, light: target-size on 2: a[href="/conversations/127"], a[href="/conversations/252"]', 'phone, dark: target-size on 2: a[href="/conversations/127"], a[href="/conversations/252"]']` |
+| you | axe finds nothing, in light and dark, on a desktop and a phone | yes |
 | you | nothing is wider than the screen, from 320 px | yes |
 | you | every table has a name | yes |
 | you | Tab reaches every control, each with a ring and in view | yes |
-| you-follow-ups | axe finds nothing, in light and dark, on a desktop and a phone | **no**: `['phone, light: target-size on 8: a[href="/conversations/252"], tr:nth-child(2) > .name[data-label="With"] > a[href$="people/3"], a[href="/conversations/251"]', 'phone, dark: target-size on 8: a[href="/conversations/252"], tr:nth-child(2) > .name[data-label="With"] > a[href$="people/3"], a[href="/conversations/251"]']` |
+| you-follow-ups | axe finds nothing, in light and dark, on a desktop and a phone | yes |
 | you-follow-ups | nothing is wider than the screen, from 320 px | yes |
 | you-follow-ups | every table has a name | yes |
 | you-follow-ups | Tab reaches every control, each with a ring and in view | yes |
@@ -91,7 +91,7 @@
 | person-source-gone | nothing is wider than the screen, from 320 px | yes |
 | person-source-gone | every table has a name | yes |
 | person-source-gone | Tab reaches every control, each with a ring and in view | yes |
-| you-follow-ups-source-gone | axe finds nothing, in light and dark, on a desktop and a phone | **no**: `['phone, light: target-size on 8: a[href="/conversations/252"], tr:nth-child(1) > .name[data-label="With"] > a[href$="people/3"], a[href="/conversations/251"]', 'phone, dark: target-size on 8: a[href="/conversations/252"], tr:nth-child(1) > .name[data-label="With"] > a[href$="people/3"], a[href="/conversations/251"]']` |
+| you-follow-ups-source-gone | axe finds nothing, in light and dark, on a desktop and a phone | yes |
 | you-follow-ups-source-gone | nothing is wider than the screen, from 320 px | yes |
 | you-follow-ups-source-gone | every table has a name | yes |
 | you-follow-ups-source-gone | Tab reaches every control, each with a ring and in view | yes |
@@ -99,7 +99,7 @@
 | conversation-gone | nothing is wider than the screen, from 320 px | yes |
 | conversation-gone | every table has a name | yes |
 | conversation-gone | Tab reaches every control, each with a ring and in view | yes |
-| you-follow-ups-read-in-part | axe finds nothing, in light and dark, on a desktop and a phone | **no**: `['phone, light: target-size on 8: a[href="/conversations/252"], tr:nth-child(2) > .name[data-label="With"] > a[href$="people/3"], a[href="/conversations/251"]', 'phone, dark: target-size on 8: a[href="/conversations/252"], tr:nth-child(2) > .name[data-label="With"] > a[href$="people/3"], a[href="/conversations/251"]']` |
+| you-follow-ups-read-in-part | axe finds nothing, in light and dark, on a desktop and a phone | yes |
 | you-follow-ups-read-in-part | nothing is wider than the screen, from 320 px | yes |
 | you-follow-ups-read-in-part | every table has a name | yes |
 | you-follow-ups-read-in-part | Tab reaches every control, each with a ring and in view | yes |
