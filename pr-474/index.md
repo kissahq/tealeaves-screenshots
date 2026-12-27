@@ -178,6 +178,8 @@
 | requests-checks | `/requests/checks` | phone | requests-checks-phone.png |  |
 | requests-checks-dark | `/requests/checks` | desktop | requests-checks-dark-desktop.png |  |
 | requests-checks-dark | `/requests/checks` | phone | requests-checks-dark-phone.png |  |
+| requests-checks-outside | `/requests/checks` | desktop | requests-checks-outside-desktop.png |  |
+| requests-checks-outside | `/requests/checks` | phone | requests-checks-outside-phone.png |  |
 | requests-checks-text | `/requests/checks?text=Lunch+with+Mei+Ling+Tan+at+noon%3F` | desktop | requests-checks-text-desktop.png |  |
 | requests-checks-text | `/requests/checks?text=Lunch+with+Mei+Ling+Tan+at+noon%3F` | phone | requests-checks-text-phone.png |  |
 | requests-names | `/requests/names` | desktop | requests-names-desktop.png |  |

@@ -357,6 +357,11 @@
 | requests-checks | nor with a font a tenth wider | yes |
 | requests-checks | every table has a name | yes |
 | requests-checks | Tab reaches every control, each with a ring and in view | yes |
+| requests-checks-outside | axe finds nothing, in light and dark, on a desktop and a phone | yes |
+| requests-checks-outside | nothing is wider than the screen, from 320 px | yes |
+| requests-checks-outside | nor with a font a tenth wider | yes |
+| requests-checks-outside | every table has a name | yes |
+| requests-checks-outside | Tab reaches every control, each with a ring and in view | yes |
 | requests-checks-text | axe finds nothing, in light and dark, on a desktop and a phone | yes |
 | requests-checks-text | nothing is wider than the screen, from 320 px | yes |
 | requests-checks-text | nor with a font a tenth wider | yes |
