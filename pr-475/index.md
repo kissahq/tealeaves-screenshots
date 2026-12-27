@@ -158,6 +158,10 @@
 | import-nightly | `/import` | phone | import-nightly-phone.png |  |
 | import-not-connected | `/import` | desktop | import-not-connected-desktop.png |  |
 | import-not-connected | `/import` | phone | import-not-connected-phone.png |  |
+| import-no-keys | `/import` | desktop | import-no-keys-desktop.png |  |
+| import-no-keys | `/import` | phone | import-no-keys-phone.png |  |
+| import-one-key | `/import` | desktop | import-one-key-desktop.png |  |
+| import-one-key | `/import` | phone | import-one-key-phone.png |  |
 | import-wrong-file | `/import?upload_error=not_export` | desktop | import-wrong-file-desktop.png |  |
 | import-wrong-file | `/import?upload_error=not_export` | phone | import-wrong-file-phone.png |  |
 | requests | `/requests` | desktop | requests-desktop.png |  |
@@ -192,6 +196,8 @@
 | requests-names | `/requests/names` | phone | requests-names-phone.png |  |
 | requests-names-dark | `/requests/names` | desktop | requests-names-dark-desktop.png |  |
 | requests-names-dark | `/requests/names` | phone | requests-names-dark-phone.png |  |
+| requests-names-other-key | `/requests/names` | desktop | requests-names-other-key-desktop.png |  |
+| requests-names-other-key | `/requests/names` | phone | requests-names-other-key-phone.png |  |
 | settings | `/settings` | desktop | settings-desktop.png |  |
 | settings | `/settings` | phone | settings-phone.png |  |
 | settings-dark | `/settings` | desktop | settings-dark-desktop.png |  |
@@ -250,6 +256,8 @@
 | apps-dark | `/apps` | phone | apps-dark-phone.png |  |
 | apps-revoke | `/apps` | desktop | apps-revoke-desktop.png |  |
 | apps-revoke | `/apps` | phone | apps-revoke-phone.png |  |
+| apps-server-token-off | `/apps` | desktop | apps-server-token-off-desktop.png |  |
+| apps-server-token-off | `/apps` | phone | apps-server-token-off-phone.png |  |
 | apps-not-answering | `/apps` | desktop | apps-not-answering-desktop.png |  |
 | apps-not-answering | `/apps` | phone | apps-not-answering-phone.png |  |
 | apps-live | `/apps` | desktop | apps-live-desktop.png |  |
