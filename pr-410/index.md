@@ -62,10 +62,10 @@
 | you-follow-ups-snoozed | `/you/follow-ups?show=snoozed` | phone | you-follow-ups-snoozed-phone.png |  |
 | you-follow-ups-closed | `/you/follow-ups?show=closed` | desktop | you-follow-ups-closed-desktop.png |  |
 | you-follow-ups-closed | `/you/follow-ups?show=closed` | phone | you-follow-ups-closed-phone.png |  |
-| follow-up-new | `/follow-ups/new?message=1745` | desktop | follow-up-new-desktop.png |  |
-| follow-up-new | `/follow-ups/new?message=1745` | phone | follow-up-new-phone.png |  |
-| follow-up-new-dark | `/follow-ups/new?message=1745` | desktop | follow-up-new-dark-desktop.png |  |
-| follow-up-new-dark | `/follow-ups/new?message=1745` | phone | follow-up-new-dark-phone.png |  |
+| follow-up-new | `/follow-ups/new?message=1805` | desktop | follow-up-new-desktop.png |  |
+| follow-up-new | `/follow-ups/new?message=1805` | phone | follow-up-new-phone.png |  |
+| follow-up-new-dark | `/follow-ups/new?message=1805` | desktop | follow-up-new-dark-desktop.png |  |
+| follow-up-new-dark | `/follow-ups/new?message=1805` | phone | follow-up-new-dark-phone.png |  |
 | you-style | `/you/style` | desktop | you-style-desktop.png |  |
 | you-style | `/you/style` | phone | you-style-phone.png |  |
 | person-read-in-part | `/people/2` | desktop | person-read-in-part-desktop.png |  |
