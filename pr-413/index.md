@@ -42,6 +42,10 @@
 | person | `/people/2` | phone | person-phone.png |  |
 | person-dark | `/people/2` | desktop | person-dark-desktop.png |  |
 | person-dark | `/people/2` | phone | person-dark-phone.png |  |
+| person-how-made | `/people/2` | desktop | person-how-made-desktop.png |  |
+| person-how-made | `/people/2` | phone | person-how-made-phone.png |  |
+| you-how-made | `/you` | desktop | you-how-made-desktop.png |  |
+| you-how-made | `/you` | phone | you-how-made-phone.png |  |
 | person-long-names | `/people/2` | desktop | person-long-names-desktop.png |  |
 | person-long-names | `/people/2` | phone | person-long-names-phone.png |  |
 | people-long-names | `/people` | desktop | people-long-names-desktop.png |  |
@@ -140,6 +144,8 @@
 | chat-kept-out | `/chats/1` | phone | chat-kept-out-phone.png |  |
 | chat-delete | `/chats/1/delete` | desktop | chat-delete-desktop.png |  |
 | chat-delete | `/chats/1/delete` | phone | chat-delete-phone.png |  |
+| person-forget | `/people/2` | desktop | person-forget-desktop.png |  |
+| person-forget | `/people/2` | phone | person-forget-phone.png |  |
 | import-history | `/import/history` | desktop | import-history-desktop.png |  |
 | import-history | `/import/history` | phone | import-history-phone.png |  |
 | import | `/import` | desktop | import-desktop.png |  |
