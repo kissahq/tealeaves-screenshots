@@ -90,6 +90,10 @@
 | ask-answered-outdated | `/ask/3` | phone | ask-answered-outdated-phone.png |  |
 | ask-kept-out | `/ask` | desktop | ask-kept-out-desktop.png |  |
 | ask-kept-out | `/ask` | phone | ask-kept-out-phone.png |  |
+| ask-indexing-again | `/ask` | desktop | ask-indexing-again-desktop.png |  |
+| ask-indexing-again | `/ask` | phone | ask-indexing-again-phone.png |  |
+| ask-answered-indexing-again | `/ask/1` | desktop | ask-answered-indexing-again-desktop.png |  |
+| ask-answered-indexing-again | `/ask/1` | phone | ask-answered-indexing-again-phone.png |  |
 | ask-embedding-outside | `/ask` | desktop | ask-embedding-outside-desktop.png |  |
 | ask-embedding-outside | `/ask` | phone | ask-embedding-outside-phone.png |  |
 | ask-refused | `/ask` | desktop | ask-refused-desktop.png |  |
