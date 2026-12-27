@@ -32,6 +32,11 @@
 | status-backup-failed | nor with a font a tenth wider | yes |
 | status-backup-failed | every table has a name | yes |
 | status-backup-failed | Tab reaches every control, each with a ring and in view | yes |
+| status-backup-no-weekly | axe finds nothing, in light and dark, on a desktop and a phone | yes |
+| status-backup-no-weekly | nothing is wider than the screen, from 320 px | yes |
+| status-backup-no-weekly | nor with a font a tenth wider | yes |
+| status-backup-no-weekly | every table has a name | yes |
+| status-backup-no-weekly | Tab reaches every control, each with a ring and in view | yes |
 | recovery | axe finds nothing, in light and dark, on a desktop and a phone | yes |
 | recovery | nothing is wider than the screen, from 320 px | yes |
 | recovery | nor with a font a tenth wider | yes |
@@ -462,6 +467,11 @@
 | settings-models-new | nor with a font a tenth wider | yes |
 | settings-models-new | every table has a name | yes |
 | settings-models-new | Tab reaches every control, each with a ring and in view | yes |
+| settings-models-word-list | axe finds nothing, in light and dark, on a desktop and a phone | yes |
+| settings-models-word-list | nothing is wider than the screen, from 320 px | **no**: `{320: [334, '<p><span class="tag">Turned off</span></p>', '<p class="default">Your own server, in the worker</p>', '<p class="default">The worker uses a word list, which needs no GPU, because TEAL']}` |
+| settings-models-word-list | nor with a font a tenth wider | **no**: `{320: [361, '<p><span class="tag">Turned off</span></p>', '<p class="default">Your own server, in the worker</p>', '<p class="default">The worker uses a word list, which needs no GPU, because TEAL'], 360: [361]}` |
+| settings-models-word-list | every table has a name | yes |
+| settings-models-word-list | Tab reaches every control, each with a ring and in view | yes |
 | settings-server | axe finds nothing, in light and dark, on a desktop and a phone | yes |
 | settings-server | nothing is wider than the screen, from 320 px | yes |
 | settings-server | nor with a font a tenth wider | yes |
