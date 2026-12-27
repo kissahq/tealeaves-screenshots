@@ -312,6 +312,11 @@
 | chat-delete | nor with a font a tenth wider | yes |
 | chat-delete | every table has a name | yes |
 | chat-delete | Tab reaches every control, each with a ring and in view | yes |
+| person-forget | axe finds nothing, in light and dark, on a desktop and a phone | yes |
+| person-forget | nothing is wider than the screen, from 320 px | yes |
+| person-forget | nor with a font a tenth wider | yes |
+| person-forget | every table has a name | yes |
+| person-forget | Tab reaches every control, each with a ring and in view | yes |
 | import-history | axe finds nothing, in light and dark, on a desktop and a phone | yes |
 | import-history | nothing is wider than the screen, from 320 px | yes |
 | import-history | nor with a font a tenth wider | yes |
