@@ -178,6 +178,8 @@
 | chat-kept-out | `/chats/1` | phone | chat-kept-out-phone.png |  |
 | chat-delete | `/chats/1/delete` | desktop | chat-delete-desktop.png |  |
 | chat-delete | `/chats/1/delete` | phone | chat-delete-phone.png |  |
+| person-merged | `/people/2` | desktop | person-merged-desktop.png |  |
+| person-merged | `/people/2` | phone | person-merged-phone.png |  |
 | person-forget | `/people/2` | desktop | person-forget-desktop.png |  |
 | person-forget | `/people/2` | phone | person-forget-phone.png |  |
 | import-history | `/import/history` | desktop | import-history-desktop.png |  |
