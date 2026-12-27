@@ -433,6 +433,12 @@
 | chat-delete | page numbers are as wide as their list | yes |
 | chat-delete | every table has a name | yes |
 | chat-delete | Tab reaches every control, each with a ring and in view | yes |
+| person-merged | axe finds nothing, in light and dark, on a desktop and a phone | yes |
+| person-merged | nothing is wider than the screen, from 320 px | yes |
+| person-merged | nor with a font a tenth wider | yes |
+| person-merged | page numbers are as wide as their list | yes |
+| person-merged | every table has a name | yes |
+| person-merged | Tab reaches every control, each with a ring and in view | yes |
 | person-forget | axe finds nothing, in light and dark, on a desktop and a phone | yes |
 | person-forget | nothing is wider than the screen, from 320 px | yes |
 | person-forget | nor with a font a tenth wider | yes |
