@@ -180,6 +180,8 @@
 | requests-names | `/requests/names` | phone | requests-names-phone.png |  |
 | requests-names-dark | `/requests/names` | desktop | requests-names-dark-desktop.png |  |
 | requests-names-dark | `/requests/names` | phone | requests-names-dark-phone.png |  |
+| requests-names-other-key | `/requests/names` | desktop | requests-names-other-key-desktop.png |  |
+| requests-names-other-key | `/requests/names` | phone | requests-names-other-key-phone.png |  |
 | settings | `/settings` | desktop | settings-desktop.png |  |
 | settings | `/settings` | phone | settings-phone.png |  |
 | settings-dark | `/settings` | desktop | settings-dark-desktop.png |  |
