@@ -12,6 +12,11 @@
 | overview | nor with a font a tenth wider | yes |
 | overview | every table has a name | yes |
 | overview | Tab reaches every control, each with a ring and in view | yes |
+| overview-nothing-open | axe finds nothing, in light and dark, on a desktop and a phone | yes |
+| overview-nothing-open | nothing is wider than the screen, from 320 px | yes |
+| overview-nothing-open | nor with a font a tenth wider | yes |
+| overview-nothing-open | every table has a name | yes |
+| overview-nothing-open | Tab reaches every control, each with a ring and in view | yes |
 | overview-jobs-waiting | axe finds nothing, in light and dark, on a desktop and a phone | yes |
 | overview-jobs-waiting | nothing is wider than the screen, from 320 px | yes |
 | overview-jobs-waiting | nor with a font a tenth wider | yes |

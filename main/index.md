@@ -4,6 +4,10 @@
 |---|---|---|---|---|
 | overview | `/` | desktop | overview-desktop.png |  |
 | overview | `/` | phone | overview-phone.png |  |
+| overview-dark | `/` | desktop | overview-dark-desktop.png |  |
+| overview-dark | `/` | phone | overview-dark-phone.png |  |
+| overview-nothing-open | `/` | desktop | overview-nothing-open-desktop.png |  |
+| overview-nothing-open | `/` | phone | overview-nothing-open-phone.png |  |
 | overview-jobs-waiting | `/` | desktop | overview-jobs-waiting-desktop.png |  |
 | overview-jobs-waiting | `/` | phone | overview-jobs-waiting-phone.png |  |
 | status | `/status` | desktop | status-desktop.png |  |
