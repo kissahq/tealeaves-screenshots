@@ -8,6 +8,10 @@
 | overview-dark | `/` | phone | overview-dark-phone.png |  |
 | overview-nothing-open | `/` | desktop | overview-nothing-open-desktop.png |  |
 | overview-nothing-open | `/` | phone | overview-nothing-open-phone.png |  |
+| overview-setting-up | `/` | desktop | overview-setting-up-desktop.png |  |
+| overview-setting-up | `/` | phone | overview-setting-up-phone.png |  |
+| overview-setting-up-dark | `/` | desktop | overview-setting-up-dark-desktop.png |  |
+| overview-setting-up-dark | `/` | phone | overview-setting-up-dark-phone.png |  |
 | overview-jobs-waiting | `/` | desktop | overview-jobs-waiting-desktop.png |  |
 | overview-jobs-waiting | `/` | phone | overview-jobs-waiting-phone.png |  |
 | status | `/status` | desktop | status-desktop.png |  |
@@ -178,6 +182,8 @@
 | chat-kept-out | `/chats/1` | phone | chat-kept-out-phone.png |  |
 | chat-delete | `/chats/1/delete` | desktop | chat-delete-desktop.png |  |
 | chat-delete | `/chats/1/delete` | phone | chat-delete-phone.png |  |
+| person-merged | `/people/2` | desktop | person-merged-desktop.png |  |
+| person-merged | `/people/2` | phone | person-merged-phone.png |  |
 | person-forget | `/people/2` | desktop | person-forget-desktop.png |  |
 | person-forget | `/people/2` | phone | person-forget-phone.png |  |
 | import-history | `/import/history` | desktop | import-history-desktop.png |  |
