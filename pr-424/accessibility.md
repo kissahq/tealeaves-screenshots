@@ -32,11 +32,26 @@
 | status-backup-failed | nor with a font a tenth wider | yes |
 | status-backup-failed | every table has a name | yes |
 | status-backup-failed | Tab reaches every control, each with a ring and in view | yes |
+| recovery | axe finds nothing, in light and dark, on a desktop and a phone | yes |
+| recovery | nothing is wider than the screen, from 320 px | yes |
+| recovery | nor with a font a tenth wider | yes |
+| recovery | every table has a name | yes |
+| recovery | Tab reaches every control, each with a ring and in view | yes |
+| recovery-s3-old-try | axe finds nothing, in light and dark, on a desktop and a phone | yes |
+| recovery-s3-old-try | nothing is wider than the screen, from 320 px | yes |
+| recovery-s3-old-try | nor with a font a tenth wider | yes |
+| recovery-s3-old-try | every table has a name | yes |
+| recovery-s3-old-try | Tab reaches every control, each with a ring and in view | yes |
 | status-gpu-held | axe finds nothing, in light and dark, on a desktop and a phone | yes |
 | status-gpu-held | nothing is wider than the screen, from 320 px | yes |
 | status-gpu-held | nor with a font a tenth wider | yes |
 | status-gpu-held | every table has a name | yes |
 | status-gpu-held | Tab reaches every control, each with a ring and in view | yes |
+| status-embedding-outside | axe finds nothing, in light and dark, on a desktop and a phone | yes |
+| status-embedding-outside | nothing is wider than the screen, from 320 px | yes |
+| status-embedding-outside | nor with a font a tenth wider | yes |
+| status-embedding-outside | every table has a name | yes |
+| status-embedding-outside | Tab reaches every control, each with a ring and in view | yes |
 | people | axe finds nothing, in light and dark, on a desktop and a phone | yes |
 | people | nothing is wider than the screen, from 320 px | yes |
 | people | nor with a font a tenth wider | yes |
@@ -172,6 +187,11 @@
 | ask-kept-out | nor with a font a tenth wider | yes |
 | ask-kept-out | every table has a name | yes |
 | ask-kept-out | Tab reaches every control, each with a ring and in view | yes |
+| ask-embedding-outside | axe finds nothing, in light and dark, on a desktop and a phone | yes |
+| ask-embedding-outside | nothing is wider than the screen, from 320 px | yes |
+| ask-embedding-outside | nor with a font a tenth wider | yes |
+| ask-embedding-outside | every table has a name | yes |
+| ask-embedding-outside | Tab reaches every control, each with a ring and in view | yes |
 | ask-refused | axe finds nothing, in light and dark, on a desktop and a phone | yes |
 | ask-refused | nothing is wider than the screen, from 320 px | yes |
 | ask-refused | nor with a font a tenth wider | yes |
@@ -392,6 +412,11 @@
 | settings-server-outside | nor with a font a tenth wider | yes |
 | settings-server-outside | every table has a name | yes |
 | settings-server-outside | Tab reaches every control, each with a ring and in view | yes |
+| settings-server-embedding-outside | axe finds nothing, in light and dark, on a desktop and a phone | yes |
+| settings-server-embedding-outside | nothing is wider than the screen, from 320 px | yes |
+| settings-server-embedding-outside | nor with a font a tenth wider | yes |
+| settings-server-embedding-outside | every table has a name | yes |
+| settings-server-embedding-outside | Tab reaches every control, each with a ring and in view | yes |
 | settings-analysis-env | axe finds nothing, in light and dark, on a desktop and a phone | yes |
 | settings-analysis-env | nothing is wider than the screen, from 320 px | yes |
 | settings-analysis-env | nor with a font a tenth wider | yes |
