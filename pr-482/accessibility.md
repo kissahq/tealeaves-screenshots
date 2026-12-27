@@ -327,6 +327,16 @@
 | import-one-pull | nor with a font a tenth wider | yes |
 | import-one-pull | every table has a name | yes |
 | import-one-pull | Tab reaches every control, each with a ring and in view | yes |
+| import-one-running | axe finds nothing, in light and dark, on a desktop and a phone | yes |
+| import-one-running | nothing is wider than the screen, from 320 px | yes |
+| import-one-running | nor with a font a tenth wider | yes |
+| import-one-running | every table has a name | yes |
+| import-one-running | Tab reaches every control, each with a ring and in view | yes |
+| import-names | axe finds nothing, in light and dark, on a desktop and a phone | yes |
+| import-names | nothing is wider than the screen, from 320 px | yes |
+| import-names | nor with a font a tenth wider | yes |
+| import-names | every table has a name | yes |
+| import-names | Tab reaches every control, each with a ring and in view | yes |
 | import-one-older | axe finds nothing, in light and dark, on a desktop and a phone | yes |
 | import-one-older | nothing is wider than the screen, from 320 px | yes |
 | import-one-older | nor with a font a tenth wider | yes |

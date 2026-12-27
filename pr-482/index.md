@@ -156,6 +156,10 @@
 | import-one-pull | `/import/history/3` | phone | import-one-pull-phone.png |  |
 | import-one-pull-dark | `/import/history/4` | desktop | import-one-pull-dark-desktop.png |  |
 | import-one-pull-dark | `/import/history/4` | phone | import-one-pull-dark-phone.png |  |
+| import-one-running | `/import/history/5` | desktop | import-one-running-desktop.png |  |
+| import-one-running | `/import/history/5` | phone | import-one-running-phone.png |  |
+| import-names | `/import/history/6/names` | desktop | import-names-desktop.png |  |
+| import-names | `/import/history/6/names` | phone | import-names-phone.png |  |
 | import-one-older | `/import/history/1` | desktop | import-one-older-desktop.png |  |
 | import-one-older | `/import/history/1` | phone | import-one-older-phone.png |  |
 | import | `/import` | desktop | import-desktop.png |  |
