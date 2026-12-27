@@ -46,6 +46,12 @@
 | you-style | `/you/style` | phone | you-style-phone.png |  |
 | person-read-in-part | `/people/2` | desktop | person-read-in-part-desktop.png |  |
 | person-read-in-part | `/people/2` | phone | person-read-in-part-phone.png |  |
+| person-source-gone | `/people/2` | desktop | person-source-gone-desktop.png |  |
+| person-source-gone | `/people/2` | phone | person-source-gone-phone.png |  |
+| you-owed-source-gone | `/you/owed` | desktop | you-owed-source-gone-desktop.png |  |
+| you-owed-source-gone | `/you/owed` | phone | you-owed-source-gone-phone.png |  |
+| conversation-gone | `/conversations/999999` | desktop | conversation-gone-desktop.png |  |
+| conversation-gone | `/conversations/999999` | phone | conversation-gone-phone.png |  |
 | you-owed-read-in-part | `/you/owed` | desktop | you-owed-read-in-part-desktop.png |  |
 | you-owed-read-in-part | `/you/owed` | phone | you-owed-read-in-part-phone.png |  |
 | conversation-read-in-part | `/conversations/127` | desktop | conversation-read-in-part-desktop.png |  |
