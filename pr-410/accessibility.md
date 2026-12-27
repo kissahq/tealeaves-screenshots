@@ -32,6 +32,11 @@
 | status-backup-failed | nor with a font a tenth wider | yes |
 | status-backup-failed | every table has a name | yes |
 | status-backup-failed | Tab reaches every control, each with a ring and in view | yes |
+| status-backup-no-weekly | axe finds nothing, in light and dark, on a desktop and a phone | yes |
+| status-backup-no-weekly | nothing is wider than the screen, from 320 px | yes |
+| status-backup-no-weekly | nor with a font a tenth wider | yes |
+| status-backup-no-weekly | every table has a name | yes |
+| status-backup-no-weekly | Tab reaches every control, each with a ring and in view | yes |
 | recovery | axe finds nothing, in light and dark, on a desktop and a phone | yes |
 | recovery | nothing is wider than the screen, from 320 px | yes |
 | recovery | nor with a font a tenth wider | yes |
@@ -347,6 +352,16 @@
 | import-not-connected | nor with a font a tenth wider | yes |
 | import-not-connected | every table has a name | yes |
 | import-not-connected | Tab reaches every control, each with a ring and in view | yes |
+| import-no-keys | axe finds nothing, in light and dark, on a desktop and a phone | yes |
+| import-no-keys | nothing is wider than the screen, from 320 px | yes |
+| import-no-keys | nor with a font a tenth wider | yes |
+| import-no-keys | every table has a name | yes |
+| import-no-keys | Tab reaches every control, each with a ring and in view | yes |
+| import-one-key | axe finds nothing, in light and dark, on a desktop and a phone | yes |
+| import-one-key | nothing is wider than the screen, from 320 px | yes |
+| import-one-key | nor with a font a tenth wider | yes |
+| import-one-key | every table has a name | yes |
+| import-one-key | Tab reaches every control, each with a ring and in view | yes |
 | import-wrong-file | axe finds nothing, in light and dark, on a desktop and a phone | yes |
 | import-wrong-file | nothing is wider than the screen, from 320 px | yes |
 | import-wrong-file | nor with a font a tenth wider | yes |
@@ -402,6 +417,11 @@
 | requests-names | nor with a font a tenth wider | yes |
 | requests-names | every table has a name | yes |
 | requests-names | Tab reaches every control, each with a ring and in view | yes |
+| requests-names-other-key | axe finds nothing, in light and dark, on a desktop and a phone | yes |
+| requests-names-other-key | nothing is wider than the screen, from 320 px | yes |
+| requests-names-other-key | nor with a font a tenth wider | yes |
+| requests-names-other-key | every table has a name | yes |
+| requests-names-other-key | Tab reaches every control, each with a ring and in view | yes |
 | settings | axe finds nothing, in light and dark, on a desktop and a phone | yes |
 | settings | nothing is wider than the screen, from 320 px | yes |
 | settings | nor with a font a tenth wider | yes |
@@ -497,6 +517,11 @@
 | apps-revoke | nor with a font a tenth wider | yes |
 | apps-revoke | every table has a name | yes |
 | apps-revoke | Tab reaches every control, each with a ring and in view | yes |
+| apps-server-token-off | axe finds nothing, in light and dark, on a desktop and a phone | yes |
+| apps-server-token-off | nothing is wider than the screen, from 320 px | yes |
+| apps-server-token-off | nor with a font a tenth wider | yes |
+| apps-server-token-off | every table has a name | yes |
+| apps-server-token-off | Tab reaches every control, each with a ring and in view | yes |
 | apps-not-answering | axe finds nothing, in light and dark, on a desktop and a phone | yes |
 | apps-not-answering | nothing is wider than the screen, from 320 px | yes |
 | apps-not-answering | nor with a font a tenth wider | yes |
