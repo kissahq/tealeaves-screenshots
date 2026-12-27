@@ -56,7 +56,7 @@
 | phone | a switch pressed meanwhile leaves the selection alone | yes |
 | phone | only selected rows are tinted | yes |
 | phone | another page of the list adds to it | yes |
-| phone | Pull does all three and says so where the focus is | yes |
+| phone | Pull does all three and says so where the focus is | **no**: `3 chats are pulled from the next pull on.` |
 | phone | and nothing is selected any more | yes |
 | phone | a chat kept out shows that in place of its switch | yes |
 | phone | Include again brings the switch back, with the focus on it | yes |
