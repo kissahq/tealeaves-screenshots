@@ -90,6 +90,10 @@
 | ask-answered-outdated | `/ask/3` | phone | ask-answered-outdated-phone.png |  |
 | ask-kept-out | `/ask` | desktop | ask-kept-out-desktop.png |  |
 | ask-kept-out | `/ask` | phone | ask-kept-out-phone.png |  |
+| ask-indexing-again | `/ask` | desktop | ask-indexing-again-desktop.png |  |
+| ask-indexing-again | `/ask` | phone | ask-indexing-again-phone.png |  |
+| ask-answered-indexing-again | `/ask/1` | desktop | ask-answered-indexing-again-desktop.png |  |
+| ask-answered-indexing-again | `/ask/1` | phone | ask-answered-indexing-again-phone.png |  |
 | ask-embedding-outside | `/ask` | desktop | ask-embedding-outside-desktop.png |  |
 | ask-embedding-outside | `/ask` | phone | ask-embedding-outside-phone.png |  |
 | ask-refused | `/ask` | desktop | ask-refused-desktop.png |  |
@@ -140,6 +144,8 @@
 | chat-kept-out | `/chats/1` | phone | chat-kept-out-phone.png |  |
 | chat-delete | `/chats/1/delete` | desktop | chat-delete-desktop.png |  |
 | chat-delete | `/chats/1/delete` | phone | chat-delete-phone.png |  |
+| person-forget | `/people/2` | desktop | person-forget-desktop.png |  |
+| person-forget | `/people/2` | phone | person-forget-phone.png |  |
 | import-history | `/import/history` | desktop | import-history-desktop.png |  |
 | import-history | `/import/history` | phone | import-history-phone.png |  |
 | import | `/import` | desktop | import-desktop.png |  |
@@ -150,6 +156,10 @@
 | import-nightly | `/import` | phone | import-nightly-phone.png |  |
 | import-not-connected | `/import` | desktop | import-not-connected-desktop.png |  |
 | import-not-connected | `/import` | phone | import-not-connected-phone.png |  |
+| import-no-keys | `/import` | desktop | import-no-keys-desktop.png |  |
+| import-no-keys | `/import` | phone | import-no-keys-phone.png |  |
+| import-one-key | `/import` | desktop | import-one-key-desktop.png |  |
+| import-one-key | `/import` | phone | import-one-key-phone.png |  |
 | import-wrong-file | `/import?upload_error=not_export` | desktop | import-wrong-file-desktop.png |  |
 | import-wrong-file | `/import?upload_error=not_export` | phone | import-wrong-file-phone.png |  |
 | requests | `/requests` | desktop | requests-desktop.png |  |
@@ -186,6 +196,8 @@
 | requests-names | `/requests/names` | phone | requests-names-phone.png |  |
 | requests-names-dark | `/requests/names` | desktop | requests-names-dark-desktop.png |  |
 | requests-names-dark | `/requests/names` | phone | requests-names-dark-phone.png |  |
+| requests-names-other-key | `/requests/names` | desktop | requests-names-other-key-desktop.png |  |
+| requests-names-other-key | `/requests/names` | phone | requests-names-other-key-phone.png |  |
 | settings | `/settings` | desktop | settings-desktop.png |  |
 | settings | `/settings` | phone | settings-phone.png |  |
 | settings-dark | `/settings` | desktop | settings-dark-desktop.png |  |
@@ -244,6 +256,8 @@
 | apps-dark | `/apps` | phone | apps-dark-phone.png |  |
 | apps-revoke | `/apps` | desktop | apps-revoke-desktop.png |  |
 | apps-revoke | `/apps` | phone | apps-revoke-phone.png |  |
+| apps-server-token-off | `/apps` | desktop | apps-server-token-off-desktop.png |  |
+| apps-server-token-off | `/apps` | phone | apps-server-token-off-phone.png |  |
 | apps-not-answering | `/apps` | desktop | apps-not-answering-desktop.png |  |
 | apps-not-answering | `/apps` | phone | apps-not-answering-phone.png |  |
 | apps-live | `/apps` | desktop | apps-live-desktop.png |  |
