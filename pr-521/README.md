@@ -1,4 +1,4 @@
-# pr-521 against main: 300 changed, 0 new, 0 gone
+# pr-521 against main: 298 changed, 0 new, 0 gone
 
 
 
@@ -257,8 +257,6 @@
 | settings-schedules-zones-dark-phone | <img src="../main/settings-schedules-zones-dark-phone.png" width="400"> | <img src="settings-schedules-zones-dark-phone.png" width="400"> |
 | settings-schedules-zones-desktop | <img src="../main/settings-schedules-zones-desktop.png" width="400"> | <img src="settings-schedules-zones-desktop.png" width="400"> |
 | settings-schedules-zones-phone | <img src="../main/settings-schedules-zones-phone.png" width="400"> | <img src="settings-schedules-zones-phone.png" width="400"> |
-| settings-server-dark-desktop | <img src="../main/settings-server-dark-desktop.png" width="400"> | <img src="settings-server-dark-desktop.png" width="400"> |
-| settings-server-env-desktop | <img src="../main/settings-server-env-desktop.png" width="400"> | <img src="settings-server-env-desktop.png" width="400"> |
 | settings-signin-dark-desktop | <img src="../main/settings-signin-dark-desktop.png" width="400"> | <img src="settings-signin-dark-desktop.png" width="400"> |
 | settings-signin-dark-phone | <img src="../main/settings-signin-dark-phone.png" width="400"> | <img src="settings-signin-dark-phone.png" width="400"> |
 | settings-signin-deploy-desktop | <img src="../main/settings-signin-deploy-desktop.png" width="400"> | <img src="settings-signin-deploy-desktop.png" width="400"> |
