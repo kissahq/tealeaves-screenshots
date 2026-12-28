@@ -1,4 +1,4 @@
-# pr-561 against main: 39 changed, 2 new, 0 gone
+# pr-561 against main: 41 changed, 2 new, 0 gone
 
 
 
@@ -20,6 +20,8 @@
 | chats-selected-phone | <img src="../main/chats-selected-phone.png" width="400"> | <img src="chats-selected-phone.png" width="400"> |
 | demo-person-desktop | <img src="../main/demo-person-desktop.png" width="400"> | <img src="demo-person-desktop.png" width="400"> |
 | import-other-kinds-desktop | <img src="../main/import-other-kinds-desktop.png" width="400"> | <img src="import-other-kinds-desktop.png" width="400"> |
+| motion-fold-desktop | <img src="../main/motion-fold-desktop.png" width="400"> | <img src="motion-fold-desktop.png" width="400"> |
+| motion-fold-phone | <img src="../main/motion-fold-phone.png" width="400"> | <img src="motion-fold-phone.png" width="400"> |
 | people-done-desktop | <img src="../main/people-done-desktop.png" width="400"> | <img src="people-done-desktop.png" width="400"> |
 | people-selected-dark-desktop | <img src="../main/people-selected-dark-desktop.png" width="400"> | <img src="people-selected-dark-desktop.png" width="400"> |
 | people-selected-dark-phone | <img src="../main/people-selected-dark-phone.png" width="400"> | <img src="people-selected-dark-phone.png" width="400"> |
