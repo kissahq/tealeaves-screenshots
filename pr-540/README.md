@@ -1,7 +1,6 @@
-# pr-540 against main: 1 changed, 0 new, 0 gone
+# pr-540 against main: 0 changed, 0 new, 0 gone
 
 
 
 | Picture | Before | After |
 |---|---|---|
-| motion-fold-phone | <img src="../main/motion-fold-phone.png" width="400"> | <img src="motion-fold-phone.png" width="400"> |
