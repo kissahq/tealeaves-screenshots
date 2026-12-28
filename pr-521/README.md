@@ -1,4 +1,4 @@
-# pr-521 against main: 299 changed, 0 new, 0 gone
+# pr-521 against main: 324 changed, 0 new, 0 gone
 
 
 
@@ -96,7 +96,32 @@
 | checks-short-phone | <img src="../main/checks-short-phone.png" width="400"> | <img src="checks-short-phone.png" width="400"> |
 | checks-traits-desktop | <img src="../main/checks-traits-desktop.png" width="400"> | <img src="checks-traits-desktop.png" width="400"> |
 | checks-traits-phone | <img src="../main/checks-traits-phone.png" width="400"> | <img src="checks-traits-phone.png" width="400"> |
-| docs-search-dark-desktop | <img src="../main/docs-search-dark-desktop.png" width="400"> | <img src="docs-search-dark-desktop.png" width="400"> |
+| demo-apps-desktop | <img src="../main/demo-apps-desktop.png" width="400"> | <img src="demo-apps-desktop.png" width="400"> |
+| demo-apps-phone | <img src="../main/demo-apps-phone.png" width="400"> | <img src="demo-apps-phone.png" width="400"> |
+| demo-ask-dark-desktop | <img src="../main/demo-ask-dark-desktop.png" width="400"> | <img src="demo-ask-dark-desktop.png" width="400"> |
+| demo-ask-dark-phone | <img src="../main/demo-ask-dark-phone.png" width="400"> | <img src="demo-ask-dark-phone.png" width="400"> |
+| demo-ask-desktop | <img src="../main/demo-ask-desktop.png" width="400"> | <img src="demo-ask-desktop.png" width="400"> |
+| demo-ask-phone | <img src="../main/demo-ask-phone.png" width="400"> | <img src="demo-ask-phone.png" width="400"> |
+| demo-ask-waiting-desktop | <img src="../main/demo-ask-waiting-desktop.png" width="400"> | <img src="demo-ask-waiting-desktop.png" width="400"> |
+| demo-ask-waiting-phone | <img src="../main/demo-ask-waiting-phone.png" width="400"> | <img src="demo-ask-waiting-phone.png" width="400"> |
+| demo-chats-desktop | <img src="../main/demo-chats-desktop.png" width="400"> | <img src="demo-chats-desktop.png" width="400"> |
+| demo-chats-phone | <img src="../main/demo-chats-phone.png" width="400"> | <img src="demo-chats-phone.png" width="400"> |
+| demo-checks-reviewer-desktop | <img src="../main/demo-checks-reviewer-desktop.png" width="400"> | <img src="demo-checks-reviewer-desktop.png" width="400"> |
+| demo-checks-reviewer-phone | <img src="../main/demo-checks-reviewer-phone.png" width="400"> | <img src="demo-checks-reviewer-phone.png" width="400"> |
+| demo-overview-dark-desktop | <img src="../main/demo-overview-dark-desktop.png" width="400"> | <img src="demo-overview-dark-desktop.png" width="400"> |
+| demo-overview-dark-phone | <img src="../main/demo-overview-dark-phone.png" width="400"> | <img src="demo-overview-dark-phone.png" width="400"> |
+| demo-overview-desktop | <img src="../main/demo-overview-desktop.png" width="400"> | <img src="demo-overview-desktop.png" width="400"> |
+| demo-overview-phone | <img src="../main/demo-overview-phone.png" width="400"> | <img src="demo-overview-phone.png" width="400"> |
+| demo-person-desktop | <img src="../main/demo-person-desktop.png" width="400"> | <img src="demo-person-desktop.png" width="400"> |
+| demo-person-phone | <img src="../main/demo-person-phone.png" width="400"> | <img src="demo-person-phone.png" width="400"> |
+| demo-run-desktop | <img src="../main/demo-run-desktop.png" width="400"> | <img src="demo-run-desktop.png" width="400"> |
+| demo-run-phone | <img src="../main/demo-run-phone.png" width="400"> | <img src="demo-run-phone.png" width="400"> |
+| demo-settings-models-desktop | <img src="../main/demo-settings-models-desktop.png" width="400"> | <img src="demo-settings-models-desktop.png" width="400"> |
+| demo-settings-models-phone | <img src="../main/demo-settings-models-phone.png" width="400"> | <img src="demo-settings-models-phone.png" width="400"> |
+| demo-settings-schedules-desktop | <img src="../main/demo-settings-schedules-desktop.png" width="400"> | <img src="demo-settings-schedules-desktop.png" width="400"> |
+| demo-settings-schedules-phone | <img src="../main/demo-settings-schedules-phone.png" width="400"> | <img src="demo-settings-schedules-phone.png" width="400"> |
+| demo-status-desktop | <img src="../main/demo-status-desktop.png" width="400"> | <img src="demo-status-desktop.png" width="400"> |
+| demo-status-phone | <img src="../main/demo-status-phone.png" width="400"> | <img src="demo-status-phone.png" width="400"> |
 | events-desktop | <img src="../main/events-desktop.png" width="400"> | <img src="events-desktop.png" width="400"> |
 | events-edit-dark-desktop | <img src="../main/events-edit-dark-desktop.png" width="400"> | <img src="events-edit-dark-desktop.png" width="400"> |
 | events-edit-dark-phone | <img src="../main/events-edit-dark-phone.png" width="400"> | <img src="events-edit-dark-phone.png" width="400"> |
