@@ -1,4 +1,4 @@
-# pr-546 against main: 46 changed, 16 new, 0 gone
+# pr-546 against main: 48 changed, 16 new, 0 gone
 
 
 
@@ -14,6 +14,8 @@
 | docs-install-desktop | <img src="../main/docs-install-desktop.png" width="400"> | <img src="docs-install-desktop.png" width="400"> |
 | docs-settings-dark-desktop | <img src="../main/docs-settings-dark-desktop.png" width="400"> | <img src="docs-settings-dark-desktop.png" width="400"> |
 | docs-settings-desktop | <img src="../main/docs-settings-desktop.png" width="400"> | <img src="docs-settings-desktop.png" width="400"> |
+| motion-fold-dark-phone | <img src="../main/motion-fold-dark-phone.png" width="400"> | <img src="motion-fold-dark-phone.png" width="400"> |
+| motion-fold-phone | <img src="../main/motion-fold-phone.png" width="400"> | <img src="motion-fold-phone.png" width="400"> |
 | settings-models-dark-desktop | <img src="../main/settings-models-dark-desktop.png" width="400"> | <img src="settings-models-dark-desktop.png" width="400"> |
 | settings-models-dark-phone | <img src="../main/settings-models-dark-phone.png" width="400"> | <img src="settings-models-dark-phone.png" width="400"> |
 | settings-models-desktop | <img src="../main/settings-models-desktop.png" width="400"> | <img src="settings-models-desktop.png" width="400"> |
