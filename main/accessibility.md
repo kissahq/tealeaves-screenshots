@@ -355,6 +355,12 @@
 | ask-refused | page numbers are as wide as their list | yes |
 | ask-refused | every table has a name | yes |
 | ask-refused | Tab reaches every control, each with a ring and in view | yes |
+| ask-nothing-read | axe finds nothing, in light and dark, on a desktop and a phone | yes |
+| ask-nothing-read | nothing is wider than the screen, from 320 px | yes |
+| ask-nothing-read | nor with a font a tenth wider | yes |
+| ask-nothing-read | page numbers are as wide as their list | yes |
+| ask-nothing-read | every table has a name | yes |
+| ask-nothing-read | Tab reaches every control, each with a ring and in view | yes |
 | ask-waiting | axe finds nothing, in light and dark, on a desktop and a phone | yes |
 | ask-waiting | nothing is wider than the screen, from 320 px | yes |
 | ask-waiting | nor with a font a tenth wider | yes |
@@ -925,6 +931,12 @@
 | runs | page numbers are as wide as their list | yes |
 | runs | every table has a name | yes |
 | runs | Tab reaches every control, each with a ring and in view | yes |
+| runs-held | axe finds nothing, in light and dark, on a desktop and a phone | yes |
+| runs-held | nothing is wider than the screen, from 320 px | yes |
+| runs-held | nor with a font a tenth wider | yes |
+| runs-held | page numbers are as wide as their list | yes |
+| runs-held | every table has a name | yes |
+| runs-held | Tab reaches every control, each with a ring and in view | yes |
 | run | axe finds nothing, in light and dark, on a desktop and a phone | yes |
 | run | nothing is wider than the screen, from 320 px | yes |
 | run | nor with a font a tenth wider | yes |

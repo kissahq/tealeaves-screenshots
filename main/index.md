@@ -148,6 +148,8 @@
 | ask-embedding-outside | `/ask` | phone | ask-embedding-outside-phone.png |  |
 | ask-refused | `/ask` | desktop | ask-refused-desktop.png |  |
 | ask-refused | `/ask` | phone | ask-refused-phone.png |  |
+| ask-nothing-read | `/ask/1` | desktop | ask-nothing-read-desktop.png |  |
+| ask-nothing-read | `/ask/1` | phone | ask-nothing-read-phone.png |  |
 | ask-waiting | `/ask/2` | desktop | ask-waiting-desktop.png |  |
 | ask-waiting | `/ask/2` | phone | ask-waiting-phone.png |  |
 | ask-gpu-held | `/ask` | desktop | ask-gpu-held-desktop.png |  |
@@ -390,6 +392,8 @@
 | apps-calls-dark | `/apps/calls` | phone | apps-calls-dark-phone.png |  |
 | runs | `/runs` | desktop | runs-desktop.png |  |
 | runs | `/runs` | phone | runs-phone.png |  |
+| runs-held | `/runs` | desktop | runs-held-desktop.png |  |
+| runs-held | `/runs` | phone | runs-held-phone.png |  |
 | run | `/runs/1` | desktop | run-desktop.png |  |
 | run | `/runs/1` | phone | run-phone.png |  |
 | run-checked | `/runs/2` | desktop | run-checked-desktop.png |  |
