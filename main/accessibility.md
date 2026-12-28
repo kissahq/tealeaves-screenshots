@@ -685,6 +685,24 @@
 | settings-models-word-list | page numbers are as wide as their list | yes |
 | settings-models-word-list | every table has a name | yes |
 | settings-models-word-list | Tab reaches every control, each with a ring and in view | yes |
+| settings-models-tested | axe finds nothing, in light and dark, on a desktop and a phone | yes |
+| settings-models-tested | nothing is wider than the screen, from 320 px | yes |
+| settings-models-tested | nor with a font a tenth wider | yes |
+| settings-models-tested | page numbers are as wide as their list | yes |
+| settings-models-tested | every table has a name | yes |
+| settings-models-tested | Tab reaches every control, each with a ring and in view | yes |
+| settings-models-test-failed | axe finds nothing, in light and dark, on a desktop and a phone | yes |
+| settings-models-test-failed | nothing is wider than the screen, from 320 px | yes |
+| settings-models-test-failed | nor with a font a tenth wider | yes |
+| settings-models-test-failed | page numbers are as wide as their list | yes |
+| settings-models-test-failed | every table has a name | yes |
+| settings-models-test-failed | Tab reaches every control, each with a ring and in view | yes |
+| status-model-test-failed | axe finds nothing, in light and dark, on a desktop and a phone | yes |
+| status-model-test-failed | nothing is wider than the screen, from 320 px | yes |
+| status-model-test-failed | nor with a font a tenth wider | yes |
+| status-model-test-failed | page numbers are as wide as their list | yes |
+| status-model-test-failed | every table has a name | yes |
+| status-model-test-failed | Tab reaches every control, each with a ring and in view | yes |
 | settings-server | axe finds nothing, in light and dark, on a desktop and a phone | yes |
 | settings-server | nothing is wider than the screen, from 320 px | yes |
 | settings-server | nor with a font a tenth wider | yes |
