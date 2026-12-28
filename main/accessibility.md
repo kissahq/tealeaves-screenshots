@@ -67,6 +67,18 @@
 | recovery-s3-old-try | page numbers are as wide as their list | yes |
 | recovery-s3-old-try | every table has a name | yes |
 | recovery-s3-old-try | Tab reaches every control, each with a ring and in view | yes |
+| status-models-downloading | axe finds nothing, in light and dark, on a desktop and a phone | yes |
+| status-models-downloading | nothing is wider than the screen, from 320 px | yes |
+| status-models-downloading | nor with a font a tenth wider | yes |
+| status-models-downloading | page numbers are as wide as their list | yes |
+| status-models-downloading | every table has a name | yes |
+| status-models-downloading | Tab reaches every control, each with a ring and in view | yes |
+| status-model-not-downloaded | axe finds nothing, in light and dark, on a desktop and a phone | yes |
+| status-model-not-downloaded | nothing is wider than the screen, from 320 px | yes |
+| status-model-not-downloaded | nor with a font a tenth wider | yes |
+| status-model-not-downloaded | page numbers are as wide as their list | yes |
+| status-model-not-downloaded | every table has a name | yes |
+| status-model-not-downloaded | Tab reaches every control, each with a ring and in view | yes |
 | status-gpu-held | axe finds nothing, in light and dark, on a desktop and a phone | yes |
 | status-gpu-held | nothing is wider than the screen, from 320 px | yes |
 | status-gpu-held | nor with a font a tenth wider | yes |
@@ -679,6 +691,12 @@
 | settings-models-new | page numbers are as wide as their list | yes |
 | settings-models-new | every table has a name | yes |
 | settings-models-new | Tab reaches every control, each with a ring and in view | yes |
+| settings-models-downloading | axe finds nothing, in light and dark, on a desktop and a phone | yes |
+| settings-models-downloading | nothing is wider than the screen, from 320 px | yes |
+| settings-models-downloading | nor with a font a tenth wider | yes |
+| settings-models-downloading | page numbers are as wide as their list | yes |
+| settings-models-downloading | every table has a name | yes |
+| settings-models-downloading | Tab reaches every control, each with a ring and in view | yes |
 | settings-models-word-list | axe finds nothing, in light and dark, on a desktop and a phone | yes |
 | settings-models-word-list | nothing is wider than the screen, from 320 px | yes |
 | settings-models-word-list | nor with a font a tenth wider | yes |

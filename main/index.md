@@ -26,6 +26,10 @@
 | recovery | `/status/recovery` | phone | recovery-phone.png |  |
 | recovery-s3-old-try | `/status/recovery` | desktop | recovery-s3-old-try-desktop.png |  |
 | recovery-s3-old-try | `/status/recovery` | phone | recovery-s3-old-try-phone.png |  |
+| status-models-downloading | `/status` | desktop | status-models-downloading-desktop.png |  |
+| status-models-downloading | `/status` | phone | status-models-downloading-phone.png |  |
+| status-model-not-downloaded | `/status` | desktop | status-model-not-downloaded-desktop.png |  |
+| status-model-not-downloaded | `/status` | phone | status-model-not-downloaded-phone.png |  |
 | status-gpu-held | `/status` | desktop | status-gpu-held-desktop.png |  |
 | status-gpu-held | `/status` | phone | status-gpu-held-phone.png |  |
 | status-embedding-outside | `/status` | desktop | status-embedding-outside-desktop.png |  |
@@ -292,6 +296,8 @@
 | settings-models-wrong | `/settings/models` | phone | settings-models-wrong-phone.png |  |
 | settings-models-new | `/settings/models` | desktop | settings-models-new-desktop.png |  |
 | settings-models-new | `/settings/models` | phone | settings-models-new-phone.png |  |
+| settings-models-downloading | `/settings/models` | desktop | settings-models-downloading-desktop.png |  |
+| settings-models-downloading | `/settings/models` | phone | settings-models-downloading-phone.png |  |
 | settings-models-word-list | `/settings/models` | desktop | settings-models-word-list-desktop.png |  |
 | settings-models-word-list | `/settings/models` | phone | settings-models-word-list-phone.png |  |
 | settings-models-tested | `/settings/models` | desktop | settings-models-tested-desktop.png |  |
