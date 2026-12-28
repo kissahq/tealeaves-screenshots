@@ -300,6 +300,12 @@
 | settings-models-downloading | `/settings/models` | phone | settings-models-downloading-phone.png |  |
 | settings-models-word-list | `/settings/models` | desktop | settings-models-word-list-desktop.png |  |
 | settings-models-word-list | `/settings/models` | phone | settings-models-word-list-phone.png |  |
+| settings-models-tested | `/settings/models` | desktop | settings-models-tested-desktop.png |  |
+| settings-models-tested | `/settings/models` | phone | settings-models-tested-phone.png |  |
+| settings-models-test-failed | `/settings/models` | desktop | settings-models-test-failed-desktop.png |  |
+| settings-models-test-failed | `/settings/models` | phone | settings-models-test-failed-phone.png |  |
+| status-model-test-failed | `/status` | desktop | status-model-test-failed-desktop.png |  |
+| status-model-test-failed | `/status` | phone | status-model-test-failed-phone.png |  |
 | settings-server | `/settings/server` | desktop | settings-server-desktop.png |  |
 | settings-server | `/settings/server` | phone | settings-server-phone.png |  |
 | settings-server-dark | `/settings/server` | desktop | settings-server-dark-desktop.png |  |
