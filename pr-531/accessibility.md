@@ -960,7 +960,7 @@
 | demo-chats | nor with a font a tenth wider | yes |
 | demo-chats | page numbers are as wide as their list | yes |
 | demo-chats | every table has a name | yes |
-| demo-chats | Tab reaches every control, each with a ring and in view | **no**: `['never reached: <input type="radio" name="answer" value="skip" checked="">']` |
+| demo-chats | Tab reaches every control, each with a ring and in view | yes |
 | demo-apps | axe finds nothing, in light and dark, on a desktop and a phone | yes |
 | demo-apps | nothing is wider than the screen, from 320 px | yes |
 | demo-apps | nor with a font a tenth wider | yes |
