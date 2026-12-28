@@ -1,4 +1,4 @@
-# pr-553 against main: 16 changed, 6 new, 0 gone
+# pr-553 against main: 16 changed, 8 new, 0 gone
 
 
 
@@ -26,3 +26,5 @@
 | settings-models-switched-unknown-phone | new | <img src="settings-models-switched-unknown-phone.png" width="400"> |
 | settings-models-unknown-desktop | new | <img src="settings-models-unknown-desktop.png" width="400"> |
 | settings-models-unknown-phone | new | <img src="settings-models-unknown-phone.png" width="400"> |
+| settings-sharing-names-unknown-desktop | new | <img src="settings-sharing-names-unknown-desktop.png" width="400"> |
+| settings-sharing-names-unknown-phone | new | <img src="settings-sharing-names-unknown-phone.png" width="400"> |
