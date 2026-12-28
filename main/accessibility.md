@@ -151,6 +151,12 @@
 | person | page numbers are as wide as their list | yes |
 | person | every table has a name | yes |
 | person | Tab reaches every control, each with a ring and in view | yes |
+| person-little | axe finds nothing, in light and dark, on a desktop and a phone | yes |
+| person-little | nothing is wider than the screen, from 320 px | yes |
+| person-little | nor with a font a tenth wider | yes |
+| person-little | page numbers are as wide as their list | yes |
+| person-little | every table has a name | yes |
+| person-little | Tab reaches every control, each with a ring and in view | yes |
 | person-how-made | axe finds nothing, in light and dark, on a desktop and a phone | yes |
 | person-how-made | nothing is wider than the screen, from 320 px | yes |
 | person-how-made | nor with a font a tenth wider | yes |

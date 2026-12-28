@@ -60,6 +60,10 @@
 | person | `/people/2` | phone | person-phone.png |  |
 | person-dark | `/people/2` | desktop | person-dark-desktop.png |  |
 | person-dark | `/people/2` | phone | person-dark-phone.png |  |
+| person-little | `/people/12` | desktop | person-little-desktop.png |  |
+| person-little | `/people/12` | phone | person-little-phone.png |  |
+| person-little-dark | `/people/12` | desktop | person-little-dark-desktop.png |  |
+| person-little-dark | `/people/12` | phone | person-little-dark-phone.png |  |
 | person-how-made | `/people/2` | desktop | person-how-made-desktop.png |  |
 | person-how-made | `/people/2` | phone | person-how-made-phone.png |  |
 | you-how-made | `/you` | desktop | you-how-made-desktop.png |  |
