@@ -1,4 +1,4 @@
-# pr-549 against main: 92 changed, 0 new, 0 gone
+# pr-549 against main: 91 changed, 0 new, 0 gone
 
 
 
@@ -28,7 +28,6 @@
 | demo-person-phone | <img src="../main/demo-person-phone.png" width="400"> | <img src="demo-person-phone.png" width="400"> |
 | menu-open-desktop | <img src="../main/menu-open-desktop.png" width="400"> | <img src="menu-open-desktop.png" width="400"> |
 | menu-open-phone | <img src="../main/menu-open-phone.png" width="400"> | <img src="menu-open-phone.png" width="400"> |
-| motion-fold-dark-desktop | <img src="../main/motion-fold-dark-desktop.png" width="400"> | <img src="motion-fold-dark-desktop.png" width="400"> |
 | motion-fold-dark-phone | <img src="../main/motion-fold-dark-phone.png" width="400"> | <img src="motion-fold-dark-phone.png" width="400"> |
 | motion-fold-phone | <img src="../main/motion-fold-phone.png" width="400"> | <img src="motion-fold-phone.png" width="400"> |
 | overview-dark-desktop | <img src="../main/overview-dark-desktop.png" width="400"> | <img src="overview-dark-desktop.png" width="400"> |
