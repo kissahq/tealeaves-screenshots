@@ -120,9 +120,13 @@
 | phone, reduced motion | Discard puts everything back | yes |
 | phone, reduced motion | Save keeps it | yes |
 | phone, reduced motion | a progress bar jumps to its new figure | yes |
+| pictures | an opening fold moves (fold-desktop) | yes |
 | pictures | an opening fold stays inside the page (fold-desktop) | yes |
+| pictures | an opening fold moves (fold-phone) | yes |
 | pictures | an opening fold stays inside the page (fold-phone) | yes |
+| pictures | an opening fold moves (fold-dark-desktop) | yes |
 | pictures | an opening fold stays inside the page (fold-dark-desktop) | yes |
+| pictures | an opening fold moves (fold-dark-phone) | yes |
 | pictures | an opening fold stays inside the page (fold-dark-phone) | yes |
 | desktop | a refresh that brings nothing new moves nothing on Chats | yes |
 | desktop, reduced motion | a refresh that brings nothing new moves nothing on Chats | yes |
