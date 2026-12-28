@@ -79,6 +79,30 @@
 | status-model-not-downloaded | page numbers are as wide as their list | yes |
 | status-model-not-downloaded | every table has a name | yes |
 | status-model-not-downloaded | Tab reaches every control, each with a ring and in view | yes |
+| status-model-missing | axe finds nothing, in light and dark, on a desktop and a phone | yes |
+| status-model-missing | nothing is wider than the screen, from 320 px | yes |
+| status-model-missing | nor with a font a tenth wider | yes |
+| status-model-missing | page numbers are as wide as their list | yes |
+| status-model-missing | every table has a name | yes |
+| status-model-missing | Tab reaches every control, each with a ring and in view | yes |
+| overview-model-missing | axe finds nothing, in light and dark, on a desktop and a phone | yes |
+| overview-model-missing | nothing is wider than the screen, from 320 px | yes |
+| overview-model-missing | nor with a font a tenth wider | yes |
+| overview-model-missing | page numbers are as wide as their list | yes |
+| overview-model-missing | every table has a name | yes |
+| overview-model-missing | Tab reaches every control, each with a ring and in view | yes |
+| status-model-server-down | axe finds nothing, in light and dark, on a desktop and a phone | yes |
+| status-model-server-down | nothing is wider than the screen, from 320 px | yes |
+| status-model-server-down | nor with a font a tenth wider | yes |
+| status-model-server-down | page numbers are as wide as their list | yes |
+| status-model-server-down | every table has a name | yes |
+| status-model-server-down | Tab reaches every control, each with a ring and in view | yes |
+| settings-models-missing | axe finds nothing, in light and dark, on a desktop and a phone | yes |
+| settings-models-missing | nothing is wider than the screen, from 320 px | yes |
+| settings-models-missing | nor with a font a tenth wider | yes |
+| settings-models-missing | page numbers are as wide as their list | yes |
+| settings-models-missing | every table has a name | yes |
+| settings-models-missing | Tab reaches every control, each with a ring and in view | yes |
 | status-gpu-held | axe finds nothing, in light and dark, on a desktop and a phone | yes |
 | status-gpu-held | nothing is wider than the screen, from 320 px | yes |
 | status-gpu-held | nor with a font a tenth wider | yes |
