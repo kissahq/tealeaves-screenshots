@@ -190,6 +190,10 @@
 | import-history | `/import/history` | phone | import-history-phone.png |  |
 | import-one | `/import/history/1` | desktop | import-one-desktop.png |  |
 | import-one | `/import/history/1` | phone | import-one-phone.png |  |
+| import-one-own-messages | `/import/history/1` | desktop | import-one-own-messages-desktop.png |  |
+| import-one-own-messages | `/import/history/1` | phone | import-one-own-messages-phone.png |  |
+| import-one-taken-as-you | `/import/history/1` | desktop | import-one-taken-as-you-desktop.png |  |
+| import-one-taken-as-you | `/import/history/1` | phone | import-one-taken-as-you-phone.png |  |
 | import-one-pull | `/import/history/3` | desktop | import-one-pull-desktop.png |  |
 | import-one-pull | `/import/history/3` | phone | import-one-pull-phone.png |  |
 | import-one-pull-dark | `/import/history/4` | desktop | import-one-pull-dark-desktop.png |  |
@@ -204,6 +208,8 @@
 | import | `/import` | phone | import-phone.png |  |
 | import-dark | `/import` | desktop | import-dark-desktop.png |  |
 | import-dark | `/import` | phone | import-dark-phone.png |  |
+| import-other-kinds | `/import` | desktop | import-other-kinds-desktop.png |  |
+| import-other-kinds | `/import` | phone | import-other-kinds-phone.png |  |
 | import-nightly | `/import` | desktop | import-nightly-desktop.png |  |
 | import-nightly | `/import` | phone | import-nightly-phone.png |  |
 | import-not-connected | `/import` | desktop | import-not-connected-desktop.png |  |

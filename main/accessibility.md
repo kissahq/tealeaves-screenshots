@@ -475,6 +475,18 @@
 | import-one | page numbers are as wide as their list | yes |
 | import-one | every table has a name | yes |
 | import-one | Tab reaches every control, each with a ring and in view | yes |
+| import-one-own-messages | axe finds nothing, in light and dark, on a desktop and a phone | yes |
+| import-one-own-messages | nothing is wider than the screen, from 320 px | yes |
+| import-one-own-messages | nor with a font a tenth wider | yes |
+| import-one-own-messages | page numbers are as wide as their list | yes |
+| import-one-own-messages | every table has a name | yes |
+| import-one-own-messages | Tab reaches every control, each with a ring and in view | yes |
+| import-one-taken-as-you | axe finds nothing, in light and dark, on a desktop and a phone | yes |
+| import-one-taken-as-you | nothing is wider than the screen, from 320 px | yes |
+| import-one-taken-as-you | nor with a font a tenth wider | yes |
+| import-one-taken-as-you | page numbers are as wide as their list | yes |
+| import-one-taken-as-you | every table has a name | yes |
+| import-one-taken-as-you | Tab reaches every control, each with a ring and in view | yes |
 | import-one-pull | axe finds nothing, in light and dark, on a desktop and a phone | yes |
 | import-one-pull | nothing is wider than the screen, from 320 px | yes |
 | import-one-pull | nor with a font a tenth wider | yes |
@@ -505,6 +517,12 @@
 | import | page numbers are as wide as their list | yes |
 | import | every table has a name | yes |
 | import | Tab reaches every control, each with a ring and in view | yes |
+| import-other-kinds | axe finds nothing, in light and dark, on a desktop and a phone | yes |
+| import-other-kinds | nothing is wider than the screen, from 320 px | yes |
+| import-other-kinds | nor with a font a tenth wider | yes |
+| import-other-kinds | page numbers are as wide as their list | yes |
+| import-other-kinds | every table has a name | yes |
+| import-other-kinds | Tab reaches every control, each with a ring and in view | yes |
 | import-nightly | axe finds nothing, in light and dark, on a desktop and a phone | yes |
 | import-nightly | nothing is wider than the screen, from 320 px | yes |
 | import-nightly | nor with a font a tenth wider | yes |
