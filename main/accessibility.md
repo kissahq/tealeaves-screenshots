@@ -367,6 +367,12 @@
 | conversation | page numbers are as wide as their list | yes |
 | conversation | every table has a name | yes |
 | conversation | Tab reaches every control, each with a ring and in view | yes |
+| conversation-outside-summary | axe finds nothing, in light and dark, on a desktop and a phone | yes |
+| conversation-outside-summary | nothing is wider than the screen, from 320 px | yes |
+| conversation-outside-summary | nor with a font a tenth wider | yes |
+| conversation-outside-summary | page numbers are as wide as their list | yes |
+| conversation-outside-summary | every table has a name | yes |
+| conversation-outside-summary | Tab reaches every control, each with a ring and in view | yes |
 | chats | axe finds nothing, in light and dark, on a desktop and a phone | yes |
 | chats | nothing is wider than the screen, from 320 px | yes |
 | chats | nor with a font a tenth wider | yes |

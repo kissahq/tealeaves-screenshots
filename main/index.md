@@ -148,6 +148,8 @@
 | ask-all | `/ask/all` | phone | ask-all-phone.png |  |
 | conversation | `/conversations/130` | desktop | conversation-desktop.png |  |
 | conversation | `/conversations/130` | phone | conversation-phone.png |  |
+| conversation-outside-summary | `/conversations/130` | desktop | conversation-outside-summary-desktop.png |  |
+| conversation-outside-summary | `/conversations/130` | phone | conversation-outside-summary-phone.png |  |
 | chats | `/chats` | desktop | chats-desktop.png |  |
 | chats | `/chats` | phone | chats-phone.png |  |
 | chats-dark | `/chats` | desktop | chats-dark-desktop.png |  |
