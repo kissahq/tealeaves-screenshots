@@ -1,6 +1,6 @@
 # pr-549 against main: 91 changed, 0 new, 0 gone
 
-
+Main's pictures are of e0e4f8be, and this run has main at 9d9e1fa6: what changed on main in between is listed too.
 
 | Picture | Before | After |
 |---|---|---|
