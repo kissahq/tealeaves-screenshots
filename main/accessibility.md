@@ -619,6 +619,12 @@
 | requests-checks-outside | page numbers are as wide as their list | yes |
 | requests-checks-outside | every table has a name | yes |
 | requests-checks-outside | Tab reaches every control, each with a ring and in view | yes |
+| requests-checks-unknown | axe finds nothing, in light and dark, on a desktop and a phone | yes |
+| requests-checks-unknown | nothing is wider than the screen, from 320 px | yes |
+| requests-checks-unknown | nor with a font a tenth wider | yes |
+| requests-checks-unknown | page numbers are as wide as their list | yes |
+| requests-checks-unknown | every table has a name | yes |
+| requests-checks-unknown | Tab reaches every control, each with a ring and in view | yes |
 | requests-checks-text | axe finds nothing, in light and dark, on a desktop and a phone | yes |
 | requests-checks-text | nothing is wider than the screen, from 320 px | yes |
 | requests-checks-text | nor with a font a tenth wider | yes |
@@ -697,6 +703,12 @@
 | settings-sharing-yes | page numbers are as wide as their list | yes |
 | settings-sharing-yes | every table has a name | yes |
 | settings-sharing-yes | Tab reaches every control, each with a ring and in view | yes |
+| settings-sharing-names-unknown | axe finds nothing, in light and dark, on a desktop and a phone | yes |
+| settings-sharing-names-unknown | nothing is wider than the screen, from 320 px | yes |
+| settings-sharing-names-unknown | nor with a font a tenth wider | yes |
+| settings-sharing-names-unknown | page numbers are as wide as their list | yes |
+| settings-sharing-names-unknown | every table has a name | yes |
+| settings-sharing-names-unknown | Tab reaches every control, each with a ring and in view | yes |
 | settings-models | axe finds nothing, in light and dark, on a desktop and a phone | yes |
 | settings-models | nothing is wider than the screen, from 320 px | yes |
 | settings-models | nor with a font a tenth wider | yes |
@@ -715,6 +727,12 @@
 | settings-models-new | page numbers are as wide as their list | yes |
 | settings-models-new | every table has a name | yes |
 | settings-models-new | Tab reaches every control, each with a ring and in view | yes |
+| settings-models-unknown | axe finds nothing, in light and dark, on a desktop and a phone | yes |
+| settings-models-unknown | nothing is wider than the screen, from 320 px | yes |
+| settings-models-unknown | nor with a font a tenth wider | yes |
+| settings-models-unknown | page numbers are as wide as their list | yes |
+| settings-models-unknown | every table has a name | yes |
+| settings-models-unknown | Tab reaches every control, each with a ring and in view | yes |
 | settings-models-downloading | axe finds nothing, in light and dark, on a desktop and a phone | yes |
 | settings-models-downloading | nothing is wider than the screen, from 320 px | yes |
 | settings-models-downloading | nor with a font a tenth wider | yes |
@@ -775,6 +793,12 @@
 | status-models-switched-outside | page numbers are as wide as their list | yes |
 | status-models-switched-outside | every table has a name | yes |
 | status-models-switched-outside | Tab reaches every control, each with a ring and in view | yes |
+| settings-models-switched-unknown | axe finds nothing, in light and dark, on a desktop and a phone | yes |
+| settings-models-switched-unknown | nothing is wider than the screen, from 320 px | yes |
+| settings-models-switched-unknown | nor with a font a tenth wider | yes |
+| settings-models-switched-unknown | page numbers are as wide as their list | yes |
+| settings-models-switched-unknown | every table has a name | yes |
+| settings-models-switched-unknown | Tab reaches every control, each with a ring and in view | yes |
 | status-models-switched | axe finds nothing, in light and dark, on a desktop and a phone | yes |
 | status-models-switched | nothing is wider than the screen, from 320 px | yes |
 | status-models-switched | nor with a font a tenth wider | yes |

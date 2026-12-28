@@ -254,6 +254,8 @@
 | requests-checks-dark | `/requests/checks` | phone | requests-checks-dark-phone.png |  |
 | requests-checks-outside | `/requests/checks` | desktop | requests-checks-outside-desktop.png |  |
 | requests-checks-outside | `/requests/checks` | phone | requests-checks-outside-phone.png |  |
+| requests-checks-unknown | `/requests/checks` | desktop | requests-checks-unknown-desktop.png |  |
+| requests-checks-unknown | `/requests/checks` | phone | requests-checks-unknown-phone.png |  |
 | requests-checks-text | `/requests/checks?text=Lunch+with+Mei+Ling+Tan+at+noon%3F` | desktop | requests-checks-text-desktop.png |  |
 | requests-checks-text | `/requests/checks?text=Lunch+with+Mei+Ling+Tan+at+noon%3F` | phone | requests-checks-text-phone.png |  |
 | requests-names | `/requests/names` | desktop | requests-names-desktop.png |  |
@@ -298,6 +300,8 @@
 | settings-sharing-yes | `/settings/sharing` | phone | settings-sharing-yes-phone.png |  |
 | settings-sharing-yes-dark | `/settings/sharing` | desktop | settings-sharing-yes-dark-desktop.png |  |
 | settings-sharing-yes-dark | `/settings/sharing` | phone | settings-sharing-yes-dark-phone.png |  |
+| settings-sharing-names-unknown | `/settings/sharing` | desktop | settings-sharing-names-unknown-desktop.png |  |
+| settings-sharing-names-unknown | `/settings/sharing` | phone | settings-sharing-names-unknown-phone.png |  |
 | settings-models | `/settings/models` | desktop | settings-models-desktop.png |  |
 | settings-models | `/settings/models` | phone | settings-models-phone.png |  |
 | settings-models-dark | `/settings/models` | desktop | settings-models-dark-desktop.png |  |
@@ -306,6 +310,8 @@
 | settings-models-wrong | `/settings/models` | phone | settings-models-wrong-phone.png |  |
 | settings-models-new | `/settings/models` | desktop | settings-models-new-desktop.png |  |
 | settings-models-new | `/settings/models` | phone | settings-models-new-phone.png |  |
+| settings-models-unknown | `/settings/models` | desktop | settings-models-unknown-desktop.png |  |
+| settings-models-unknown | `/settings/models` | phone | settings-models-unknown-phone.png |  |
 | settings-models-downloading | `/settings/models` | desktop | settings-models-downloading-desktop.png |  |
 | settings-models-downloading | `/settings/models` | phone | settings-models-downloading-phone.png |  |
 | settings-models-word-list | `/settings/models` | desktop | settings-models-word-list-desktop.png |  |
@@ -328,6 +334,8 @@
 | settings-models-make-again-outside | `/settings/models` | phone | settings-models-make-again-outside-phone.png |  |
 | status-models-switched-outside | `/status` | desktop | status-models-switched-outside-desktop.png |  |
 | status-models-switched-outside | `/status` | phone | status-models-switched-outside-phone.png |  |
+| settings-models-switched-unknown | `/settings/models` | desktop | settings-models-switched-unknown-desktop.png |  |
+| settings-models-switched-unknown | `/settings/models` | phone | settings-models-switched-unknown-phone.png |  |
 | status-models-switched | `/status` | desktop | status-models-switched-desktop.png |  |
 | status-models-switched | `/status` | phone | status-models-switched-phone.png |  |
 | status-models-switched-dark | `/status` | desktop | status-models-switched-dark-desktop.png |  |
