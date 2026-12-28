@@ -318,6 +318,8 @@
 | settings-importing-env | `/settings/importing` | phone | settings-importing-env-phone.png |  |
 | settings-server-env | `/settings/server` | desktop | settings-server-env-desktop.png |  |
 | settings-server-env | `/settings/server` | phone | settings-server-env-phone.png |  |
+| settings-server-reader | `/settings/server` | desktop | settings-server-reader-desktop.png |  |
+| settings-server-reader | `/settings/server` | phone | settings-server-reader-phone.png |  |
 | status-env-wrong | `/status` | desktop | status-env-wrong-desktop.png |  |
 | status-env-wrong | `/status` | phone | status-env-wrong-phone.png |  |
 | apps | `/apps` | desktop | apps-desktop.png |  |

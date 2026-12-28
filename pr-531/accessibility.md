@@ -751,6 +751,12 @@
 | settings-server-env | page numbers are as wide as their list | yes |
 | settings-server-env | every table has a name | yes |
 | settings-server-env | Tab reaches every control, each with a ring and in view | yes |
+| settings-server-reader | axe finds nothing, in light and dark, on a desktop and a phone | yes |
+| settings-server-reader | nothing is wider than the screen, from 320 px | yes |
+| settings-server-reader | nor with a font a tenth wider | yes |
+| settings-server-reader | page numbers are as wide as their list | yes |
+| settings-server-reader | every table has a name | yes |
+| settings-server-reader | Tab reaches every control, each with a ring and in view | yes |
 | status-env-wrong | axe finds nothing, in light and dark, on a desktop and a phone | yes |
 | status-env-wrong | nothing is wider than the screen, from 320 px | yes |
 | status-env-wrong | nor with a font a tenth wider | yes |
