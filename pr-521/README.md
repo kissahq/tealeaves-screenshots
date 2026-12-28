@@ -96,7 +96,7 @@
 | checks-short-phone | <img src="../main/checks-short-phone.png" width="400"> | <img src="checks-short-phone.png" width="400"> |
 | checks-traits-desktop | <img src="../main/checks-traits-desktop.png" width="400"> | <img src="checks-traits-desktop.png" width="400"> |
 | checks-traits-phone | <img src="../main/checks-traits-phone.png" width="400"> | <img src="checks-traits-phone.png" width="400"> |
-| docs-search-desktop | <img src="../main/docs-search-desktop.png" width="400"> | <img src="docs-search-desktop.png" width="400"> |
+| docs-search-dark-desktop | <img src="../main/docs-search-dark-desktop.png" width="400"> | <img src="docs-search-dark-desktop.png" width="400"> |
 | events-desktop | <img src="../main/events-desktop.png" width="400"> | <img src="events-desktop.png" width="400"> |
 | events-edit-dark-desktop | <img src="../main/events-edit-dark-desktop.png" width="400"> | <img src="events-edit-dark-desktop.png" width="400"> |
 | events-edit-dark-phone | <img src="../main/events-edit-dark-phone.png" width="400"> | <img src="events-edit-dark-phone.png" width="400"> |
