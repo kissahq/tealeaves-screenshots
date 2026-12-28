@@ -4,4 +4,4 @@
 
 | Picture | Before | After |
 |---|---|---|
-| docs-search-dark-desktop | <img src="../main/docs-search-dark-desktop.png" width="400"> | <img src="docs-search-dark-desktop.png" width="400"> |
+| motion-fold-desktop | <img src="../main/motion-fold-desktop.png" width="400"> | <img src="motion-fold-desktop.png" width="400"> |
