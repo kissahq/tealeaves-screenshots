@@ -931,3 +931,87 @@
 | not-found | page numbers are as wide as their list | yes |
 | not-found | every table has a name | yes |
 | not-found | Tab reaches every control, each with a ring and in view | yes |
+| demo-overview | axe finds nothing, in light and dark, on a desktop and a phone | yes |
+| demo-overview | nothing is wider than the screen, from 320 px | yes |
+| demo-overview | nor with a font a tenth wider | yes |
+| demo-overview | page numbers are as wide as their list | yes |
+| demo-overview | every table has a name | yes |
+| demo-overview | Tab reaches every control, each with a ring and in view | yes |
+| demo-status | axe finds nothing, in light and dark, on a desktop and a phone | yes |
+| demo-status | nothing is wider than the screen, from 320 px | yes |
+| demo-status | nor with a font a tenth wider | yes |
+| demo-status | page numbers are as wide as their list | yes |
+| demo-status | every table has a name | yes |
+| demo-status | Tab reaches every control, each with a ring and in view | yes |
+| demo-import | axe finds nothing, in light and dark, on a desktop and a phone | yes |
+| demo-import | nothing is wider than the screen, from 320 px | yes |
+| demo-import | nor with a font a tenth wider | yes |
+| demo-import | page numbers are as wide as their list | yes |
+| demo-import | every table has a name | yes |
+| demo-import | Tab reaches every control, each with a ring and in view | yes |
+| demo-ask | axe finds nothing, in light and dark, on a desktop and a phone | yes |
+| demo-ask | nothing is wider than the screen, from 320 px | yes |
+| demo-ask | nor with a font a tenth wider | yes |
+| demo-ask | page numbers are as wide as their list | yes |
+| demo-ask | every table has a name | yes |
+| demo-ask | Tab reaches every control, each with a ring and in view | yes |
+| demo-ask-waiting | axe finds nothing, in light and dark, on a desktop and a phone | yes |
+| demo-ask-waiting | nothing is wider than the screen, from 320 px | yes |
+| demo-ask-waiting | nor with a font a tenth wider | yes |
+| demo-ask-waiting | page numbers are as wide as their list | yes |
+| demo-ask-waiting | every table has a name | yes |
+| demo-ask-waiting | Tab reaches every control, each with a ring and in view | yes |
+| demo-chats | axe finds nothing, in light and dark, on a desktop and a phone | yes |
+| demo-chats | nothing is wider than the screen, from 320 px | yes |
+| demo-chats | nor with a font a tenth wider | yes |
+| demo-chats | page numbers are as wide as their list | yes |
+| demo-chats | every table has a name | yes |
+| demo-chats | Tab reaches every control, each with a ring and in view | yes |
+| demo-apps | axe finds nothing, in light and dark, on a desktop and a phone | yes |
+| demo-apps | nothing is wider than the screen, from 320 px | yes |
+| demo-apps | nor with a font a tenth wider | yes |
+| demo-apps | page numbers are as wide as their list | yes |
+| demo-apps | every table has a name | yes |
+| demo-apps | Tab reaches every control, each with a ring and in view | yes |
+| demo-settings-models | axe finds nothing, in light and dark, on a desktop and a phone | yes |
+| demo-settings-models | nothing is wider than the screen, from 320 px | yes |
+| demo-settings-models | nor with a font a tenth wider | yes |
+| demo-settings-models | page numbers are as wide as their list | yes |
+| demo-settings-models | every table has a name | yes |
+| demo-settings-models | Tab reaches every control, each with a ring and in view | yes |
+| demo-settings-analysis | axe finds nothing, in light and dark, on a desktop and a phone | yes |
+| demo-settings-analysis | nothing is wider than the screen, from 320 px | yes |
+| demo-settings-analysis | nor with a font a tenth wider | yes |
+| demo-settings-analysis | page numbers are as wide as their list | yes |
+| demo-settings-analysis | every table has a name | yes |
+| demo-settings-analysis | Tab reaches every control, each with a ring and in view | yes |
+| demo-settings-schedules | axe finds nothing, in light and dark, on a desktop and a phone | yes |
+| demo-settings-schedules | nothing is wider than the screen, from 320 px | yes |
+| demo-settings-schedules | nor with a font a tenth wider | yes |
+| demo-settings-schedules | page numbers are as wide as their list | yes |
+| demo-settings-schedules | every table has a name | yes |
+| demo-settings-schedules | Tab reaches every control, each with a ring and in view | yes |
+| demo-person | axe finds nothing, in light and dark, on a desktop and a phone | yes |
+| demo-person | nothing is wider than the screen, from 320 px | yes |
+| demo-person | nor with a font a tenth wider | yes |
+| demo-person | page numbers are as wide as their list | yes |
+| demo-person | every table has a name | yes |
+| demo-person | Tab reaches every control, each with a ring and in view | yes |
+| demo-run | axe finds nothing, in light and dark, on a desktop and a phone | yes |
+| demo-run | nothing is wider than the screen, from 320 px | yes |
+| demo-run | nor with a font a tenth wider | yes |
+| demo-run | page numbers are as wide as their list | yes |
+| demo-run | every table has a name | yes |
+| demo-run | Tab reaches every control, each with a ring and in view | yes |
+| demo-checks-reviewer | axe finds nothing, in light and dark, on a desktop and a phone | yes |
+| demo-checks-reviewer | nothing is wider than the screen, from 320 px | yes |
+| demo-checks-reviewer | nor with a font a tenth wider | yes |
+| demo-checks-reviewer | page numbers are as wide as their list | yes |
+| demo-checks-reviewer | every table has a name | yes |
+| demo-checks-reviewer | Tab reaches every control, each with a ring and in view | yes |
+| demo-sign-in | axe finds nothing, in light and dark, on a desktop and a phone | yes |
+| demo-sign-in | nothing is wider than the screen, from 320 px | yes |
+| demo-sign-in | nor with a font a tenth wider | yes |
+| demo-sign-in | page numbers are as wide as their list | yes |
+| demo-sign-in | every table has a name | yes |
+| demo-sign-in | Tab reaches every control, each with a ring and in view | yes |
