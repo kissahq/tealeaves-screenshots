@@ -19,6 +19,12 @@
 | overview-nothing-open | page numbers are as wide as their list | yes |
 | overview-nothing-open | every table has a name | yes |
 | overview-nothing-open | Tab reaches every control, each with a ring and in view | yes |
+| overview-setting-up | axe finds nothing, in light and dark, on a desktop and a phone | yes |
+| overview-setting-up | nothing is wider than the screen, from 320 px | yes |
+| overview-setting-up | nor with a font a tenth wider | yes |
+| overview-setting-up | page numbers are as wide as their list | yes |
+| overview-setting-up | every table has a name | yes |
+| overview-setting-up | Tab reaches every control, each with a ring and in view | yes |
 | overview-jobs-waiting | axe finds nothing, in light and dark, on a desktop and a phone | yes |
 | overview-jobs-waiting | nothing is wider than the screen, from 320 px | yes |
 | overview-jobs-waiting | nor with a font a tenth wider | yes |
@@ -433,6 +439,12 @@
 | chat-delete | page numbers are as wide as their list | yes |
 | chat-delete | every table has a name | yes |
 | chat-delete | Tab reaches every control, each with a ring and in view | yes |
+| person-merged | axe finds nothing, in light and dark, on a desktop and a phone | yes |
+| person-merged | nothing is wider than the screen, from 320 px | yes |
+| person-merged | nor with a font a tenth wider | yes |
+| person-merged | page numbers are as wide as their list | yes |
+| person-merged | every table has a name | yes |
+| person-merged | Tab reaches every control, each with a ring and in view | yes |
 | person-forget | axe finds nothing, in light and dark, on a desktop and a phone | yes |
 | person-forget | nothing is wider than the screen, from 320 px | yes |
 | person-forget | nor with a font a tenth wider | yes |
