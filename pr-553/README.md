@@ -1,4 +1,4 @@
-# pr-553 against main: 16 changed, 8 new, 0 gone
+# pr-553 against main: 19 changed, 8 new, 0 gone
 
 
 
@@ -6,6 +6,9 @@
 |---|---|---|
 | ask-waiting-names-unchecked-desktop | <img src="../main/ask-waiting-names-unchecked-desktop.png" width="400"> | <img src="ask-waiting-names-unchecked-desktop.png" width="400"> |
 | ask-waiting-names-unchecked-phone | <img src="../main/ask-waiting-names-unchecked-phone.png" width="400"> | <img src="ask-waiting-names-unchecked-phone.png" width="400"> |
+| motion-fold-dark-phone | <img src="../main/motion-fold-dark-phone.png" width="400"> | <img src="motion-fold-dark-phone.png" width="400"> |
+| motion-fold-phone | <img src="../main/motion-fold-phone.png" width="400"> | <img src="motion-fold-phone.png" width="400"> |
+| person-how-made-desktop | <img src="../main/person-how-made-desktop.png" width="400"> | <img src="person-how-made-desktop.png" width="400"> |
 | requests-checks-dark-desktop | <img src="../main/requests-checks-dark-desktop.png" width="400"> | <img src="requests-checks-dark-desktop.png" width="400"> |
 | requests-checks-dark-phone | <img src="../main/requests-checks-dark-phone.png" width="400"> | <img src="requests-checks-dark-phone.png" width="400"> |
 | requests-checks-desktop | <img src="../main/requests-checks-desktop.png" width="400"> | <img src="requests-checks-desktop.png" width="400"> |
