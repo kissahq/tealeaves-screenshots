@@ -8,7 +8,7 @@
 | chats-selected-dark-phone | <img src="../main/chats-selected-dark-phone.png" width="400"> | <img src="chats-selected-dark-phone.png" width="400"> |
 | chats-selected-desktop | <img src="../main/chats-selected-desktop.png" width="400"> | <img src="chats-selected-desktop.png" width="400"> |
 | chats-selected-phone | <img src="../main/chats-selected-phone.png" width="400"> | <img src="chats-selected-phone.png" width="400"> |
-| motion-fold-phone | <img src="../main/motion-fold-phone.png" width="400"> | <img src="motion-fold-phone.png" width="400"> |
+| docs-search-dark-phone | <img src="../main/docs-search-dark-phone.png" width="400"> | <img src="docs-search-dark-phone.png" width="400"> |
 | readme-status-dark-desktop | <img src="../main/readme-status-dark-desktop.png" width="400"> | <img src="readme-status-dark-desktop.png" width="400"> |
 | readme-status-desktop | <img src="../main/readme-status-desktop.png" width="400"> | <img src="readme-status-desktop.png" width="400"> |
 | status-backup-failed-desktop | <img src="../main/status-backup-failed-desktop.png" width="400"> | <img src="status-backup-failed-desktop.png" width="400"> |
