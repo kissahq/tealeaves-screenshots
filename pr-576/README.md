@@ -1,6 +1,6 @@
-# pr-576 against main: 79 changed, 8 new, 0 gone
+# pr-576 against main: 80 changed, 24 new, 0 gone
 
-
+Main's pictures are of 230f781b, and this run has main at 78bd5cdd: what changed on main in between is listed too.
 
 | Picture | Before | After |
 |---|---|---|
@@ -15,6 +15,7 @@
 | docs-settings-dark-phone | <img src="../main/docs-settings-dark-phone.png" width="400"> | <img src="docs-settings-dark-phone.png" width="400"> |
 | docs-settings-desktop | <img src="../main/docs-settings-desktop.png" width="400"> | <img src="docs-settings-desktop.png" width="400"> |
 | docs-settings-phone | <img src="../main/docs-settings-phone.png" width="400"> | <img src="docs-settings-phone.png" width="400"> |
+| motion-fold-dark-desktop | <img src="../main/motion-fold-dark-desktop.png" width="400"> | <img src="motion-fold-dark-desktop.png" width="400"> |
 | settings-account-dark-desktop | <img src="../main/settings-account-dark-desktop.png" width="400"> | <img src="settings-account-dark-desktop.png" width="400"> |
 | settings-account-dark-phone | <img src="../main/settings-account-dark-phone.png" width="400"> | <img src="settings-account-dark-phone.png" width="400"> |
 | settings-account-desktop | <img src="../main/settings-account-desktop.png" width="400"> | <img src="settings-account-desktop.png" width="400"> |
@@ -83,6 +84,22 @@
 | settings-signin-dark-desktop | <img src="../main/settings-signin-dark-desktop.png" width="400"> | <img src="settings-signin-dark-desktop.png" width="400"> |
 | settings-signin-deploy-desktop | <img src="../main/settings-signin-deploy-desktop.png" width="400"> | <img src="settings-signin-deploy-desktop.png" width="400"> |
 | settings-signin-desktop | <img src="../main/settings-signin-desktop.png" width="400"> | <img src="settings-signin-desktop.png" width="400"> |
+| readme-conversation-dark-desktop | new | <img src="readme-conversation-dark-desktop.png" width="400"> |
+| readme-conversation-dark-phone | new | <img src="readme-conversation-dark-phone.png" width="400"> |
+| readme-conversation-desktop | new | <img src="readme-conversation-desktop.png" width="400"> |
+| readme-conversation-phone | new | <img src="readme-conversation-phone.png" width="400"> |
+| readme-overview-dark-desktop | new | <img src="readme-overview-dark-desktop.png" width="400"> |
+| readme-overview-dark-phone | new | <img src="readme-overview-dark-phone.png" width="400"> |
+| readme-overview-desktop | new | <img src="readme-overview-desktop.png" width="400"> |
+| readme-overview-phone | new | <img src="readme-overview-phone.png" width="400"> |
+| readme-person-dark-desktop | new | <img src="readme-person-dark-desktop.png" width="400"> |
+| readme-person-dark-phone | new | <img src="readme-person-dark-phone.png" width="400"> |
+| readme-person-desktop | new | <img src="readme-person-desktop.png" width="400"> |
+| readme-person-phone | new | <img src="readme-person-phone.png" width="400"> |
+| readme-status-dark-desktop | new | <img src="readme-status-dark-desktop.png" width="400"> |
+| readme-status-dark-phone | new | <img src="readme-status-dark-phone.png" width="400"> |
+| readme-status-desktop | new | <img src="readme-status-desktop.png" width="400"> |
+| readme-status-phone | new | <img src="readme-status-phone.png" width="400"> |
 | settings-checks-details-desktop | new | <img src="settings-checks-details-desktop.png" width="400"> |
 | settings-checks-details-phone | new | <img src="settings-checks-details-phone.png" width="400"> |
 | settings-importing-details-desktop | new | <img src="settings-importing-details-desktop.png" width="400"> |
