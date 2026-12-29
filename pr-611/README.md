@@ -1,4 +1,4 @@
-# pr-611 against main: 21 changed, 2 new, 0 gone
+# pr-611 against main: 20 changed, 2 new, 0 gone
 
 
 
@@ -6,7 +6,6 @@
 |---|---|---|
 | demo-requests-checks-desktop | <img src="../main/demo-requests-checks-desktop.png" width="400"> | <img src="demo-requests-checks-desktop.png" width="400"> |
 | demo-requests-checks-phone | <img src="../main/demo-requests-checks-phone.png" width="400"> | <img src="demo-requests-checks-phone.png" width="400"> |
-| motion-fold-dark-phone | <img src="../main/motion-fold-dark-phone.png" width="400"> | <img src="motion-fold-dark-phone.png" width="400"> |
 | no-model-checks-desktop | <img src="../main/no-model-checks-desktop.png" width="400"> | <img src="no-model-checks-desktop.png" width="400"> |
 | no-model-checks-phone | <img src="../main/no-model-checks-phone.png" width="400"> | <img src="no-model-checks-phone.png" width="400"> |
 | no-model-settings-models-desktop | <img src="../main/no-model-settings-models-desktop.png" width="400"> | <img src="no-model-settings-models-desktop.png" width="400"> |
