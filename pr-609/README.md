@@ -1,4 +1,4 @@
-# pr-609 against main: 51 changed, 0 new, 0 gone
+# pr-609 against main: 50 changed, 0 new, 0 gone
 
 
 
@@ -8,7 +8,6 @@
 | demo-person-phone | <img src="../main/demo-person-phone.png" width="400"> | <img src="demo-person-phone.png" width="400"> |
 | demo-run-desktop | <img src="../main/demo-run-desktop.png" width="400"> | <img src="demo-run-desktop.png" width="400"> |
 | demo-run-phone | <img src="../main/demo-run-phone.png" width="400"> | <img src="demo-run-phone.png" width="400"> |
-| docs-search-desktop | <img src="../main/docs-search-desktop.png" width="400"> | <img src="docs-search-desktop.png" width="400"> |
 | findings-dark-desktop | <img src="../main/findings-dark-desktop.png" width="400"> | <img src="findings-dark-desktop.png" width="400"> |
 | findings-dark-phone | <img src="../main/findings-dark-phone.png" width="400"> | <img src="findings-dark-phone.png" width="400"> |
 | findings-desktop | <img src="../main/findings-desktop.png" width="400"> | <img src="findings-desktop.png" width="400"> |
