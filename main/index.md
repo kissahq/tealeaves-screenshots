@@ -262,6 +262,8 @@
 | import-one-key | `/import` | phone | import-one-key-phone.png |  |
 | import-wrong-file | `/import?upload_error=not_export` | desktop | import-wrong-file-desktop.png |  |
 | import-wrong-file | `/import?upload_error=not_export` | phone | import-wrong-file-phone.png |  |
+| import-known-file | `/import?duplicate=17+Dec+2026&own_name=1` | desktop | import-known-file-desktop.png |  |
+| import-known-file | `/import?duplicate=17+Dec+2026&own_name=1` | phone | import-known-file-phone.png |  |
 | requests | `/requests` | desktop | requests-desktop.png |  |
 | requests | `/requests` | phone | requests-phone.png |  |
 | requests-dark | `/requests` | desktop | requests-dark-desktop.png |  |

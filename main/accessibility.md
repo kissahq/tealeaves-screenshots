@@ -613,6 +613,12 @@
 | import-wrong-file | page numbers are as wide as their list | yes |
 | import-wrong-file | every table has a name | yes |
 | import-wrong-file | Tab reaches every control, each with a ring and in view | yes |
+| import-known-file | axe finds nothing, in light and dark, on a desktop and a phone | yes |
+| import-known-file | nothing is wider than the screen, from 320 px | yes |
+| import-known-file | nor with a font a tenth wider | yes |
+| import-known-file | page numbers are as wide as their list | yes |
+| import-known-file | every table has a name | yes |
+| import-known-file | Tab reaches every control, each with a ring and in view | yes |
 | requests | axe finds nothing, in light and dark, on a desktop and a phone | yes |
 | requests | nothing is wider than the screen, from 320 px | yes |
 | requests | nor with a font a tenth wider | yes |
