@@ -40,6 +40,8 @@
 | overview-model-missing-dark | `/` | phone | overview-model-missing-dark-phone.png |  |
 | status-model-server-down | `/status` | desktop | status-model-server-down-desktop.png |  |
 | status-model-server-down | `/status` | phone | status-model-server-down-phone.png |  |
+| status-jobs-failed | `/status` | desktop | status-jobs-failed-desktop.png |  |
+| status-jobs-failed | `/status` | phone | status-jobs-failed-phone.png |  |
 | settings-models-missing | `/settings/models` | desktop | settings-models-missing-desktop.png |  |
 | settings-models-missing | `/settings/models` | phone | settings-models-missing-phone.png |  |
 | status-gpu-held | `/status` | desktop | status-gpu-held-desktop.png |  |

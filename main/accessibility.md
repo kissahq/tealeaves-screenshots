@@ -97,6 +97,12 @@
 | status-model-server-down | page numbers are as wide as their list | yes |
 | status-model-server-down | every table has a name | yes |
 | status-model-server-down | Tab reaches every control, each with a ring and in view | yes |
+| status-jobs-failed | axe finds nothing, in light and dark, on a desktop and a phone | yes |
+| status-jobs-failed | nothing is wider than the screen, from 320 px | yes |
+| status-jobs-failed | nor with a font a tenth wider | yes |
+| status-jobs-failed | page numbers are as wide as their list | yes |
+| status-jobs-failed | every table has a name | yes |
+| status-jobs-failed | Tab reaches every control, each with a ring and in view | yes |
 | settings-models-missing | axe finds nothing, in light and dark, on a desktop and a phone | yes |
 | settings-models-missing | nothing is wider than the screen, from 320 px | yes |
 | settings-models-missing | nor with a font a tenth wider | yes |
