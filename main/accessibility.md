@@ -97,6 +97,18 @@
 | status-model-server-down | page numbers are as wide as their list | yes |
 | status-model-server-down | every table has a name | yes |
 | status-model-server-down | Tab reaches every control, each with a ring and in view | yes |
+| status-summaries-waiting | axe finds nothing, in light and dark, on a desktop and a phone | yes |
+| status-summaries-waiting | nothing is wider than the screen, from 320 px | yes |
+| status-summaries-waiting | nor with a font a tenth wider | yes |
+| status-summaries-waiting | page numbers are as wide as their list | yes |
+| status-summaries-waiting | every table has a name | yes |
+| status-summaries-waiting | Tab reaches every control, each with a ring and in view | yes |
+| status-photos-only | axe finds nothing, in light and dark, on a desktop and a phone | yes |
+| status-photos-only | nothing is wider than the screen, from 320 px | yes |
+| status-photos-only | nor with a font a tenth wider | yes |
+| status-photos-only | page numbers are as wide as their list | yes |
+| status-photos-only | every table has a name | yes |
+| status-photos-only | Tab reaches every control, each with a ring and in view | yes |
 | status-jobs-failed | axe finds nothing, in light and dark, on a desktop and a phone | yes |
 | status-jobs-failed | nothing is wider than the screen, from 320 px | yes |
 | status-jobs-failed | nor with a font a tenth wider | yes |
