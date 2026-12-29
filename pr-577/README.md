@@ -1,10 +1,9 @@
-# pr-577 against main: 3 changed, 16 new, 0 gone
+# pr-577 against main: 2 changed, 16 new, 0 gone
 
 
 
 | Picture | Before | After |
 |---|---|---|
-| motion-fold-desktop | <img src="../main/motion-fold-desktop.png" width="400"> | <img src="motion-fold-desktop.png" width="400"> |
 | requests-checks-text-desktop | <img src="../main/requests-checks-text-desktop.png" width="400"> | <img src="requests-checks-text-desktop.png" width="400"> |
 | requests-checks-text-phone | <img src="../main/requests-checks-text-phone.png" width="400"> | <img src="requests-checks-text-phone.png" width="400"> |
 | readme-conversation-dark-desktop | new | <img src="readme-conversation-dark-desktop.png" width="400"> |
