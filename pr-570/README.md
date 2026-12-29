@@ -1,4 +1,4 @@
-# pr-570 against main: 58 changed, 6 new, 0 gone
+# pr-570 against main: 58 changed, 10 new, 0 gone
 
 
 
@@ -66,5 +66,9 @@
 | ask-outside-phone | new | <img src="ask-outside-phone.png" width="400"> |
 | chat-delete-maybe-outside-desktop | new | <img src="chat-delete-maybe-outside-desktop.png" width="400"> |
 | chat-delete-maybe-outside-phone | new | <img src="chat-delete-maybe-outside-phone.png" width="400"> |
+| demo-requests-checks-desktop | new | <img src="demo-requests-checks-desktop.png" width="400"> |
+| demo-requests-checks-phone | new | <img src="demo-requests-checks-phone.png" width="400"> |
 | requests-checks-stand-ins-desktop | new | <img src="requests-checks-stand-ins-desktop.png" width="400"> |
 | requests-checks-stand-ins-phone | new | <img src="requests-checks-stand-ins-phone.png" width="400"> |
+| settings-sharing-outside-desktop | new | <img src="settings-sharing-outside-desktop.png" width="400"> |
+| settings-sharing-outside-phone | new | <img src="settings-sharing-outside-phone.png" width="400"> |
