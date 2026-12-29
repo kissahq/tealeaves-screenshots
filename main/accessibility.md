@@ -895,6 +895,24 @@
 | settings-importing-env | page numbers are as wide as their list | yes |
 | settings-importing-env | every table has a name | yes |
 | settings-importing-env | Tab reaches every control, each with a ring and in view | yes |
+| settings-importing-details | axe finds nothing, in light and dark, on a desktop and a phone | yes |
+| settings-importing-details | nothing is wider than the screen, from 320 px | yes |
+| settings-importing-details | nor with a font a tenth wider | yes |
+| settings-importing-details | page numbers are as wide as their list | yes |
+| settings-importing-details | every table has a name | yes |
+| settings-importing-details | Tab reaches every control, each with a ring and in view | yes |
+| settings-checks-details | axe finds nothing, in light and dark, on a desktop and a phone | yes |
+| settings-checks-details | nothing is wider than the screen, from 320 px | yes |
+| settings-checks-details | nor with a font a tenth wider | yes |
+| settings-checks-details | page numbers are as wide as their list | yes |
+| settings-checks-details | every table has a name | yes |
+| settings-checks-details | Tab reaches every control, each with a ring and in view | yes |
+| settings-server-files | axe finds nothing, in light and dark, on a desktop and a phone | yes |
+| settings-server-files | nothing is wider than the screen, from 320 px | yes |
+| settings-server-files | nor with a font a tenth wider | yes |
+| settings-server-files | page numbers are as wide as their list | yes |
+| settings-server-files | every table has a name | yes |
+| settings-server-files | Tab reaches every control, each with a ring and in view | yes |
 | settings-server-env | axe finds nothing, in light and dark, on a desktop and a phone | yes |
 | settings-server-env | nothing is wider than the screen, from 320 px | yes |
 | settings-server-env | nor with a font a tenth wider | yes |
