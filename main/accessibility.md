@@ -319,6 +319,12 @@
 | ask | page numbers are as wide as their list | yes |
 | ask | every table has a name | yes |
 | ask | Tab reaches every control, each with a ring and in view | yes |
+| ask-outside | axe finds nothing, in light and dark, on a desktop and a phone | yes |
+| ask-outside | nothing is wider than the screen, from 320 px | yes |
+| ask-outside | nor with a font a tenth wider | yes |
+| ask-outside | page numbers are as wide as their list | yes |
+| ask-outside | every table has a name | yes |
+| ask-outside | Tab reaches every control, each with a ring and in view | yes |
 | ask-answered | axe finds nothing, in light and dark, on a desktop and a phone | yes |
 | ask-answered | nothing is wider than the screen, from 320 px | yes |
 | ask-answered | nor with a font a tenth wider | yes |
@@ -499,6 +505,12 @@
 | chat-delete | page numbers are as wide as their list | yes |
 | chat-delete | every table has a name | yes |
 | chat-delete | Tab reaches every control, each with a ring and in view | yes |
+| chat-delete-maybe-outside | axe finds nothing, in light and dark, on a desktop and a phone | yes |
+| chat-delete-maybe-outside | nothing is wider than the screen, from 320 px | yes |
+| chat-delete-maybe-outside | nor with a font a tenth wider | yes |
+| chat-delete-maybe-outside | page numbers are as wide as their list | yes |
+| chat-delete-maybe-outside | every table has a name | yes |
+| chat-delete-maybe-outside | Tab reaches every control, each with a ring and in view | yes |
 | person-merged | axe finds nothing, in light and dark, on a desktop and a phone | yes |
 | person-merged | nothing is wider than the screen, from 320 px | yes |
 | person-merged | nor with a font a tenth wider | yes |
@@ -655,6 +667,12 @@
 | requests-checks | page numbers are as wide as their list | yes |
 | requests-checks | every table has a name | yes |
 | requests-checks | Tab reaches every control, each with a ring and in view | yes |
+| requests-checks-stand-ins | axe finds nothing, in light and dark, on a desktop and a phone | yes |
+| requests-checks-stand-ins | nothing is wider than the screen, from 320 px | yes |
+| requests-checks-stand-ins | nor with a font a tenth wider | yes |
+| requests-checks-stand-ins | page numbers are as wide as their list | yes |
+| requests-checks-stand-ins | every table has a name | yes |
+| requests-checks-stand-ins | Tab reaches every control, each with a ring and in view | yes |
 | requests-checks-outside | axe finds nothing, in light and dark, on a desktop and a phone | yes |
 | requests-checks-outside | nothing is wider than the screen, from 320 px | yes |
 | requests-checks-outside | nor with a font a tenth wider | yes |
@@ -739,6 +757,12 @@
 | settings-sharing | page numbers are as wide as their list | yes |
 | settings-sharing | every table has a name | yes |
 | settings-sharing | Tab reaches every control, each with a ring and in view | yes |
+| settings-sharing-outside | axe finds nothing, in light and dark, on a desktop and a phone | yes |
+| settings-sharing-outside | nothing is wider than the screen, from 320 px | yes |
+| settings-sharing-outside | nor with a font a tenth wider | yes |
+| settings-sharing-outside | page numbers are as wide as their list | yes |
+| settings-sharing-outside | every table has a name | yes |
+| settings-sharing-outside | Tab reaches every control, each with a ring and in view | yes |
 | settings-sharing-yes | axe finds nothing, in light and dark, on a desktop and a phone | yes |
 | settings-sharing-yes | nothing is wider than the screen, from 320 px | yes |
 | settings-sharing-yes | nor with a font a tenth wider | yes |
@@ -1099,6 +1123,12 @@
 | demo-chats | page numbers are as wide as their list | yes |
 | demo-chats | every table has a name | yes |
 | demo-chats | Tab reaches every control, each with a ring and in view | yes |
+| demo-requests-checks | axe finds nothing, in light and dark, on a desktop and a phone | yes |
+| demo-requests-checks | nothing is wider than the screen, from 320 px | yes |
+| demo-requests-checks | nor with a font a tenth wider | yes |
+| demo-requests-checks | page numbers are as wide as their list | yes |
+| demo-requests-checks | every table has a name | yes |
+| demo-requests-checks | Tab reaches every control, each with a ring and in view | yes |
 | demo-apps | axe finds nothing, in light and dark, on a desktop and a phone | yes |
 | demo-apps | nothing is wider than the screen, from 320 px | yes |
 | demo-apps | nor with a font a tenth wider | yes |

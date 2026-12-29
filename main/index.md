@@ -134,6 +134,8 @@
 | ask | `/ask` | phone | ask-phone.png |  |
 | ask-dark | `/ask` | desktop | ask-dark-desktop.png |  |
 | ask-dark | `/ask` | phone | ask-dark-phone.png |  |
+| ask-outside | `/ask` | desktop | ask-outside-desktop.png |  |
+| ask-outside | `/ask` | phone | ask-outside-phone.png |  |
 | ask-answered | `/ask/1` | desktop | ask-answered-desktop.png |  |
 | ask-answered | `/ask/1` | phone | ask-answered-phone.png |  |
 | ask-answered-dark | `/ask/1` | desktop | ask-answered-dark-desktop.png |  |
@@ -204,6 +206,8 @@
 | chat-kept-out | `/chats/1` | phone | chat-kept-out-phone.png |  |
 | chat-delete | `/chats/1/delete` | desktop | chat-delete-desktop.png |  |
 | chat-delete | `/chats/1/delete` | phone | chat-delete-phone.png |  |
+| chat-delete-maybe-outside | `/chats/1/delete` | desktop | chat-delete-maybe-outside-desktop.png |  |
+| chat-delete-maybe-outside | `/chats/1/delete` | phone | chat-delete-maybe-outside-phone.png |  |
 | person-merged | `/people/2` | desktop | person-merged-desktop.png |  |
 | person-merged | `/people/2` | phone | person-merged-phone.png |  |
 | person-forget | `/people/2` | desktop | person-forget-desktop.png |  |
@@ -270,6 +274,8 @@
 | requests-checks | `/requests/checks` | phone | requests-checks-phone.png |  |
 | requests-checks-dark | `/requests/checks` | desktop | requests-checks-dark-desktop.png |  |
 | requests-checks-dark | `/requests/checks` | phone | requests-checks-dark-phone.png |  |
+| requests-checks-stand-ins | `/requests/checks` | desktop | requests-checks-stand-ins-desktop.png |  |
+| requests-checks-stand-ins | `/requests/checks` | phone | requests-checks-stand-ins-phone.png |  |
 | requests-checks-outside | `/requests/checks` | desktop | requests-checks-outside-desktop.png |  |
 | requests-checks-outside | `/requests/checks` | phone | requests-checks-outside-phone.png |  |
 | requests-checks-unknown | `/requests/checks` | desktop | requests-checks-unknown-desktop.png |  |
@@ -312,6 +318,8 @@
 | settings-analysis-dark | `/settings/analysis` | phone | settings-analysis-dark-phone.png |  |
 | settings-sharing | `/settings/sharing` | desktop | settings-sharing-desktop.png |  |
 | settings-sharing | `/settings/sharing` | phone | settings-sharing-phone.png |  |
+| settings-sharing-outside | `/settings/sharing` | desktop | settings-sharing-outside-desktop.png |  |
+| settings-sharing-outside | `/settings/sharing` | phone | settings-sharing-outside-phone.png |  |
 | settings-sharing-dark | `/settings/sharing` | desktop | settings-sharing-dark-desktop.png |  |
 | settings-sharing-dark | `/settings/sharing` | phone | settings-sharing-dark-phone.png |  |
 | settings-sharing-yes | `/settings/sharing` | desktop | settings-sharing-yes-desktop.png |  |
@@ -458,6 +466,8 @@
 | demo-ask-waiting | `/ask/2` | phone | demo-ask-waiting-phone.png |  |
 | demo-chats | `/chats` | desktop | demo-chats-desktop.png |  |
 | demo-chats | `/chats` | phone | demo-chats-phone.png |  |
+| demo-requests-checks | `/requests/checks` | desktop | demo-requests-checks-desktop.png |  |
+| demo-requests-checks | `/requests/checks` | phone | demo-requests-checks-phone.png |  |
 | demo-apps | `/apps` | desktop | demo-apps-desktop.png |  |
 | demo-apps | `/apps` | phone | demo-apps-phone.png |  |
 | demo-settings-models | `/settings/models` | desktop | demo-settings-models-desktop.png |  |
