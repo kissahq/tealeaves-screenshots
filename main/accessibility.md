@@ -157,6 +157,12 @@
 | people-skipped-group | page numbers are as wide as their list | yes |
 | people-skipped-group | every table has a name | yes |
 | people-skipped-group | Tab reaches every control, each with a ring and in view | yes |
+| people-search-tracked | axe finds nothing, in light and dark, on a desktop and a phone | yes |
+| people-search-tracked | nothing is wider than the screen, from 320 px | yes |
+| people-search-tracked | nor with a font a tenth wider | yes |
+| people-search-tracked | page numbers are as wide as their list | yes |
+| people-search-tracked | every table has a name | yes |
+| people-search-tracked | Tab reaches every control, each with a ring and in view | yes |
 | people-selected | axe finds nothing, in light and dark, on a desktop and a phone | yes |
 | people-selected | nothing is wider than the screen, from 320 px | yes |
 | people-selected | nor with a font a tenth wider | yes |
