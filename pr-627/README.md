@@ -46,7 +46,6 @@
 | chats-selected-phone | <img src="../main/chats-selected-phone.png" width="400"> | <img src="chats-selected-phone.png" width="400"> |
 | demo-chats-desktop | <img src="../main/demo-chats-desktop.png" width="400"> | <img src="demo-chats-desktop.png" width="400"> |
 | demo-chats-phone | <img src="../main/demo-chats-phone.png" width="400"> | <img src="demo-chats-phone.png" width="400"> |
-| docs-home-desktop | <img src="../main/docs-home-desktop.png" width="400"> | <img src="docs-home-desktop.png" width="400"> |
 | docs-search-phone | <img src="../main/docs-search-phone.png" width="400"> | <img src="docs-search-phone.png" width="400"> |
 | docs-versions-release-desktop | <img src="../main/docs-versions-release-desktop.png" width="400"> | <img src="docs-versions-release-desktop.png" width="400"> |
 | findings-dark-desktop | <img src="../main/findings-dark-desktop.png" width="400"> | <img src="findings-dark-desktop.png" width="400"> |
@@ -59,6 +58,7 @@
 | import-names-phone | <img src="../main/import-names-phone.png" width="400"> | <img src="import-names-phone.png" width="400"> |
 | menu-open-desktop | <img src="../main/menu-open-desktop.png" width="400"> | <img src="menu-open-desktop.png" width="400"> |
 | menu-open-phone | <img src="../main/menu-open-phone.png" width="400"> | <img src="menu-open-phone.png" width="400"> |
+| motion-fold-phone | <img src="../main/motion-fold-phone.png" width="400"> | <img src="motion-fold-phone.png" width="400"> |
 | motion-new-import-phone-dark | <img src="../main/motion-new-import-phone-dark.png" width="400"> | <img src="motion-new-import-phone-dark.png" width="400"> |
 | motion-new-import-phone | <img src="../main/motion-new-import-phone.png" width="400"> | <img src="motion-new-import-phone.png" width="400"> |
 | people-dark-desktop | <img src="../main/people-dark-desktop.png" width="400"> | <img src="people-dark-desktop.png" width="400"> |
