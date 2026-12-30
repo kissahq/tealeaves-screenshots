@@ -1,4 +1,4 @@
-# pr-627 against main: 120 changed, 0 new, 0 gone
+# pr-627 against main: 118 changed, 0 new, 0 gone
 
 
 
@@ -46,11 +46,9 @@
 | chats-selected-phone | <img src="../main/chats-selected-phone.png" width="400"> | <img src="chats-selected-phone.png" width="400"> |
 | demo-chats-desktop | <img src="../main/demo-chats-desktop.png" width="400"> | <img src="demo-chats-desktop.png" width="400"> |
 | demo-chats-phone | <img src="../main/demo-chats-phone.png" width="400"> | <img src="demo-chats-phone.png" width="400"> |
-| docs-home-desktop | <img src="../main/docs-home-desktop.png" width="400"> | <img src="docs-home-desktop.png" width="400"> |
 | docs-privacy-desktop | <img src="../main/docs-privacy-desktop.png" width="400"> | <img src="docs-privacy-desktop.png" width="400"> |
-| docs-versions-latest-phone | <img src="../main/docs-versions-latest-phone.png" width="400"> | <img src="docs-versions-latest-phone.png" width="400"> |
-| docs-versions-next-dark-desktop | <img src="../main/docs-versions-next-dark-desktop.png" width="400"> | <img src="docs-versions-next-dark-desktop.png" width="400"> |
 | docs-versions-next-dark-phone | <img src="../main/docs-versions-next-dark-phone.png" width="400"> | <img src="docs-versions-next-dark-phone.png" width="400"> |
+| docs-versions-next-desktop | <img src="../main/docs-versions-next-desktop.png" width="400"> | <img src="docs-versions-next-desktop.png" width="400"> |
 | docs-versions-release-desktop | <img src="../main/docs-versions-release-desktop.png" width="400"> | <img src="docs-versions-release-desktop.png" width="400"> |
 | findings-dark-desktop | <img src="../main/findings-dark-desktop.png" width="400"> | <img src="findings-dark-desktop.png" width="400"> |
 | findings-dark-phone | <img src="../main/findings-dark-phone.png" width="400"> | <img src="findings-dark-phone.png" width="400"> |
