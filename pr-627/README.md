@@ -1,4 +1,4 @@
-# pr-627 against main: 120 changed, 0 new, 0 gone
+# pr-627 against main: 123 changed, 0 new, 0 gone
 
 
 
@@ -46,10 +46,8 @@
 | chats-selected-phone | <img src="../main/chats-selected-phone.png" width="400"> | <img src="chats-selected-phone.png" width="400"> |
 | demo-chats-desktop | <img src="../main/demo-chats-desktop.png" width="400"> | <img src="demo-chats-desktop.png" width="400"> |
 | demo-chats-phone | <img src="../main/demo-chats-phone.png" width="400"> | <img src="demo-chats-phone.png" width="400"> |
-| docs-search-dark-phone | <img src="../main/docs-search-dark-phone.png" width="400"> | <img src="docs-search-dark-phone.png" width="400"> |
-| docs-versions-latest-phone | <img src="../main/docs-versions-latest-phone.png" width="400"> | <img src="docs-versions-latest-phone.png" width="400"> |
-| docs-versions-next-dark-desktop | <img src="../main/docs-versions-next-dark-desktop.png" width="400"> | <img src="docs-versions-next-dark-desktop.png" width="400"> |
-| docs-versions-next-desktop | <img src="../main/docs-versions-next-desktop.png" width="400"> | <img src="docs-versions-next-desktop.png" width="400"> |
+| docs-home-desktop | <img src="../main/docs-home-desktop.png" width="400"> | <img src="docs-home-desktop.png" width="400"> |
+| docs-search-phone | <img src="../main/docs-search-phone.png" width="400"> | <img src="docs-search-phone.png" width="400"> |
 | docs-versions-release-desktop | <img src="../main/docs-versions-release-desktop.png" width="400"> | <img src="docs-versions-release-desktop.png" width="400"> |
 | findings-dark-desktop | <img src="../main/findings-dark-desktop.png" width="400"> | <img src="findings-dark-desktop.png" width="400"> |
 | findings-dark-phone | <img src="../main/findings-dark-phone.png" width="400"> | <img src="findings-dark-phone.png" width="400"> |
@@ -61,7 +59,6 @@
 | import-names-phone | <img src="../main/import-names-phone.png" width="400"> | <img src="import-names-phone.png" width="400"> |
 | menu-open-desktop | <img src="../main/menu-open-desktop.png" width="400"> | <img src="menu-open-desktop.png" width="400"> |
 | menu-open-phone | <img src="../main/menu-open-phone.png" width="400"> | <img src="menu-open-phone.png" width="400"> |
-| motion-fold-dark-phone | <img src="../main/motion-fold-dark-phone.png" width="400"> | <img src="motion-fold-dark-phone.png" width="400"> |
 | motion-new-import-phone-dark | <img src="../main/motion-new-import-phone-dark.png" width="400"> | <img src="motion-new-import-phone-dark.png" width="400"> |
 | motion-new-import-phone | <img src="../main/motion-new-import-phone.png" width="400"> | <img src="motion-new-import-phone.png" width="400"> |
 | people-dark-desktop | <img src="../main/people-dark-desktop.png" width="400"> | <img src="people-dark-desktop.png" width="400"> |
@@ -96,6 +93,12 @@
 | runs-phone | <img src="../main/runs-phone.png" width="400"> | <img src="runs-phone.png" width="400"> |
 | selection-in-view-desktop | <img src="../main/selection-in-view-desktop.png" width="400"> | <img src="selection-in-view-desktop.png" width="400"> |
 | selection-in-view-phone | <img src="../main/selection-in-view-phone.png" width="400"> | <img src="selection-in-view-phone.png" width="400"> |
+| settings-signin-dark-desktop | <img src="../main/settings-signin-dark-desktop.png" width="400"> | <img src="settings-signin-dark-desktop.png" width="400"> |
+| settings-signin-dark-phone | <img src="../main/settings-signin-dark-phone.png" width="400"> | <img src="settings-signin-dark-phone.png" width="400"> |
+| settings-signin-deploy-desktop | <img src="../main/settings-signin-deploy-desktop.png" width="400"> | <img src="settings-signin-deploy-desktop.png" width="400"> |
+| settings-signin-deploy-phone | <img src="../main/settings-signin-deploy-phone.png" width="400"> | <img src="settings-signin-deploy-phone.png" width="400"> |
+| settings-signin-desktop | <img src="../main/settings-signin-desktop.png" width="400"> | <img src="settings-signin-desktop.png" width="400"> |
+| settings-signin-phone | <img src="../main/settings-signin-phone.png" width="400"> | <img src="settings-signin-phone.png" width="400"> |
 | signed-out-banner-desktop | <img src="../main/signed-out-banner-desktop.png" width="400"> | <img src="signed-out-banner-desktop.png" width="400"> |
 | signed-out-banner-phone | <img src="../main/signed-out-banner-phone.png" width="400"> | <img src="signed-out-banner-phone.png" width="400"> |
 | switches-selected-desktop | <img src="../main/switches-selected-desktop.png" width="400"> | <img src="switches-selected-desktop.png" width="400"> |
