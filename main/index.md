@@ -460,6 +460,8 @@
 | checks | `/checks` | phone | checks-phone.png |  |
 | checks-dark | `/checks` | desktop | checks-dark-desktop.png |  |
 | checks-dark | `/checks` | phone | checks-dark-phone.png |  |
+| checks-outside | `/checks` | desktop | checks-outside-desktop.png |  |
+| checks-outside | `/checks` | phone | checks-outside-phone.png |  |
 | checks-result | `/checks/1` | desktop | checks-result-desktop.png |  |
 | checks-result | `/checks/1` | phone | checks-result-phone.png |  |
 | checks-short | `/checks/3` | desktop | checks-short-desktop.png |  |

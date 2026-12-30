@@ -1069,6 +1069,12 @@
 | checks | page numbers are as wide as their list | yes |
 | checks | every table has a name | yes |
 | checks | Tab reaches every control, each with a ring and in view | yes |
+| checks-outside | axe finds nothing, in light and dark, on a desktop and a phone | yes |
+| checks-outside | nothing is wider than the screen, from 320 px | yes |
+| checks-outside | nor with a font a tenth wider | yes |
+| checks-outside | page numbers are as wide as their list | yes |
+| checks-outside | every table has a name | yes |
+| checks-outside | Tab reaches every control, each with a ring and in view | yes |
 | checks-result | axe finds nothing, in light and dark, on a desktop and a phone | yes |
 | checks-result | nothing is wider than the screen, from 320 px | yes |
 | checks-result | nor with a font a tenth wider | yes |
