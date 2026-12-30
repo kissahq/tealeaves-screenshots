@@ -1,4 +1,4 @@
-# pr-621 against main: 20 changed, 12 new, 0 gone
+# pr-621 against main: 21 changed, 12 new, 0 gone
 
 
 
@@ -24,6 +24,7 @@
 | docs-settings-dark-phone | <img src="../main/docs-settings-dark-phone.png" width="400"> | <img src="docs-settings-dark-phone.png" width="400"> |
 | docs-settings-desktop | <img src="../main/docs-settings-desktop.png" width="400"> | <img src="docs-settings-desktop.png" width="400"> |
 | docs-settings-phone | <img src="../main/docs-settings-phone.png" width="400"> | <img src="docs-settings-phone.png" width="400"> |
+| motion-fold-dark-phone | <img src="../main/motion-fold-dark-phone.png" width="400"> | <img src="motion-fold-dark-phone.png" width="400"> |
 | docs-versions-latest-dark-desktop | new | <img src="docs-versions-latest-dark-desktop.png" width="400"> |
 | docs-versions-latest-dark-phone | new | <img src="docs-versions-latest-dark-phone.png" width="400"> |
 | docs-versions-latest-desktop | new | <img src="docs-versions-latest-desktop.png" width="400"> |
