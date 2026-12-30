@@ -284,6 +284,8 @@
 | requests-checks-in-groups | `/requests/checks` | phone | requests-checks-in-groups-phone.png |  |
 | requests-over-budget | `/requests` | desktop | requests-over-budget-desktop.png |  |
 | requests-over-budget | `/requests` | phone | requests-over-budget-phone.png |  |
+| requests-without-asking | `/requests` | desktop | requests-without-asking-desktop.png |  |
+| requests-without-asking | `/requests` | phone | requests-without-asking-phone.png |  |
 | requests-preview | `/requests/waiting/7` | desktop | requests-preview-desktop.png |  |
 | requests-preview | `/requests/waiting/7` | phone | requests-preview-phone.png |  |
 | requests-preview-conversation | `/requests/waiting/11` | desktop | requests-preview-conversation-desktop.png |  |
@@ -428,6 +430,8 @@
 | apps-live | `/apps` | phone | apps-live-phone.png |  |
 | apps-live-down | `/apps` | desktop | apps-live-down-desktop.png |  |
 | apps-live-down | `/apps` | phone | apps-live-down-phone.png |  |
+| apps-off | `/apps` | desktop | apps-off-desktop.png |  |
+| apps-off | `/apps` | phone | apps-off-phone.png |  |
 | apps-calls | `/apps/calls` | desktop | apps-calls-desktop.png |  |
 | apps-calls | `/apps/calls` | phone | apps-calls-phone.png |  |
 | apps-calls-dark | `/apps/calls` | desktop | apps-calls-dark-desktop.png |  |

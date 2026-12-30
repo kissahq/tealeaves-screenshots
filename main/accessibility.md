@@ -667,6 +667,12 @@
 | requests-over-budget | page numbers are as wide as their list | yes |
 | requests-over-budget | every table has a name | yes |
 | requests-over-budget | Tab reaches every control, each with a ring and in view | yes |
+| requests-without-asking | axe finds nothing, in light and dark, on a desktop and a phone | yes |
+| requests-without-asking | nothing is wider than the screen, from 320 px | yes |
+| requests-without-asking | nor with a font a tenth wider | yes |
+| requests-without-asking | page numbers are as wide as their list | yes |
+| requests-without-asking | every table has a name | yes |
+| requests-without-asking | Tab reaches every control, each with a ring and in view | yes |
 | requests-preview | axe finds nothing, in light and dark, on a desktop and a phone | yes |
 | requests-preview | nothing is wider than the screen, from 320 px | yes |
 | requests-preview | nor with a font a tenth wider | yes |
@@ -991,6 +997,12 @@
 | apps-live-down | page numbers are as wide as their list | yes |
 | apps-live-down | every table has a name | yes |
 | apps-live-down | Tab reaches every control, each with a ring and in view | yes |
+| apps-off | axe finds nothing, in light and dark, on a desktop and a phone | yes |
+| apps-off | nothing is wider than the screen, from 320 px | yes |
+| apps-off | nor with a font a tenth wider | yes |
+| apps-off | page numbers are as wide as their list | yes |
+| apps-off | every table has a name | yes |
+| apps-off | Tab reaches every control, each with a ring and in view | yes |
 | apps-calls | axe finds nothing, in light and dark, on a desktop and a phone | yes |
 | apps-calls | nothing is wider than the screen, from 320 px | yes |
 | apps-calls | nor with a font a tenth wider | yes |
