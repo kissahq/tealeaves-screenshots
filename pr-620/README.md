@@ -1,11 +1,114 @@
-# pr-620 against main: 2 changed, 4 new, 0 gone
+# pr-620 against main: 105 changed, 4 new, 0 gone
 
 
 
 | Picture | Before | After |
 |---|---|---|
-| docs-search-dark-phone | <img src="../main/docs-search-dark-phone.png" width="400"> | <img src="docs-search-dark-phone.png" width="400"> |
-| motion-fold-dark-phone | <img src="../main/motion-fold-dark-phone.png" width="400"> | <img src="motion-fold-dark-phone.png" width="400"> |
+| apps-another-port-desktop | <img src="../main/apps-another-port-desktop.png" width="400"> | <img src="apps-another-port-desktop.png" width="400"> |
+| apps-another-port-phone | <img src="../main/apps-another-port-phone.png" width="400"> | <img src="apps-another-port-phone.png" width="400"> |
+| apps-dark-desktop | <img src="../main/apps-dark-desktop.png" width="400"> | <img src="apps-dark-desktop.png" width="400"> |
+| apps-dark-phone | <img src="../main/apps-dark-phone.png" width="400"> | <img src="apps-dark-phone.png" width="400"> |
+| apps-desktop | <img src="../main/apps-desktop.png" width="400"> | <img src="apps-desktop.png" width="400"> |
+| apps-live-desktop | <img src="../main/apps-live-desktop.png" width="400"> | <img src="apps-live-desktop.png" width="400"> |
+| apps-live-down-desktop | <img src="../main/apps-live-down-desktop.png" width="400"> | <img src="apps-live-down-desktop.png" width="400"> |
+| apps-live-down-phone | <img src="../main/apps-live-down-phone.png" width="400"> | <img src="apps-live-down-phone.png" width="400"> |
+| apps-live-phone | <img src="../main/apps-live-phone.png" width="400"> | <img src="apps-live-phone.png" width="400"> |
+| apps-not-answering-desktop | <img src="../main/apps-not-answering-desktop.png" width="400"> | <img src="apps-not-answering-desktop.png" width="400"> |
+| apps-not-answering-phone | <img src="../main/apps-not-answering-phone.png" width="400"> | <img src="apps-not-answering-phone.png" width="400"> |
+| apps-phone | <img src="../main/apps-phone.png" width="400"> | <img src="apps-phone.png" width="400"> |
+| apps-revoke-desktop | <img src="../main/apps-revoke-desktop.png" width="400"> | <img src="apps-revoke-desktop.png" width="400"> |
+| apps-revoke-phone | <img src="../main/apps-revoke-phone.png" width="400"> | <img src="apps-revoke-phone.png" width="400"> |
+| apps-server-token-off-desktop | <img src="../main/apps-server-token-off-desktop.png" width="400"> | <img src="apps-server-token-off-desktop.png" width="400"> |
+| apps-server-token-off-phone | <img src="../main/apps-server-token-off-phone.png" width="400"> | <img src="apps-server-token-off-phone.png" width="400"> |
+| demo-apps-desktop | <img src="../main/demo-apps-desktop.png" width="400"> | <img src="demo-apps-desktop.png" width="400"> |
+| demo-apps-phone | <img src="../main/demo-apps-phone.png" width="400"> | <img src="demo-apps-phone.png" width="400"> |
+| demo-status-desktop | <img src="../main/demo-status-desktop.png" width="400"> | <img src="demo-status-desktop.png" width="400"> |
+| demo-status-phone | <img src="../main/demo-status-phone.png" width="400"> | <img src="demo-status-phone.png" width="400"> |
+| motion-fold-desktop | <img src="../main/motion-fold-desktop.png" width="400"> | <img src="motion-fold-desktop.png" width="400"> |
+| no-model-overview-setting-up-desktop | <img src="../main/no-model-overview-setting-up-desktop.png" width="400"> | <img src="no-model-overview-setting-up-desktop.png" width="400"> |
+| no-model-overview-setting-up-phone | <img src="../main/no-model-overview-setting-up-phone.png" width="400"> | <img src="no-model-overview-setting-up-phone.png" width="400"> |
+| no-model-settings-sharing-desktop | <img src="../main/no-model-settings-sharing-desktop.png" width="400"> | <img src="no-model-settings-sharing-desktop.png" width="400"> |
+| no-model-settings-sharing-phone | <img src="../main/no-model-settings-sharing-phone.png" width="400"> | <img src="no-model-settings-sharing-phone.png" width="400"> |
+| no-model-status-dark-desktop | <img src="../main/no-model-status-dark-desktop.png" width="400"> | <img src="no-model-status-dark-desktop.png" width="400"> |
+| no-model-status-dark-phone | <img src="../main/no-model-status-dark-phone.png" width="400"> | <img src="no-model-status-dark-phone.png" width="400"> |
+| no-model-status-desktop | <img src="../main/no-model-status-desktop.png" width="400"> | <img src="no-model-status-desktop.png" width="400"> |
+| no-model-status-phone | <img src="../main/no-model-status-phone.png" width="400"> | <img src="no-model-status-phone.png" width="400"> |
+| overview-setting-up-dark-desktop | <img src="../main/overview-setting-up-dark-desktop.png" width="400"> | <img src="overview-setting-up-dark-desktop.png" width="400"> |
+| overview-setting-up-dark-phone | <img src="../main/overview-setting-up-dark-phone.png" width="400"> | <img src="overview-setting-up-dark-phone.png" width="400"> |
+| overview-setting-up-desktop | <img src="../main/overview-setting-up-desktop.png" width="400"> | <img src="overview-setting-up-desktop.png" width="400"> |
+| overview-setting-up-phone | <img src="../main/overview-setting-up-phone.png" width="400"> | <img src="overview-setting-up-phone.png" width="400"> |
+| readme-status-dark-desktop | <img src="../main/readme-status-dark-desktop.png" width="400"> | <img src="readme-status-dark-desktop.png" width="400"> |
+| readme-status-desktop | <img src="../main/readme-status-desktop.png" width="400"> | <img src="readme-status-desktop.png" width="400"> |
+| settings-account-dark-desktop | <img src="../main/settings-account-dark-desktop.png" width="400"> | <img src="settings-account-dark-desktop.png" width="400"> |
+| settings-account-dark-phone | <img src="../main/settings-account-dark-phone.png" width="400"> | <img src="settings-account-dark-phone.png" width="400"> |
+| settings-account-desktop | <img src="../main/settings-account-desktop.png" width="400"> | <img src="settings-account-desktop.png" width="400"> |
+| settings-account-phone | <img src="../main/settings-account-phone.png" width="400"> | <img src="settings-account-phone.png" width="400"> |
+| settings-checks-details-desktop | <img src="../main/settings-checks-details-desktop.png" width="400"> | <img src="settings-checks-details-desktop.png" width="400"> |
+| settings-checks-details-phone | <img src="../main/settings-checks-details-phone.png" width="400"> | <img src="settings-checks-details-phone.png" width="400"> |
+| settings-dark-desktop | <img src="../main/settings-dark-desktop.png" width="400"> | <img src="settings-dark-desktop.png" width="400"> |
+| settings-desktop | <img src="../main/settings-desktop.png" width="400"> | <img src="settings-desktop.png" width="400"> |
+| settings-server-dark-desktop | <img src="../main/settings-server-dark-desktop.png" width="400"> | <img src="settings-server-dark-desktop.png" width="400"> |
+| settings-server-dark-phone | <img src="../main/settings-server-dark-phone.png" width="400"> | <img src="settings-server-dark-phone.png" width="400"> |
+| settings-server-desktop | <img src="../main/settings-server-desktop.png" width="400"> | <img src="settings-server-desktop.png" width="400"> |
+| settings-server-env-desktop | <img src="../main/settings-server-env-desktop.png" width="400"> | <img src="settings-server-env-desktop.png" width="400"> |
+| settings-server-env-phone | <img src="../main/settings-server-env-phone.png" width="400"> | <img src="settings-server-env-phone.png" width="400"> |
+| settings-server-files-dark-desktop | <img src="../main/settings-server-files-dark-desktop.png" width="400"> | <img src="settings-server-files-dark-desktop.png" width="400"> |
+| settings-server-files-dark-phone | <img src="../main/settings-server-files-dark-phone.png" width="400"> | <img src="settings-server-files-dark-phone.png" width="400"> |
+| settings-server-files-desktop | <img src="../main/settings-server-files-desktop.png" width="400"> | <img src="settings-server-files-desktop.png" width="400"> |
+| settings-server-files-phone | <img src="../main/settings-server-files-phone.png" width="400"> | <img src="settings-server-files-phone.png" width="400"> |
+| settings-server-phone | <img src="../main/settings-server-phone.png" width="400"> | <img src="settings-server-phone.png" width="400"> |
+| settings-server-reader-desktop | <img src="../main/settings-server-reader-desktop.png" width="400"> | <img src="settings-server-reader-desktop.png" width="400"> |
+| settings-server-reader-phone | <img src="../main/settings-server-reader-phone.png" width="400"> | <img src="settings-server-reader-phone.png" width="400"> |
+| settings-sharing-dark-desktop | <img src="../main/settings-sharing-dark-desktop.png" width="400"> | <img src="settings-sharing-dark-desktop.png" width="400"> |
+| settings-sharing-dark-phone | <img src="../main/settings-sharing-dark-phone.png" width="400"> | <img src="settings-sharing-dark-phone.png" width="400"> |
+| settings-sharing-desktop | <img src="../main/settings-sharing-desktop.png" width="400"> | <img src="settings-sharing-desktop.png" width="400"> |
+| settings-sharing-outside-desktop | <img src="../main/settings-sharing-outside-desktop.png" width="400"> | <img src="settings-sharing-outside-desktop.png" width="400"> |
+| settings-sharing-outside-phone | <img src="../main/settings-sharing-outside-phone.png" width="400"> | <img src="settings-sharing-outside-phone.png" width="400"> |
+| settings-sharing-phone | <img src="../main/settings-sharing-phone.png" width="400"> | <img src="settings-sharing-phone.png" width="400"> |
+| settings-sharing-yes-dark-desktop | <img src="../main/settings-sharing-yes-dark-desktop.png" width="400"> | <img src="settings-sharing-yes-dark-desktop.png" width="400"> |
+| settings-sharing-yes-dark-phone | <img src="../main/settings-sharing-yes-dark-phone.png" width="400"> | <img src="settings-sharing-yes-dark-phone.png" width="400"> |
+| settings-sharing-yes-desktop | <img src="../main/settings-sharing-yes-desktop.png" width="400"> | <img src="settings-sharing-yes-desktop.png" width="400"> |
+| settings-sharing-yes-phone | <img src="../main/settings-sharing-yes-phone.png" width="400"> | <img src="settings-sharing-yes-phone.png" width="400"> |
+| settings-signin-deploy-desktop | <img src="../main/settings-signin-deploy-desktop.png" width="400"> | <img src="settings-signin-deploy-desktop.png" width="400"> |
+| settings-signin-deploy-phone | <img src="../main/settings-signin-deploy-phone.png" width="400"> | <img src="settings-signin-deploy-phone.png" width="400"> |
+| status-backup-failed-desktop | <img src="../main/status-backup-failed-desktop.png" width="400"> | <img src="status-backup-failed-desktop.png" width="400"> |
+| status-backup-failed-phone | <img src="../main/status-backup-failed-phone.png" width="400"> | <img src="status-backup-failed-phone.png" width="400"> |
+| status-backup-no-weekly-desktop | <img src="../main/status-backup-no-weekly-desktop.png" width="400"> | <img src="status-backup-no-weekly-desktop.png" width="400"> |
+| status-backup-no-weekly-phone | <img src="../main/status-backup-no-weekly-phone.png" width="400"> | <img src="status-backup-no-weekly-phone.png" width="400"> |
+| status-desktop | <img src="../main/status-desktop.png" width="400"> | <img src="status-desktop.png" width="400"> |
+| status-embedding-outside-desktop | <img src="../main/status-embedding-outside-desktop.png" width="400"> | <img src="status-embedding-outside-desktop.png" width="400"> |
+| status-embedding-outside-phone | <img src="../main/status-embedding-outside-phone.png" width="400"> | <img src="status-embedding-outside-phone.png" width="400"> |
+| status-env-wrong-desktop | <img src="../main/status-env-wrong-desktop.png" width="400"> | <img src="status-env-wrong-desktop.png" width="400"> |
+| status-env-wrong-phone | <img src="../main/status-env-wrong-phone.png" width="400"> | <img src="status-env-wrong-phone.png" width="400"> |
+| status-gpu-held-desktop | <img src="../main/status-gpu-held-desktop.png" width="400"> | <img src="status-gpu-held-desktop.png" width="400"> |
+| status-gpu-held-phone | <img src="../main/status-gpu-held-phone.png" width="400"> | <img src="status-gpu-held-phone.png" width="400"> |
+| status-jobs-failed-desktop | <img src="../main/status-jobs-failed-desktop.png" width="400"> | <img src="status-jobs-failed-desktop.png" width="400"> |
+| status-jobs-failed-phone | <img src="../main/status-jobs-failed-phone.png" width="400"> | <img src="status-jobs-failed-phone.png" width="400"> |
+| status-model-missing-dark-desktop | <img src="../main/status-model-missing-dark-desktop.png" width="400"> | <img src="status-model-missing-dark-desktop.png" width="400"> |
+| status-model-missing-dark-phone | <img src="../main/status-model-missing-dark-phone.png" width="400"> | <img src="status-model-missing-dark-phone.png" width="400"> |
+| status-model-missing-desktop | <img src="../main/status-model-missing-desktop.png" width="400"> | <img src="status-model-missing-desktop.png" width="400"> |
+| status-model-missing-phone | <img src="../main/status-model-missing-phone.png" width="400"> | <img src="status-model-missing-phone.png" width="400"> |
+| status-model-not-downloaded-desktop | <img src="../main/status-model-not-downloaded-desktop.png" width="400"> | <img src="status-model-not-downloaded-desktop.png" width="400"> |
+| status-model-not-downloaded-phone | <img src="../main/status-model-not-downloaded-phone.png" width="400"> | <img src="status-model-not-downloaded-phone.png" width="400"> |
+| status-model-server-down-desktop | <img src="../main/status-model-server-down-desktop.png" width="400"> | <img src="status-model-server-down-desktop.png" width="400"> |
+| status-model-server-down-phone | <img src="../main/status-model-server-down-phone.png" width="400"> | <img src="status-model-server-down-phone.png" width="400"> |
+| status-model-test-failed-desktop | <img src="../main/status-model-test-failed-desktop.png" width="400"> | <img src="status-model-test-failed-desktop.png" width="400"> |
+| status-model-test-failed-phone | <img src="../main/status-model-test-failed-phone.png" width="400"> | <img src="status-model-test-failed-phone.png" width="400"> |
+| status-models-downloading-desktop | <img src="../main/status-models-downloading-desktop.png" width="400"> | <img src="status-models-downloading-desktop.png" width="400"> |
+| status-models-downloading-phone | <img src="../main/status-models-downloading-phone.png" width="400"> | <img src="status-models-downloading-phone.png" width="400"> |
+| status-models-switched-dark-desktop | <img src="../main/status-models-switched-dark-desktop.png" width="400"> | <img src="status-models-switched-dark-desktop.png" width="400"> |
+| status-models-switched-dark-phone | <img src="../main/status-models-switched-dark-phone.png" width="400"> | <img src="status-models-switched-dark-phone.png" width="400"> |
+| status-models-switched-desktop | <img src="../main/status-models-switched-desktop.png" width="400"> | <img src="status-models-switched-desktop.png" width="400"> |
+| status-models-switched-outside-desktop | <img src="../main/status-models-switched-outside-desktop.png" width="400"> | <img src="status-models-switched-outside-desktop.png" width="400"> |
+| status-models-switched-outside-phone | <img src="../main/status-models-switched-outside-phone.png" width="400"> | <img src="status-models-switched-outside-phone.png" width="400"> |
+| status-models-switched-phone | <img src="../main/status-models-switched-phone.png" width="400"> | <img src="status-models-switched-phone.png" width="400"> |
+| status-names-unchecked-desktop | <img src="../main/status-names-unchecked-desktop.png" width="400"> | <img src="status-names-unchecked-desktop.png" width="400"> |
+| status-names-unchecked-phone | <img src="../main/status-names-unchecked-phone.png" width="400"> | <img src="status-names-unchecked-phone.png" width="400"> |
+| status-phone | <img src="../main/status-phone.png" width="400"> | <img src="status-phone.png" width="400"> |
+| status-photos-only-desktop | <img src="../main/status-photos-only-desktop.png" width="400"> | <img src="status-photos-only-desktop.png" width="400"> |
+| status-photos-only-phone | <img src="../main/status-photos-only-phone.png" width="400"> | <img src="status-photos-only-phone.png" width="400"> |
+| status-summaries-waiting-desktop | <img src="../main/status-summaries-waiting-desktop.png" width="400"> | <img src="status-summaries-waiting-desktop.png" width="400"> |
+| status-summaries-waiting-phone | <img src="../main/status-summaries-waiting-phone.png" width="400"> | <img src="status-summaries-waiting-phone.png" width="400"> |
 | apps-off-desktop | new | <img src="apps-off-desktop.png" width="400"> |
 | apps-off-phone | new | <img src="apps-off-phone.png" width="400"> |
 | requests-without-asking-desktop | new | <img src="requests-without-asking-desktop.png" width="400"> |
