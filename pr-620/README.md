@@ -1,4 +1,4 @@
-# pr-620 against main: 105 changed, 4 new, 0 gone
+# pr-620 against main: 109 changed, 4 new, 0 gone
 
 
 
@@ -24,6 +24,10 @@
 | demo-apps-phone | <img src="../main/demo-apps-phone.png" width="400"> | <img src="demo-apps-phone.png" width="400"> |
 | demo-status-desktop | <img src="../main/demo-status-desktop.png" width="400"> | <img src="demo-status-desktop.png" width="400"> |
 | demo-status-phone | <img src="../main/demo-status-phone.png" width="400"> | <img src="demo-status-phone.png" width="400"> |
+| docs-search-dark-desktop | <img src="../main/docs-search-dark-desktop.png" width="400"> | <img src="docs-search-dark-desktop.png" width="400"> |
+| docs-search-desktop | <img src="../main/docs-search-desktop.png" width="400"> | <img src="docs-search-desktop.png" width="400"> |
+| docs-versions-next-dark-desktop | <img src="../main/docs-versions-next-dark-desktop.png" width="400"> | <img src="docs-versions-next-dark-desktop.png" width="400"> |
+| docs-versions-next-desktop | <img src="../main/docs-versions-next-desktop.png" width="400"> | <img src="docs-versions-next-desktop.png" width="400"> |
 | motion-fold-desktop | <img src="../main/motion-fold-desktop.png" width="400"> | <img src="motion-fold-desktop.png" width="400"> |
 | no-model-overview-setting-up-desktop | <img src="../main/no-model-overview-setting-up-desktop.png" width="400"> | <img src="no-model-overview-setting-up-desktop.png" width="400"> |
 | no-model-overview-setting-up-phone | <img src="../main/no-model-overview-setting-up-phone.png" width="400"> | <img src="no-model-overview-setting-up-phone.png" width="400"> |
