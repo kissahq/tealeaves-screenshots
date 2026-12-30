@@ -781,6 +781,12 @@
 | settings-schedules-waiting | page numbers are as wide as their list | yes |
 | settings-schedules-waiting | every table has a name | yes |
 | settings-schedules-waiting | Tab reaches every control, each with a ring and in view | yes |
+| settings-schedules-zone-unknown | axe finds nothing, in light and dark, on a desktop and a phone | yes |
+| settings-schedules-zone-unknown | nothing is wider than the screen, from 320 px | yes |
+| settings-schedules-zone-unknown | nor with a font a tenth wider | yes |
+| settings-schedules-zone-unknown | page numbers are as wide as their list | yes |
+| settings-schedules-zone-unknown | every table has a name | yes |
+| settings-schedules-zone-unknown | Tab reaches every control, each with a ring and in view | yes |
 | settings-analysis | axe finds nothing, in light and dark, on a desktop and a phone | yes |
 | settings-analysis | nothing is wider than the screen, from 320 px | yes |
 | settings-analysis | nor with a font a tenth wider | yes |
@@ -967,6 +973,12 @@
 | status-env-wrong | page numbers are as wide as their list | yes |
 | status-env-wrong | every table has a name | yes |
 | status-env-wrong | Tab reaches every control, each with a ring and in view | yes |
+| status-zone-unknown | axe finds nothing, in light and dark, on a desktop and a phone | yes |
+| status-zone-unknown | nothing is wider than the screen, from 320 px | yes |
+| status-zone-unknown | nor with a font a tenth wider | yes |
+| status-zone-unknown | page numbers are as wide as their list | yes |
+| status-zone-unknown | every table has a name | yes |
+| status-zone-unknown | Tab reaches every control, each with a ring and in view | yes |
 | apps | axe finds nothing, in light and dark, on a desktop and a phone | yes |
 | apps | nothing is wider than the screen, from 320 px | yes |
 | apps | nor with a font a tenth wider | yes |

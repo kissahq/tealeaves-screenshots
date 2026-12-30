@@ -340,6 +340,8 @@
 | settings-schedules-waiting | `/settings/schedules` | phone | settings-schedules-waiting-phone.png |  |
 | settings-schedules-zones-dark | `/settings/schedules` | desktop | settings-schedules-zones-dark-desktop.png |  |
 | settings-schedules-zones-dark | `/settings/schedules` | phone | settings-schedules-zones-dark-phone.png |  |
+| settings-schedules-zone-unknown | `/settings/schedules` | desktop | settings-schedules-zone-unknown-desktop.png |  |
+| settings-schedules-zone-unknown | `/settings/schedules` | phone | settings-schedules-zone-unknown-phone.png |  |
 | settings-analysis | `/settings/analysis` | desktop | settings-analysis-desktop.png |  |
 | settings-analysis | `/settings/analysis` | phone | settings-analysis-phone.png |  |
 | settings-analysis-dark | `/settings/analysis` | desktop | settings-analysis-dark-desktop.png |  |
@@ -418,6 +420,8 @@
 | settings-server-reader | `/settings/server` | phone | settings-server-reader-phone.png |  |
 | status-env-wrong | `/status` | desktop | status-env-wrong-desktop.png |  |
 | status-env-wrong | `/status` | phone | status-env-wrong-phone.png |  |
+| status-zone-unknown | `/status` | desktop | status-zone-unknown-desktop.png |  |
+| status-zone-unknown | `/status` | phone | status-zone-unknown-phone.png |  |
 | apps | `/apps` | desktop | apps-desktop.png |  |
 | apps | `/apps` | phone | apps-phone.png |  |
 | apps-dark | `/apps` | desktop | apps-dark-desktop.png |  |
