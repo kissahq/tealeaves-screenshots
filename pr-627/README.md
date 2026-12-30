@@ -1,4 +1,4 @@
-# pr-627 against main: 118 changed, 0 new, 0 gone
+# pr-627 against main: 120 changed, 0 new, 0 gone
 
 
 
@@ -46,8 +46,9 @@
 | chats-selected-phone | <img src="../main/chats-selected-phone.png" width="400"> | <img src="chats-selected-phone.png" width="400"> |
 | demo-chats-desktop | <img src="../main/demo-chats-desktop.png" width="400"> | <img src="demo-chats-desktop.png" width="400"> |
 | demo-chats-phone | <img src="../main/demo-chats-phone.png" width="400"> | <img src="demo-chats-phone.png" width="400"> |
-| docs-privacy-desktop | <img src="../main/docs-privacy-desktop.png" width="400"> | <img src="docs-privacy-desktop.png" width="400"> |
-| docs-versions-next-dark-phone | <img src="../main/docs-versions-next-dark-phone.png" width="400"> | <img src="docs-versions-next-dark-phone.png" width="400"> |
+| docs-search-dark-phone | <img src="../main/docs-search-dark-phone.png" width="400"> | <img src="docs-search-dark-phone.png" width="400"> |
+| docs-versions-latest-phone | <img src="../main/docs-versions-latest-phone.png" width="400"> | <img src="docs-versions-latest-phone.png" width="400"> |
+| docs-versions-next-dark-desktop | <img src="../main/docs-versions-next-dark-desktop.png" width="400"> | <img src="docs-versions-next-dark-desktop.png" width="400"> |
 | docs-versions-next-desktop | <img src="../main/docs-versions-next-desktop.png" width="400"> | <img src="docs-versions-next-desktop.png" width="400"> |
 | docs-versions-release-desktop | <img src="../main/docs-versions-release-desktop.png" width="400"> | <img src="docs-versions-release-desktop.png" width="400"> |
 | findings-dark-desktop | <img src="../main/findings-dark-desktop.png" width="400"> | <img src="findings-dark-desktop.png" width="400"> |
@@ -60,6 +61,7 @@
 | import-names-phone | <img src="../main/import-names-phone.png" width="400"> | <img src="import-names-phone.png" width="400"> |
 | menu-open-desktop | <img src="../main/menu-open-desktop.png" width="400"> | <img src="menu-open-desktop.png" width="400"> |
 | menu-open-phone | <img src="../main/menu-open-phone.png" width="400"> | <img src="menu-open-phone.png" width="400"> |
+| motion-fold-dark-phone | <img src="../main/motion-fold-dark-phone.png" width="400"> | <img src="motion-fold-dark-phone.png" width="400"> |
 | motion-new-import-phone-dark | <img src="../main/motion-new-import-phone-dark.png" width="400"> | <img src="motion-new-import-phone-dark.png" width="400"> |
 | motion-new-import-phone | <img src="../main/motion-new-import-phone.png" width="400"> | <img src="motion-new-import-phone.png" width="400"> |
 | people-dark-desktop | <img src="../main/people-dark-desktop.png" width="400"> | <img src="people-dark-desktop.png" width="400"> |
