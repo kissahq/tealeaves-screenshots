@@ -979,6 +979,24 @@
 | status-zone-unknown | page numbers are as wide as their list | yes |
 | status-zone-unknown | every table has a name | yes |
 | status-zone-unknown | Tab reaches every control, each with a ring and in view | yes |
+| status-nothing-imported | axe finds nothing, in light and dark, on a desktop and a phone | yes |
+| status-nothing-imported | nothing is wider than the screen, from 320 px | yes |
+| status-nothing-imported | nor with a font a tenth wider | yes |
+| status-nothing-imported | page numbers are as wide as their list | yes |
+| status-nothing-imported | every table has a name | yes |
+| status-nothing-imported | Tab reaches every control, each with a ring and in view | yes |
+| import-nothing-imported | axe finds nothing, in light and dark, on a desktop and a phone | yes |
+| import-nothing-imported | nothing is wider than the screen, from 320 px | yes |
+| import-nothing-imported | nor with a font a tenth wider | yes |
+| import-nothing-imported | page numbers are as wide as their list | yes |
+| import-nothing-imported | every table has a name | yes |
+| import-nothing-imported | Tab reaches every control, each with a ring and in view | yes |
+| settings-importing-date-unread | axe finds nothing, in light and dark, on a desktop and a phone | yes |
+| settings-importing-date-unread | nothing is wider than the screen, from 320 px | yes |
+| settings-importing-date-unread | nor with a font a tenth wider | yes |
+| settings-importing-date-unread | page numbers are as wide as their list | yes |
+| settings-importing-date-unread | every table has a name | yes |
+| settings-importing-date-unread | Tab reaches every control, each with a ring and in view | yes |
 | apps | axe finds nothing, in light and dark, on a desktop and a phone | yes |
 | apps | nothing is wider than the screen, from 320 px | yes |
 | apps | nor with a font a tenth wider | yes |

@@ -422,6 +422,12 @@
 | status-env-wrong | `/status` | phone | status-env-wrong-phone.png |  |
 | status-zone-unknown | `/status` | desktop | status-zone-unknown-desktop.png |  |
 | status-zone-unknown | `/status` | phone | status-zone-unknown-phone.png |  |
+| status-nothing-imported | `/status` | desktop | status-nothing-imported-desktop.png |  |
+| status-nothing-imported | `/status` | phone | status-nothing-imported-phone.png |  |
+| import-nothing-imported | `/import` | desktop | import-nothing-imported-desktop.png |  |
+| import-nothing-imported | `/import` | phone | import-nothing-imported-phone.png |  |
+| settings-importing-date-unread | `/settings/importing` | desktop | settings-importing-date-unread-desktop.png |  |
+| settings-importing-date-unread | `/settings/importing` | phone | settings-importing-date-unread-phone.png |  |
 | apps | `/apps` | desktop | apps-desktop.png |  |
 | apps | `/apps` | phone | apps-phone.png |  |
 | apps-dark | `/apps` | desktop | apps-dark-desktop.png |  |
