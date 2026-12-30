@@ -745,6 +745,12 @@
 | settings-account | page numbers are as wide as their list | yes |
 | settings-account | every table has a name | yes |
 | settings-account | Tab reaches every control, each with a ring and in view | yes |
+| settings-account-remove-names | axe finds nothing, in light and dark, on a desktop and a phone | yes |
+| settings-account-remove-names | nothing is wider than the screen, from 320 px | yes |
+| settings-account-remove-names | nor with a font a tenth wider | yes |
+| settings-account-remove-names | page numbers are as wide as their list | yes |
+| settings-account-remove-names | every table has a name | yes |
+| settings-account-remove-names | Tab reaches every control, each with a ring and in view | yes |
 | settings-importing | axe finds nothing, in light and dark, on a desktop and a phone | yes |
 | settings-importing | nothing is wider than the screen, from 320 px | yes |
 | settings-importing | nor with a font a tenth wider | yes |

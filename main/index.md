@@ -322,6 +322,8 @@
 | settings-account | `/settings/account` | phone | settings-account-phone.png |  |
 | settings-account-dark | `/settings/account` | desktop | settings-account-dark-desktop.png |  |
 | settings-account-dark | `/settings/account` | phone | settings-account-dark-phone.png |  |
+| settings-account-remove-names | `/settings/account` | desktop | settings-account-remove-names-desktop.png |  |
+| settings-account-remove-names | `/settings/account` | phone | settings-account-remove-names-phone.png |  |
 | settings-importing | `/settings/importing` | desktop | settings-importing-desktop.png |  |
 | settings-importing | `/settings/importing` | phone | settings-importing-phone.png |  |
 | settings-importing-dark | `/settings/importing` | desktop | settings-importing-dark-desktop.png |  |
