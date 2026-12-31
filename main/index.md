@@ -502,6 +502,12 @@
 | signed-out | `/sign-in?out=1` | phone | signed-out-phone.png |  |
 | signed-out-banner | `/people` | desktop | signed-out-banner-desktop.png |  |
 | signed-out-banner | `/people` | phone | signed-out-banner-phone.png |  |
+| people-large-text | `/people` | desktop | people-large-text-desktop.png |  |
+| people-large-text | `/people` | phone | people-large-text-phone.png |  |
+| sign-in-large-text | `/sign-in` | desktop | sign-in-large-text-desktop.png |  |
+| sign-in-large-text | `/sign-in` | phone | sign-in-large-text-phone.png |  |
+| settings-models-large-text | `/settings/models` | desktop | settings-models-large-text-desktop.png |  |
+| settings-models-large-text | `/settings/models` | phone | settings-models-large-text-phone.png |  |
 | waiting | `/waiting` | desktop | waiting-desktop.png |  |
 | waiting | `/waiting` | phone | waiting-phone.png |  |
 | settings-signin | `/settings/signin` | desktop | settings-signin-desktop.png |  |
