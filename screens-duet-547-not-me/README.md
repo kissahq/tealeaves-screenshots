@@ -8,7 +8,7 @@
 | chats-left-out-phone | <img src="../main/chats-left-out-phone.png" width="400"> | <img src="chats-left-out-phone.png" width="400"> |
 | docs-versions-next-dark-phone | <img src="../main/docs-versions-next-dark-phone.png" width="400"> | <img src="docs-versions-next-dark-phone.png" width="400"> |
 | docs-versions-next-desktop | <img src="../main/docs-versions-next-desktop.png" width="400"> | <img src="docs-versions-next-desktop.png" width="400"> |
-| docs-versions-next-phone | <img src="../main/docs-versions-next-phone.png" width="400"> | <img src="docs-versions-next-phone.png" width="400"> |
+| docs-versions-release-dark-phone | <img src="../main/docs-versions-release-dark-phone.png" width="400"> | <img src="docs-versions-release-dark-phone.png" width="400"> |
 | import-one-taken-as-you-desktop | <img src="../main/import-one-taken-as-you-desktop.png" width="400"> | <img src="import-one-taken-as-you-desktop.png" width="400"> |
 | import-one-taken-as-you-phone | <img src="../main/import-one-taken-as-you-phone.png" width="400"> | <img src="import-one-taken-as-you-phone.png" width="400"> |
 | import-one-whose-dark-desktop | <img src="../main/import-one-whose-dark-desktop.png" width="400"> | <img src="import-one-whose-dark-desktop.png" width="400"> |
