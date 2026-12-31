@@ -6,9 +6,9 @@
 |---|---|---|
 | demo-person-desktop | <img src="../main/demo-person-desktop.png" width="400"> | <img src="demo-person-desktop.png" width="400"> |
 | demo-person-phone | <img src="../main/demo-person-phone.png" width="400"> | <img src="demo-person-phone.png" width="400"> |
+| docs-search-dark-phone | <img src="../main/docs-search-dark-phone.png" width="400"> | <img src="docs-search-dark-phone.png" width="400"> |
 | import-other-kinds-desktop | <img src="../main/import-other-kinds-desktop.png" width="400"> | <img src="import-other-kinds-desktop.png" width="400"> |
 | import-other-kinds-phone | <img src="../main/import-other-kinds-phone.png" width="400"> | <img src="import-other-kinds-phone.png" width="400"> |
-| motion-fold-desktop | <img src="../main/motion-fold-desktop.png" width="400"> | <img src="motion-fold-desktop.png" width="400"> |
 | person-dark-desktop | <img src="../main/person-dark-desktop.png" width="400"> | <img src="person-dark-desktop.png" width="400"> |
 | person-dark-phone | <img src="../main/person-dark-phone.png" width="400"> | <img src="person-dark-phone.png" width="400"> |
 | person-desktop | <img src="../main/person-desktop.png" width="400"> | <img src="person-desktop.png" width="400"> |
