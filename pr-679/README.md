@@ -1,6 +1,6 @@
-# pr-679 against main: 87 changed, 0 new, 15 gone
+# pr-679 against main: 91 changed, 0 new, 15 gone
 
-
+Main's pictures are of 85905597, and this run has main at 7bd6d331: what changed on main in between is listed too.
 
 | Picture | Before | After |
 |---|---|---|
@@ -8,13 +8,13 @@
 | apps-not-answering-phone | <img src="../main/apps-not-answering-phone.png" width="400"> | <img src="apps-not-answering-phone.png" width="400"> |
 | demo-person-desktop | <img src="../main/demo-person-desktop.png" width="400"> | <img src="demo-person-desktop.png" width="400"> |
 | demo-person-phone | <img src="../main/demo-person-phone.png" width="400"> | <img src="demo-person-phone.png" width="400"> |
+| demo-requests-checks-desktop | <img src="../main/demo-requests-checks-desktop.png" width="400"> | <img src="demo-requests-checks-desktop.png" width="400"> |
+| demo-requests-checks-phone | <img src="../main/demo-requests-checks-phone.png" width="400"> | <img src="demo-requests-checks-phone.png" width="400"> |
 | demo-settings-models-desktop | <img src="../main/demo-settings-models-desktop.png" width="400"> | <img src="demo-settings-models-desktop.png" width="400"> |
 | demo-settings-models-phone | <img src="../main/demo-settings-models-phone.png" width="400"> | <img src="demo-settings-models-phone.png" width="400"> |
 | demo-status-desktop | <img src="../main/demo-status-desktop.png" width="400"> | <img src="demo-status-desktop.png" width="400"> |
 | demo-status-phone | <img src="../main/demo-status-phone.png" width="400"> | <img src="demo-status-phone.png" width="400"> |
 | docs-install-dark-phone | <img src="../main/docs-install-dark-phone.png" width="400"> | <img src="docs-install-dark-phone.png" width="400"> |
-| docs-versions-next-dark-desktop | <img src="../main/docs-versions-next-dark-desktop.png" width="400"> | <img src="docs-versions-next-dark-desktop.png" width="400"> |
-| docs-versions-release-dark-phone | <img src="../main/docs-versions-release-dark-phone.png" width="400"> | <img src="docs-versions-release-dark-phone.png" width="400"> |
 | no-model-status-dark-desktop | <img src="../main/no-model-status-dark-desktop.png" width="400"> | <img src="no-model-status-dark-desktop.png" width="400"> |
 | no-model-status-dark-phone | <img src="../main/no-model-status-dark-phone.png" width="400"> | <img src="no-model-status-dark-phone.png" width="400"> |
 | no-model-status-desktop | <img src="../main/no-model-status-desktop.png" width="400"> | <img src="no-model-status-desktop.png" width="400"> |
@@ -41,6 +41,10 @@
 | recovery-phone | <img src="../main/recovery-phone.png" width="400"> | <img src="recovery-phone.png" width="400"> |
 | recovery-s3-old-try-desktop | <img src="../main/recovery-s3-old-try-desktop.png" width="400"> | <img src="recovery-s3-old-try-desktop.png" width="400"> |
 | recovery-s3-old-try-phone | <img src="../main/recovery-s3-old-try-phone.png" width="400"> | <img src="recovery-s3-old-try-phone.png" width="400"> |
+| requests-checks-outside-desktop | <img src="../main/requests-checks-outside-desktop.png" width="400"> | <img src="requests-checks-outside-desktop.png" width="400"> |
+| requests-checks-outside-phone | <img src="../main/requests-checks-outside-phone.png" width="400"> | <img src="requests-checks-outside-phone.png" width="400"> |
+| requests-checks-unknown-desktop | <img src="../main/requests-checks-unknown-desktop.png" width="400"> | <img src="requests-checks-unknown-desktop.png" width="400"> |
+| requests-checks-unknown-phone | <img src="../main/requests-checks-unknown-phone.png" width="400"> | <img src="requests-checks-unknown-phone.png" width="400"> |
 | settings-models-make-again-desktop | <img src="../main/settings-models-make-again-desktop.png" width="400"> | <img src="settings-models-make-again-desktop.png" width="400"> |
 | settings-models-make-again-outside-desktop | <img src="../main/settings-models-make-again-outside-desktop.png" width="400"> | <img src="settings-models-make-again-outside-desktop.png" width="400"> |
 | settings-models-make-again-outside-phone | <img src="../main/settings-models-make-again-outside-phone.png" width="400"> | <img src="settings-models-make-again-outside-phone.png" width="400"> |
