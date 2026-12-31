@@ -1,12 +1,10 @@
-# pr-665 against main: 3 changed, 6 new, 0 gone
+# pr-665 against main: 1 changed, 6 new, 0 gone
 
 
 
 | Picture | Before | After |
 |---|---|---|
-| docs-versions-latest-phone | <img src="../main/docs-versions-latest-phone.png" width="400"> | <img src="docs-versions-latest-phone.png" width="400"> |
-| docs-versions-next-dark-phone | <img src="../main/docs-versions-next-dark-phone.png" width="400"> | <img src="docs-versions-next-dark-phone.png" width="400"> |
-| docs-versions-release-dark-phone | <img src="../main/docs-versions-release-dark-phone.png" width="400"> | <img src="docs-versions-release-dark-phone.png" width="400"> |
+| docs-versions-next-desktop | <img src="../main/docs-versions-next-desktop.png" width="400"> | <img src="docs-versions-next-desktop.png" width="400"> |
 | people-large-text-desktop | new | <img src="people-large-text-desktop.png" width="400"> |
 | people-large-text-phone | new | <img src="people-large-text-phone.png" width="400"> |
 | settings-models-large-text-desktop | new | <img src="settings-models-large-text-desktop.png" width="400"> |
