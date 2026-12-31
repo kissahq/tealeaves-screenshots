@@ -221,6 +221,8 @@
 | chat-delete | `/chats/1/delete` | phone | chat-delete-phone.png |  |
 | chat-delete-maybe-outside | `/chats/1/delete` | desktop | chat-delete-maybe-outside-desktop.png |  |
 | chat-delete-maybe-outside | `/chats/1/delete` | phone | chat-delete-maybe-outside-phone.png |  |
+| chat-delete-maybe-search | `/chats/1/delete` | desktop | chat-delete-maybe-search-desktop.png |  |
+| chat-delete-maybe-search | `/chats/1/delete` | phone | chat-delete-maybe-search-phone.png |  |
 | person-merged | `/people/2` | desktop | person-merged-desktop.png |  |
 | person-merged | `/people/2` | phone | person-merged-phone.png |  |
 | person-forget | `/people/2` | desktop | person-forget-desktop.png |  |

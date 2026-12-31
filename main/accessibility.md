@@ -973,6 +973,17 @@
 | chat-delete-maybe-outside | page numbers are as wide as their list | yes |
 | chat-delete-maybe-outside | every table has a name | yes |
 | chat-delete-maybe-outside | Tab reaches every control, each with a ring and in view | yes |
+| chat-delete-maybe-search | axe finds nothing, in light and dark, on a desktop and a phone | yes |
+| chat-delete-maybe-search | nothing is wider than the screen, from 320 px | yes |
+| chat-delete-maybe-search | nor with a font a tenth wider | yes |
+| chat-delete-maybe-search | nor on a phone with text at 150 and 200% | yes |
+| chat-delete-maybe-search | nor beside the menu on a wide screen | yes |
+| chat-delete-maybe-search | where no text is crushed beside something | yes |
+| chat-delete-maybe-search | where all text grows with it | yes |
+| chat-delete-maybe-search | and a tag on two lines can be read | yes |
+| chat-delete-maybe-search | page numbers are as wide as their list | yes |
+| chat-delete-maybe-search | every table has a name | yes |
+| chat-delete-maybe-search | Tab reaches every control, each with a ring and in view | yes |
 | person-merged | axe finds nothing, in light and dark, on a desktop and a phone | yes |
 | person-merged | nothing is wider than the screen, from 320 px | yes |
 | person-merged | nor with a font a tenth wider | yes |
