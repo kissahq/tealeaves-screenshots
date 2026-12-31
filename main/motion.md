@@ -37,6 +37,7 @@
 | desktop | a value put back is no longer a change | yes |
 | desktop | the bar never covers what has the focus | yes |
 | desktop | Discard puts everything back | yes |
+| desktop | a switch that can't be read can be saved as its box shows it | yes |
 | desktop | Save keeps it | yes |
 | desktop | a progress bar takes 300 ms to reach its new figure | yes |
 | desktop, reduced motion | Enter opens a fold and keeps the focus on it | yes |
@@ -59,6 +60,7 @@
 | desktop, reduced motion | a value put back is no longer a change | yes |
 | desktop, reduced motion | the bar never covers what has the focus | yes |
 | desktop, reduced motion | Discard puts everything back | yes |
+| desktop, reduced motion | a switch that can't be read can be saved as its box shows it | yes |
 | desktop, reduced motion | Save keeps it | yes |
 | desktop, reduced motion | a progress bar jumps to its new figure | yes |
 | phone | nothing moves as / loads | yes |
@@ -96,6 +98,7 @@
 | phone | a value put back is no longer a change | yes |
 | phone | the bar never covers what has the focus | yes |
 | phone | Discard puts everything back | yes |
+| phone | a switch that can't be read can be saved as its box shows it | yes |
 | phone | Save keeps it | yes |
 | phone | a progress bar takes 300 ms to reach its new figure | yes |
 | phone, reduced motion | Enter opens a fold and keeps the focus on it | yes |
@@ -118,6 +121,7 @@
 | phone, reduced motion | a value put back is no longer a change | yes |
 | phone, reduced motion | the bar never covers what has the focus | yes |
 | phone, reduced motion | Discard puts everything back | yes |
+| phone, reduced motion | a switch that can't be read can be saved as its box shows it | yes |
 | phone, reduced motion | Save keeps it | yes |
 | phone, reduced motion | a progress bar jumps to its new figure | yes |
 | pictures | an opening fold moves (fold-desktop) | yes |

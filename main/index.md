@@ -440,6 +440,8 @@
 | import-nothing-imported | `/import` | phone | import-nothing-imported-phone.png |  |
 | settings-importing-date-unread | `/settings/importing` | desktop | settings-importing-date-unread-desktop.png |  |
 | settings-importing-date-unread | `/settings/importing` | phone | settings-importing-date-unread-phone.png |  |
+| settings-importing-switch-unread | `/settings/importing` | desktop | settings-importing-switch-unread-desktop.png |  |
+| settings-importing-switch-unread | `/settings/importing` | phone | settings-importing-switch-unread-phone.png |  |
 | apps | `/apps` | desktop | apps-desktop.png |  |
 | apps | `/apps` | phone | apps-phone.png |  |
 | apps-dark | `/apps` | desktop | apps-dark-desktop.png |  |

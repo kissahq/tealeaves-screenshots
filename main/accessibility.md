@@ -1197,6 +1197,13 @@
 | settings-importing-date-unread | page numbers are as wide as their list | yes |
 | settings-importing-date-unread | every table has a name | yes |
 | settings-importing-date-unread | Tab reaches every control, each with a ring and in view | yes |
+| settings-importing-switch-unread | axe finds nothing, in light and dark, on a desktop and a phone | yes |
+| settings-importing-switch-unread | nothing is wider than the screen, from 320 px | yes |
+| settings-importing-switch-unread | nor with a font a tenth wider | yes |
+| settings-importing-switch-unread | nor on a phone with text at 200% | yes |
+| settings-importing-switch-unread | page numbers are as wide as their list | yes |
+| settings-importing-switch-unread | every table has a name | yes |
+| settings-importing-switch-unread | Tab reaches every control, each with a ring and in view | yes |
 | apps | axe finds nothing, in light and dark, on a desktop and a phone | yes |
 | apps | nothing is wider than the screen, from 320 px | yes |
 | apps | nor with a font a tenth wider | yes |
