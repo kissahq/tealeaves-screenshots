@@ -59,10 +59,10 @@
 | demo-settings-models-desktop | <img src="../main/demo-settings-models-desktop.png" width="400"> | <img src="demo-settings-models-desktop.png" width="400"> |
 | demo-settings-models-phone | <img src="../main/demo-settings-models-phone.png" width="400"> | <img src="demo-settings-models-phone.png" width="400"> |
 | docs-privacy-dark-desktop | <img src="../main/docs-privacy-dark-desktop.png" width="400"> | <img src="docs-privacy-dark-desktop.png" width="400"> |
+| docs-privacy-dark-phone | <img src="../main/docs-privacy-dark-phone.png" width="400"> | <img src="docs-privacy-dark-phone.png" width="400"> |
 | docs-privacy-desktop | <img src="../main/docs-privacy-desktop.png" width="400"> | <img src="docs-privacy-desktop.png" width="400"> |
-| docs-versions-next-dark-phone | <img src="../main/docs-versions-next-dark-phone.png" width="400"> | <img src="docs-versions-next-dark-phone.png" width="400"> |
-| docs-versions-release-dark-phone | <img src="../main/docs-versions-release-dark-phone.png" width="400"> | <img src="docs-versions-release-dark-phone.png" width="400"> |
-| docs-versions-release-desktop | <img src="../main/docs-versions-release-desktop.png" width="400"> | <img src="docs-versions-release-desktop.png" width="400"> |
+| docs-privacy-phone | <img src="../main/docs-privacy-phone.png" width="400"> | <img src="docs-privacy-phone.png" width="400"> |
+| motion-fold-desktop | <img src="../main/motion-fold-desktop.png" width="400"> | <img src="motion-fold-desktop.png" width="400"> |
 | no-model-checks-desktop | <img src="../main/no-model-checks-desktop.png" width="400"> | <img src="no-model-checks-desktop.png" width="400"> |
 | no-model-checks-phone | <img src="../main/no-model-checks-phone.png" width="400"> | <img src="no-model-checks-phone.png" width="400"> |
 | no-model-settings-models-desktop | <img src="../main/no-model-settings-models-desktop.png" width="400"> | <img src="no-model-settings-models-desktop.png" width="400"> |
