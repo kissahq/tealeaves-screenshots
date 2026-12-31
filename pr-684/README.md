@@ -1,4 +1,4 @@
-# pr-684 against main: 25 changed, 0 new, 0 gone
+# pr-684 against main: 23 changed, 0 new, 0 gone
 
 
 
@@ -9,8 +9,8 @@
 | docs-home-desktop | <img src="../main/docs-home-desktop.png" width="400"> | <img src="docs-home-desktop.png" width="400"> |
 | docs-home-phone | <img src="../main/docs-home-phone.png" width="400"> | <img src="docs-home-phone.png" width="400"> |
 | docs-install-dark-desktop | <img src="../main/docs-install-dark-desktop.png" width="400"> | <img src="docs-install-dark-desktop.png" width="400"> |
+| docs-install-dark-phone | <img src="../main/docs-install-dark-phone.png" width="400"> | <img src="docs-install-dark-phone.png" width="400"> |
 | docs-install-desktop | <img src="../main/docs-install-desktop.png" width="400"> | <img src="docs-install-desktop.png" width="400"> |
-| docs-privacy-desktop | <img src="../main/docs-privacy-desktop.png" width="400"> | <img src="docs-privacy-desktop.png" width="400"> |
 | docs-search-dark-desktop | <img src="../main/docs-search-dark-desktop.png" width="400"> | <img src="docs-search-dark-desktop.png" width="400"> |
 | docs-search-dark-phone | <img src="../main/docs-search-dark-phone.png" width="400"> | <img src="docs-search-dark-phone.png" width="400"> |
 | docs-search-desktop | <img src="../main/docs-search-desktop.png" width="400"> | <img src="docs-search-desktop.png" width="400"> |
@@ -27,5 +27,3 @@
 | docs-versions-release-dark-phone | <img src="../main/docs-versions-release-dark-phone.png" width="400"> | <img src="docs-versions-release-dark-phone.png" width="400"> |
 | docs-versions-release-desktop | <img src="../main/docs-versions-release-desktop.png" width="400"> | <img src="docs-versions-release-desktop.png" width="400"> |
 | docs-versions-release-phone | <img src="../main/docs-versions-release-phone.png" width="400"> | <img src="docs-versions-release-phone.png" width="400"> |
-| motion-fold-dark-desktop | <img src="../main/motion-fold-dark-desktop.png" width="400"> | <img src="motion-fold-dark-desktop.png" width="400"> |
-| motion-fold-phone | <img src="../main/motion-fold-phone.png" width="400"> | <img src="motion-fold-phone.png" width="400"> |
