@@ -6,10 +6,10 @@
 |---|---|---|
 | demo-person-desktop | <img src="../main/demo-person-desktop.png" width="400"> | <img src="demo-person-desktop.png" width="400"> |
 | demo-person-phone | <img src="../main/demo-person-phone.png" width="400"> | <img src="demo-person-phone.png" width="400"> |
-| docs-home-desktop | <img src="../main/docs-home-desktop.png" width="400"> | <img src="docs-home-desktop.png" width="400"> |
-| docs-versions-next-dark-desktop | <img src="../main/docs-versions-next-dark-desktop.png" width="400"> | <img src="docs-versions-next-dark-desktop.png" width="400"> |
 | docs-versions-next-dark-phone | <img src="../main/docs-versions-next-dark-phone.png" width="400"> | <img src="docs-versions-next-dark-phone.png" width="400"> |
+| docs-versions-release-dark-desktop | <img src="../main/docs-versions-release-dark-desktop.png" width="400"> | <img src="docs-versions-release-dark-desktop.png" width="400"> |
 | docs-versions-release-dark-phone | <img src="../main/docs-versions-release-dark-phone.png" width="400"> | <img src="docs-versions-release-dark-phone.png" width="400"> |
+| docs-versions-release-desktop | <img src="../main/docs-versions-release-desktop.png" width="400"> | <img src="docs-versions-release-desktop.png" width="400"> |
 | import-other-kinds-desktop | <img src="../main/import-other-kinds-desktop.png" width="400"> | <img src="import-other-kinds-desktop.png" width="400"> |
 | import-other-kinds-phone | <img src="../main/import-other-kinds-phone.png" width="400"> | <img src="import-other-kinds-phone.png" width="400"> |
 | person-dark-desktop | <img src="../main/person-dark-desktop.png" width="400"> | <img src="person-dark-desktop.png" width="400"> |
