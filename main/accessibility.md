@@ -658,6 +658,41 @@
 | import-one-taken-as-you | page numbers are as wide as their list | yes |
 | import-one-taken-as-you | every table has a name | yes |
 | import-one-taken-as-you | Tab reaches every control, each with a ring and in view | yes |
+| import-one-whose | axe finds nothing, in light and dark, on a desktop and a phone | yes |
+| import-one-whose | nothing is wider than the screen, from 320 px | yes |
+| import-one-whose | nor with a font a tenth wider | yes |
+| import-one-whose | nor on a phone with text at 200% | yes |
+| import-one-whose | page numbers are as wide as their list | yes |
+| import-one-whose | every table has a name | yes |
+| import-one-whose | Tab reaches every control, each with a ring and in view | yes |
+| import-one-whose-not | axe finds nothing, in light and dark, on a desktop and a phone | yes |
+| import-one-whose-not | nothing is wider than the screen, from 320 px | yes |
+| import-one-whose-not | nor with a font a tenth wider | yes |
+| import-one-whose-not | nor on a phone with text at 200% | yes |
+| import-one-whose-not | page numbers are as wide as their list | yes |
+| import-one-whose-not | every table has a name | yes |
+| import-one-whose-not | Tab reaches every control, each with a ring and in view | yes |
+| import-whose | axe finds nothing, in light and dark, on a desktop and a phone | yes |
+| import-whose | nothing is wider than the screen, from 320 px | yes |
+| import-whose | nor with a font a tenth wider | yes |
+| import-whose | nor on a phone with text at 200% | yes |
+| import-whose | page numbers are as wide as their list | yes |
+| import-whose | every table has a name | yes |
+| import-whose | Tab reaches every control, each with a ring and in view | yes |
+| import-asks | axe finds nothing, in light and dark, on a desktop and a phone | yes |
+| import-asks | nothing is wider than the screen, from 320 px | yes |
+| import-asks | nor with a font a tenth wider | yes |
+| import-asks | nor on a phone with text at 200% | yes |
+| import-asks | page numbers are as wide as their list | yes |
+| import-asks | every table has a name | yes |
+| import-asks | Tab reaches every control, each with a ring and in view | yes |
+| overview-asks | axe finds nothing, in light and dark, on a desktop and a phone | yes |
+| overview-asks | nothing is wider than the screen, from 320 px | yes |
+| overview-asks | nor with a font a tenth wider | yes |
+| overview-asks | nor on a phone with text at 200% | yes |
+| overview-asks | page numbers are as wide as their list | yes |
+| overview-asks | every table has a name | yes |
+| overview-asks | Tab reaches every control, each with a ring and in view | yes |
 | import-one-pull | axe finds nothing, in light and dark, on a desktop and a phone | yes |
 | import-one-pull | nothing is wider than the screen, from 320 px | yes |
 | import-one-pull | nor with a font a tenth wider | yes |
