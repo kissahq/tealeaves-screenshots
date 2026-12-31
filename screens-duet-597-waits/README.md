@@ -1,4 +1,4 @@
-# screens-duet-597-waits against main: 85 changed, 0 new, 15 gone
+# screens-duet-597-waits against main: 86 changed, 0 new, 15 gone
 
 
 
@@ -12,7 +12,8 @@
 | demo-settings-models-phone | <img src="../main/demo-settings-models-phone.png" width="400"> | <img src="demo-settings-models-phone.png" width="400"> |
 | demo-status-desktop | <img src="../main/demo-status-desktop.png" width="400"> | <img src="demo-status-desktop.png" width="400"> |
 | demo-status-phone | <img src="../main/demo-status-phone.png" width="400"> | <img src="demo-status-phone.png" width="400"> |
-| motion-fold-desktop | <img src="../main/motion-fold-desktop.png" width="400"> | <img src="motion-fold-desktop.png" width="400"> |
+| docs-versions-next-dark-phone | <img src="../main/docs-versions-next-dark-phone.png" width="400"> | <img src="docs-versions-next-dark-phone.png" width="400"> |
+| docs-versions-release-dark-phone | <img src="../main/docs-versions-release-dark-phone.png" width="400"> | <img src="docs-versions-release-dark-phone.png" width="400"> |
 | no-model-status-dark-desktop | <img src="../main/no-model-status-dark-desktop.png" width="400"> | <img src="no-model-status-dark-desktop.png" width="400"> |
 | no-model-status-dark-phone | <img src="../main/no-model-status-dark-phone.png" width="400"> | <img src="no-model-status-dark-phone.png" width="400"> |
 | no-model-status-desktop | <img src="../main/no-model-status-desktop.png" width="400"> | <img src="no-model-status-desktop.png" width="400"> |
