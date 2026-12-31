@@ -1,0 +1,8 @@
+# pr-674 against main: 2 changed, 0 new, 0 gone
+
+
+
+| Picture | Before | After |
+|---|---|---|
+| docs-home-desktop | <img src="../main/docs-home-desktop.png" width="400"> | <img src="docs-home-desktop.png" width="400"> |
+| docs-versions-release-dark-phone | <img src="../main/docs-versions-release-dark-phone.png" width="400"> | <img src="docs-versions-release-dark-phone.png" width="400"> |
