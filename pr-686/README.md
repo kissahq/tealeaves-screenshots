@@ -1,4 +1,4 @@
-# pr-686 against main: 308 changed, 22 new, 0 gone
+# pr-686 against main: 309 changed, 22 new, 0 gone
 
 
 
@@ -84,6 +84,7 @@
 | demo-settings-models-desktop | <img src="../main/demo-settings-models-desktop.png" width="400"> | <img src="demo-settings-models-desktop.png" width="400"> |
 | demo-settings-schedules-desktop | <img src="../main/demo-settings-schedules-desktop.png" width="400"> | <img src="demo-settings-schedules-desktop.png" width="400"> |
 | demo-status-desktop | <img src="../main/demo-status-desktop.png" width="400"> | <img src="demo-status-desktop.png" width="400"> |
+| docs-privacy-desktop | <img src="../main/docs-privacy-desktop.png" width="400"> | <img src="docs-privacy-desktop.png" width="400"> |
 | events-desktop | <img src="../main/events-desktop.png" width="400"> | <img src="events-desktop.png" width="400"> |
 | events-edit-dark-desktop | <img src="../main/events-edit-dark-desktop.png" width="400"> | <img src="events-edit-dark-desktop.png" width="400"> |
 | events-edit-desktop | <img src="../main/events-edit-desktop.png" width="400"> | <img src="events-edit-desktop.png" width="400"> |
