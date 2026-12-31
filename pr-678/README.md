@@ -4,4 +4,4 @@
 
 | Picture | Before | After |
 |---|---|---|
-| docs-versions-release-dark-desktop | <img src="../main/docs-versions-release-dark-desktop.png" width="400"> | <img src="docs-versions-release-dark-desktop.png" width="400"> |
+| docs-versions-release-desktop | <img src="../main/docs-versions-release-desktop.png" width="400"> | <img src="docs-versions-release-desktop.png" width="400"> |
