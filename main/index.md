@@ -56,6 +56,10 @@
 | you-follow-ups-kept-dark | `/you/follow-ups?show=kept` | phone | you-follow-ups-kept-dark-phone |  |
 | you-follow-ups-closed | `/you/follow-ups?show=closed` | desktop | you-follow-ups-closed-desktop |  |
 | you-follow-ups-closed | `/you/follow-ups?show=closed` | phone | you-follow-ups-closed-phone |  |
+| follow-ups-next-dark | `/follow-ups/next` | desktop | follow-ups-next-dark-desktop |  |
+| follow-ups-next-dark | `/follow-ups/next` | phone | follow-ups-next-dark-phone |  |
+| follow-ups-next-done | `/follow-ups/next` | desktop | follow-ups-next-done-desktop |  |
+| follow-ups-next-done | `/follow-ups/next` | phone | follow-ups-next-done-phone |  |
 | follow-up-new-dark | `/follow-ups/new?message=1805` | desktop | follow-up-new-dark-desktop |  |
 | follow-up-new-dark | `/follow-ups/new?message=1805` | phone | follow-up-new-dark-phone |  |
 | person-read-in-part | `/people/2` | desktop | person-read-in-part-desktop |  |
@@ -350,6 +354,10 @@
 | you-follow-ups-kept | `/you/follow-ups?show=kept` | phone | you-follow-ups-kept-phone |  |
 | you-follow-ups-snoozed | `/you/follow-ups?show=snoozed` | desktop | you-follow-ups-snoozed-desktop |  |
 | you-follow-ups-snoozed | `/you/follow-ups?show=snoozed` | phone | you-follow-ups-snoozed-phone |  |
+| follow-ups-next | `/follow-ups/next` | desktop | follow-ups-next-desktop |  |
+| follow-ups-next | `/follow-ups/next` | phone | follow-ups-next-phone |  |
+| follow-ups-next-not-now | `/follow-ups/next` | desktop | follow-ups-next-not-now-desktop |  |
+| follow-ups-next-not-now | `/follow-ups/next` | phone | follow-ups-next-not-now-phone |  |
 | follow-up-new | `/follow-ups/new?message=1805` | desktop | follow-up-new-desktop |  |
 | follow-up-new | `/follow-ups/new?message=1805` | phone | follow-up-new-phone |  |
 | you-style | `/you/style` | desktop | you-style-desktop |  |
