@@ -1,4 +1,4 @@
-# pr-707 against main: 10 changed, 8 new, 0 gone
+# pr-707 against main: 12 changed, 8 new, 0 gone
 
 
 
@@ -6,6 +6,8 @@
 |---|---|---|
 | demo-settings-account-desktop | <img src="../main/demo-settings-account-desktop.webp" width="400"> | <img src="demo-settings-account-desktop.webp" width="400"> |
 | demo-settings-account-phone | <img src="../main/demo-settings-account-phone.webp" width="400"> | <img src="demo-settings-account-phone.webp" width="400"> |
+| docs-privacy-desktop | <img src="../main/docs-privacy-desktop.webp" width="400"> | <img src="docs-privacy-desktop.webp" width="400"> |
+| docs-versions-release-dark-desktop | <img src="../main/docs-versions-release-dark-desktop.webp" width="400"> | <img src="docs-versions-release-dark-desktop.webp" width="400"> |
 | import-one-taken-as-you-desktop | <img src="../main/import-one-taken-as-you-desktop.webp" width="400"> | <img src="import-one-taken-as-you-desktop.webp" width="400"> |
 | import-one-taken-as-you-phone | <img src="../main/import-one-taken-as-you-phone.webp" width="400"> | <img src="import-one-taken-as-you-phone.webp" width="400"> |
 | import-whose-desktop | <img src="../main/import-whose-desktop.webp" width="400"> | <img src="import-whose-desktop.webp" width="400"> |
