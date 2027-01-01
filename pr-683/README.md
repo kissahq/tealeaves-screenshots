@@ -1,4 +1,4 @@
-# pr-683 against main: 12 changed, 2 new, 0 gone
+# pr-683 against main: 9 changed, 2 new, 0 gone
 
 
 
@@ -6,10 +6,7 @@
 |---|---|---|
 | chats-left-out-desktop | <img src="../main/chats-left-out-desktop.png" width="400"> | <img src="chats-left-out-desktop.png" width="400"> |
 | chats-left-out-phone | <img src="../main/chats-left-out-phone.png" width="400"> | <img src="chats-left-out-phone.png" width="400"> |
-| docs-home-desktop | <img src="../main/docs-home-desktop.png" width="400"> | <img src="docs-home-desktop.png" width="400"> |
 | docs-privacy-desktop | <img src="../main/docs-privacy-desktop.png" width="400"> | <img src="docs-privacy-desktop.png" width="400"> |
-| docs-versions-next-desktop | <img src="../main/docs-versions-next-desktop.png" width="400"> | <img src="docs-versions-next-desktop.png" width="400"> |
-| docs-versions-release-dark-desktop | <img src="../main/docs-versions-release-dark-desktop.png" width="400"> | <img src="docs-versions-release-dark-desktop.png" width="400"> |
 | import-one-whose-dark-desktop | <img src="../main/import-one-whose-dark-desktop.png" width="400"> | <img src="import-one-whose-dark-desktop.png" width="400"> |
 | import-one-whose-dark-phone | <img src="../main/import-one-whose-dark-phone.png" width="400"> | <img src="import-one-whose-dark-phone.png" width="400"> |
 | import-one-whose-desktop | <img src="../main/import-one-whose-desktop.png" width="400"> | <img src="import-one-whose-desktop.png" width="400"> |
