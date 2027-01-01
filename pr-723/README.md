@@ -1,15 +1,11 @@
-# pr-723 against main: 129 changed, 16 new, 0 gone
+# pr-723 against main: 115 changed, 16 new, 0 gone
 
-Main's pictures are of c98260ec, and this run has main at f4d48637: what changed on main in between is listed too.
+Main's pictures are of e0b73ca5, and this run has main at e373893a: what changed on main in between is listed too.
 
 | Picture | Before | After |
 |---|---|---|
 | apps-another-port-desktop | <img src="../main/apps-another-port-desktop.webp" width="400"> | <img src="apps-another-port-desktop.webp" width="400"> |
 | apps-another-port-phone | <img src="../main/apps-another-port-phone.webp" width="400"> | <img src="apps-another-port-phone.webp" width="400"> |
-| apps-calls-dark-desktop | <img src="../main/apps-calls-dark-desktop.webp" width="400"> | <img src="apps-calls-dark-desktop.webp" width="400"> |
-| apps-calls-dark-phone | <img src="../main/apps-calls-dark-phone.webp" width="400"> | <img src="apps-calls-dark-phone.webp" width="400"> |
-| apps-calls-desktop | <img src="../main/apps-calls-desktop.webp" width="400"> | <img src="apps-calls-desktop.webp" width="400"> |
-| apps-calls-phone | <img src="../main/apps-calls-phone.webp" width="400"> | <img src="apps-calls-phone.webp" width="400"> |
 | apps-dark-desktop | <img src="../main/apps-dark-desktop.webp" width="400"> | <img src="apps-dark-desktop.webp" width="400"> |
 | apps-dark-phone | <img src="../main/apps-dark-phone.webp" width="400"> | <img src="apps-dark-phone.webp" width="400"> |
 | apps-desktop | <img src="../main/apps-desktop.webp" width="400"> | <img src="apps-desktop.webp" width="400"> |
@@ -42,9 +38,7 @@ Main's pictures are of c98260ec, and this run has main at f4d48637: what changed
 | docs-privacy-dark-phone | <img src="../main/docs-privacy-dark-phone.webp" width="400"> | <img src="docs-privacy-dark-phone.webp" width="400"> |
 | docs-privacy-desktop | <img src="../main/docs-privacy-desktop.webp" width="400"> | <img src="docs-privacy-desktop.webp" width="400"> |
 | docs-privacy-phone | <img src="../main/docs-privacy-phone.webp" width="400"> | <img src="docs-privacy-phone.webp" width="400"> |
-| docs-versions-release-dark-desktop | <img src="../main/docs-versions-release-dark-desktop.webp" width="400"> | <img src="docs-versions-release-dark-desktop.webp" width="400"> |
-| motion-fold-desktop | <img src="../main/motion-fold-desktop.webp" width="400"> | <img src="motion-fold-desktop.webp" width="400"> |
-| motion-fold-phone | <img src="../main/motion-fold-phone.webp" width="400"> | <img src="motion-fold-phone.webp" width="400"> |
+| docs-versions-next-desktop | <img src="../main/docs-versions-next-desktop.webp" width="400"> | <img src="docs-versions-next-desktop.webp" width="400"> |
 | no-model-settings-models-desktop | <img src="../main/no-model-settings-models-desktop.webp" width="400"> | <img src="no-model-settings-models-desktop.webp" width="400"> |
 | no-model-settings-models-phone | <img src="../main/no-model-settings-models-phone.webp" width="400"> | <img src="no-model-settings-models-phone.webp" width="400"> |
 | no-model-settings-sharing-desktop | <img src="../main/no-model-settings-sharing-desktop.webp" width="400"> | <img src="no-model-settings-sharing-desktop.webp" width="400"> |
@@ -52,16 +46,10 @@ Main's pictures are of c98260ec, and this run has main at f4d48637: what changed
 | overview-jobs-waiting-phone | <img src="../main/overview-jobs-waiting-phone.webp" width="400"> | <img src="overview-jobs-waiting-phone.webp" width="400"> |
 | person-forget-desktop | <img src="../main/person-forget-desktop.webp" width="400"> | <img src="person-forget-desktop.webp" width="400"> |
 | person-forget-phone | <img src="../main/person-forget-phone.webp" width="400"> | <img src="person-forget-phone.webp" width="400"> |
-| recovery-desktop | <img src="../main/recovery-desktop.webp" width="400"> | <img src="recovery-desktop.webp" width="400"> |
-| recovery-phone | <img src="../main/recovery-phone.webp" width="400"> | <img src="recovery-phone.webp" width="400"> |
-| recovery-s3-old-try-desktop | <img src="../main/recovery-s3-old-try-desktop.webp" width="400"> | <img src="recovery-s3-old-try-desktop.webp" width="400"> |
-| recovery-s3-old-try-phone | <img src="../main/recovery-s3-old-try-phone.webp" width="400"> | <img src="recovery-s3-old-try-phone.webp" width="400"> |
 | regression-desktop | <img src="../main/regression-desktop.webp" width="400"> | <img src="regression-desktop.webp" width="400"> |
 | regression-phone | <img src="../main/regression-phone.webp" width="400"> | <img src="regression-phone.webp" width="400"> |
 | requests-checks-text-desktop | <img src="../main/requests-checks-text-desktop.webp" width="400"> | <img src="requests-checks-text-desktop.webp" width="400"> |
 | requests-checks-text-phone | <img src="../main/requests-checks-text-phone.webp" width="400"> | <img src="requests-checks-text-phone.webp" width="400"> |
-| requests-names-other-key-desktop | <img src="../main/requests-names-other-key-desktop.webp" width="400"> | <img src="requests-names-other-key-desktop.webp" width="400"> |
-| requests-names-other-key-phone | <img src="../main/requests-names-other-key-phone.webp" width="400"> | <img src="requests-names-other-key-phone.webp" width="400"> |
 | requests-waiting-dark-desktop | <img src="../main/requests-waiting-dark-desktop.webp" width="400"> | <img src="requests-waiting-dark-desktop.webp" width="400"> |
 | requests-waiting-dark-phone | <img src="../main/requests-waiting-dark-phone.webp" width="400"> | <img src="requests-waiting-dark-phone.webp" width="400"> |
 | requests-waiting-desktop | <img src="../main/requests-waiting-desktop.webp" width="400"> | <img src="requests-waiting-desktop.webp" width="400"> |
@@ -110,8 +98,6 @@ Main's pictures are of c98260ec, and this run has main at f4d48637: what changed
 | settings-models-word-list-phone | <img src="../main/settings-models-word-list-phone.webp" width="400"> | <img src="settings-models-word-list-phone.webp" width="400"> |
 | settings-models-wrong-desktop | <img src="../main/settings-models-wrong-desktop.webp" width="400"> | <img src="settings-models-wrong-desktop.webp" width="400"> |
 | settings-models-wrong-phone | <img src="../main/settings-models-wrong-phone.webp" width="400"> | <img src="settings-models-wrong-phone.webp" width="400"> |
-| settings-not-me-older-desktop | <img src="../main/settings-not-me-older-desktop.webp" width="400"> | <img src="settings-not-me-older-desktop.webp" width="400"> |
-| settings-not-me-older-phone | <img src="../main/settings-not-me-older-phone.webp" width="400"> | <img src="settings-not-me-older-phone.webp" width="400"> |
 | settings-server-dark-desktop | <img src="../main/settings-server-dark-desktop.webp" width="400"> | <img src="settings-server-dark-desktop.webp" width="400"> |
 | settings-server-dark-phone | <img src="../main/settings-server-dark-phone.webp" width="400"> | <img src="settings-server-dark-phone.webp" width="400"> |
 | settings-server-desktop | <img src="../main/settings-server-desktop.webp" width="400"> | <img src="settings-server-desktop.webp" width="400"> |
