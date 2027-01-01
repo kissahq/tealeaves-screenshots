@@ -1,6 +1,6 @@
 # pr-715 against main: 25 changed, 10 new, 0 gone
 
-Main's pictures are of aa13a6cf, and this run has main at 35d10d60: what changed on main in between is listed too.
+Main's pictures are of aa13a6cf, and this run has main at 6df3b3d9: what changed on main in between is listed too.
 
 | Picture | Before | After |
 |---|---|---|
