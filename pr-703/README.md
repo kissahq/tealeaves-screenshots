@@ -1,4 +1,4 @@
-# pr-703 against main: 27 changed, 6 new, 0 gone
+# pr-703 against main: 24 changed, 6 new, 0 gone
 
 
 
@@ -6,8 +6,6 @@
 |---|---|---|
 | demo-settings-schedules-desktop | <img src="../main/demo-settings-schedules-desktop.webp" width="400"> | <img src="demo-settings-schedules-desktop.webp" width="400"> |
 | demo-settings-schedules-phone | <img src="../main/demo-settings-schedules-phone.webp" width="400"> | <img src="demo-settings-schedules-phone.webp" width="400"> |
-| docs-versions-next-dark-desktop | <img src="../main/docs-versions-next-dark-desktop.webp" width="400"> | <img src="docs-versions-next-dark-desktop.webp" width="400"> |
-| docs-versions-next-desktop | <img src="../main/docs-versions-next-desktop.webp" width="400"> | <img src="docs-versions-next-desktop.webp" width="400"> |
 | follow-ups-next-dark-desktop | <img src="../main/follow-ups-next-dark-desktop.webp" width="400"> | <img src="follow-ups-next-dark-desktop.webp" width="400"> |
 | follow-ups-next-dark-phone | <img src="../main/follow-ups-next-dark-phone.webp" width="400"> | <img src="follow-ups-next-dark-phone.webp" width="400"> |
 | follow-ups-next-desktop | <img src="../main/follow-ups-next-desktop.webp" width="400"> | <img src="follow-ups-next-desktop.webp" width="400"> |
@@ -16,7 +14,6 @@
 | follow-ups-next-not-now-desktop | <img src="../main/follow-ups-next-not-now-desktop.webp" width="400"> | <img src="follow-ups-next-not-now-desktop.webp" width="400"> |
 | follow-ups-next-not-now-phone | <img src="../main/follow-ups-next-not-now-phone.webp" width="400"> | <img src="follow-ups-next-not-now-phone.webp" width="400"> |
 | follow-ups-next-phone | <img src="../main/follow-ups-next-phone.webp" width="400"> | <img src="follow-ups-next-phone.webp" width="400"> |
-| motion-fold-dark-phone | <img src="../main/motion-fold-dark-phone.webp" width="400"> | <img src="motion-fold-dark-phone.webp" width="400"> |
 | settings-schedules-dark-desktop | <img src="../main/settings-schedules-dark-desktop.webp" width="400"> | <img src="settings-schedules-dark-desktop.webp" width="400"> |
 | settings-schedules-dark-phone | <img src="../main/settings-schedules-dark-phone.webp" width="400"> | <img src="settings-schedules-dark-phone.webp" width="400"> |
 | settings-schedules-desktop | <img src="../main/settings-schedules-desktop.webp" width="400"> | <img src="settings-schedules-desktop.webp" width="400"> |
