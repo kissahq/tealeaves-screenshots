@@ -1,4 +1,4 @@
-# pr-686 against main: 311 changed, 22 new, 0 gone
+# pr-686 against main: 309 changed, 22 new, 0 gone
 
 
 
@@ -88,9 +88,7 @@
 | demo-settings-models-desktop | <img src="../main/demo-settings-models-desktop.webp" width="400"> | <img src="demo-settings-models-desktop.webp" width="400"> |
 | demo-settings-schedules-desktop | <img src="../main/demo-settings-schedules-desktop.webp" width="400"> | <img src="demo-settings-schedules-desktop.webp" width="400"> |
 | demo-status-desktop | <img src="../main/demo-status-desktop.webp" width="400"> | <img src="demo-status-desktop.webp" width="400"> |
-| docs-home-desktop | <img src="../main/docs-home-desktop.webp" width="400"> | <img src="docs-home-desktop.webp" width="400"> |
-| docs-privacy-desktop | <img src="../main/docs-privacy-desktop.webp" width="400"> | <img src="docs-privacy-desktop.webp" width="400"> |
-| docs-versions-next-desktop | <img src="../main/docs-versions-next-desktop.webp" width="400"> | <img src="docs-versions-next-desktop.webp" width="400"> |
+| docs-versions-release-dark-desktop | <img src="../main/docs-versions-release-dark-desktop.webp" width="400"> | <img src="docs-versions-release-dark-desktop.webp" width="400"> |
 | events-desktop | <img src="../main/events-desktop.webp" width="400"> | <img src="events-desktop.webp" width="400"> |
 | events-edit-dark-desktop | <img src="../main/events-edit-dark-desktop.webp" width="400"> | <img src="events-edit-dark-desktop.webp" width="400"> |
 | events-edit-desktop | <img src="../main/events-edit-desktop.webp" width="400"> | <img src="events-edit-desktop.webp" width="400"> |
