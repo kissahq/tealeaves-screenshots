@@ -269,6 +269,17 @@
 | follow-ups-next-done | page numbers are as wide as their list | yes |
 | follow-ups-next-done | every table has a name | yes |
 | follow-ups-next-done | Tab reaches every control, each with a ring and in view | yes |
+| follow-ups-reminder | axe finds nothing, in light and dark, on a desktop and a phone | yes |
+| follow-ups-reminder | nothing is wider than the screen, from 320 px | yes |
+| follow-ups-reminder | nor with a font a tenth wider | yes |
+| follow-ups-reminder | nor on a phone with text at 150 and 200% | yes |
+| follow-ups-reminder | nor beside the menu on a wide screen | yes |
+| follow-ups-reminder | where no text is crushed beside something | yes |
+| follow-ups-reminder | where all text grows with it | yes |
+| follow-ups-reminder | and a tag on two lines can be read | yes |
+| follow-ups-reminder | page numbers are as wide as their list | yes |
+| follow-ups-reminder | every table has a name | yes |
+| follow-ups-reminder | Tab reaches every control, each with a ring and in view | yes |
 | follow-up-new | axe finds nothing, in light and dark, on a desktop and a phone | yes |
 | follow-up-new | nothing is wider than the screen, from 320 px | yes |
 | follow-up-new | nor with a font a tenth wider | yes |
@@ -1626,6 +1637,17 @@
 | follow-ups-calendar | page numbers are as wide as their list | yes |
 | follow-ups-calendar | every table has a name | yes |
 | follow-ups-calendar | Tab reaches every control, each with a ring and in view | yes |
+| follow-ups-reminder-set | axe finds nothing, in light and dark, on a desktop and a phone | yes |
+| follow-ups-reminder-set | nothing is wider than the screen, from 320 px | yes |
+| follow-ups-reminder-set | nor with a font a tenth wider | yes |
+| follow-ups-reminder-set | nor on a phone with text at 150 and 200% | yes |
+| follow-ups-reminder-set | nor beside the menu on a wide screen | yes |
+| follow-ups-reminder-set | where no text is crushed beside something | yes |
+| follow-ups-reminder-set | where all text grows with it | yes |
+| follow-ups-reminder-set | and a tag on two lines can be read | yes |
+| follow-ups-reminder-set | page numbers are as wide as their list | yes |
+| follow-ups-reminder-set | every table has a name | yes |
+| follow-ups-reminder-set | Tab reaches every control, each with a ring and in view | yes |
 | you-style | axe finds nothing, in light and dark, on a desktop and a phone | yes |
 | you-style | nothing is wider than the screen, from 320 px | yes |
 | you-style | nor with a font a tenth wider | yes |
