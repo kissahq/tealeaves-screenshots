@@ -4,6 +4,6 @@
 
 | Picture | Before | After |
 |---|---|---|
-| docs-privacy-desktop | <img src="../main/docs-privacy-desktop.webp" width="400"> | <img src="docs-privacy-desktop.webp" width="400"> |
-| docs-versions-next-desktop | <img src="../main/docs-versions-next-desktop.webp" width="400"> | <img src="docs-versions-next-desktop.webp" width="400"> |
-| motion-fold-phone | <img src="../main/motion-fold-phone.webp" width="400"> | <img src="motion-fold-phone.webp" width="400"> |
+| docs-versions-release-dark-desktop | <img src="../main/docs-versions-release-dark-desktop.webp" width="400"> | <img src="docs-versions-release-dark-desktop.webp" width="400"> |
+| docs-versions-release-desktop | <img src="../main/docs-versions-release-desktop.webp" width="400"> | <img src="docs-versions-release-desktop.webp" width="400"> |
+| motion-fold-dark-desktop | <img src="../main/motion-fold-dark-desktop.webp" width="400"> | <img src="motion-fold-dark-desktop.webp" width="400"> |
