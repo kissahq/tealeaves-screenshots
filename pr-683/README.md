@@ -7,7 +7,7 @@
 | chats-left-out-desktop | <img src="../main/chats-left-out-desktop.webp" width="400"> | <img src="chats-left-out-desktop.webp" width="400"> |
 | chats-left-out-phone | <img src="../main/chats-left-out-phone.webp" width="400"> | <img src="chats-left-out-phone.webp" width="400"> |
 | docs-versions-next-dark-desktop | <img src="../main/docs-versions-next-dark-desktop.webp" width="400"> | <img src="docs-versions-next-dark-desktop.webp" width="400"> |
-| docs-versions-release-dark-desktop | <img src="../main/docs-versions-release-dark-desktop.webp" width="400"> | <img src="docs-versions-release-dark-desktop.webp" width="400"> |
+| docs-versions-next-desktop | <img src="../main/docs-versions-next-desktop.webp" width="400"> | <img src="docs-versions-next-desktop.webp" width="400"> |
 | import-one-whose-dark-desktop | <img src="../main/import-one-whose-dark-desktop.webp" width="400"> | <img src="import-one-whose-dark-desktop.webp" width="400"> |
 | import-one-whose-dark-phone | <img src="../main/import-one-whose-dark-phone.webp" width="400"> | <img src="import-one-whose-dark-phone.webp" width="400"> |
 | import-one-whose-desktop | <img src="../main/import-one-whose-desktop.webp" width="400"> | <img src="import-one-whose-desktop.webp" width="400"> |
