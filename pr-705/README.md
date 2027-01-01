@@ -10,8 +10,8 @@
 | demo-settings-models-phone | <img src="../main/demo-settings-models-phone.webp" width="400"> | <img src="demo-settings-models-phone.webp" width="400"> |
 | demo-status-desktop | <img src="../main/demo-status-desktop.webp" width="400"> | <img src="demo-status-desktop.webp" width="400"> |
 | demo-status-phone | <img src="../main/demo-status-phone.webp" width="400"> | <img src="demo-status-phone.webp" width="400"> |
-| docs-versions-next-dark-desktop | <img src="../main/docs-versions-next-dark-desktop.webp" width="400"> | <img src="docs-versions-next-dark-desktop.webp" width="400"> |
-| docs-versions-next-desktop | <img src="../main/docs-versions-next-desktop.webp" width="400"> | <img src="docs-versions-next-desktop.webp" width="400"> |
+| docs-privacy-desktop | <img src="../main/docs-privacy-desktop.webp" width="400"> | <img src="docs-privacy-desktop.webp" width="400"> |
+| motion-fold-desktop | <img src="../main/motion-fold-desktop.webp" width="400"> | <img src="motion-fold-desktop.webp" width="400"> |
 | no-model-settings-models-desktop | <img src="../main/no-model-settings-models-desktop.webp" width="400"> | <img src="no-model-settings-models-desktop.webp" width="400"> |
 | no-model-settings-models-phone | <img src="../main/no-model-settings-models-phone.webp" width="400"> | <img src="no-model-settings-models-phone.webp" width="400"> |
 | settings-models-dark-desktop | <img src="../main/settings-models-dark-desktop.webp" width="400"> | <img src="settings-models-dark-desktop.webp" width="400"> |
