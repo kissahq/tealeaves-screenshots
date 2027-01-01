@@ -60,6 +60,8 @@
 | follow-ups-next-dark | `/follow-ups/next` | phone | follow-ups-next-dark-phone |  |
 | follow-ups-next-done | `/follow-ups/next` | desktop | follow-ups-next-done-desktop |  |
 | follow-ups-next-done | `/follow-ups/next` | phone | follow-ups-next-done-phone |  |
+| follow-ups-calendar-dark | `/follow-ups/calendar` | desktop | follow-ups-calendar-dark-desktop |  |
+| follow-ups-calendar-dark | `/follow-ups/calendar` | phone | follow-ups-calendar-dark-phone |  |
 | follow-up-new-dark | `/follow-ups/new?message=1805` | desktop | follow-up-new-dark-desktop |  |
 | follow-up-new-dark | `/follow-ups/new?message=1805` | phone | follow-up-new-dark-phone |  |
 | person-read-in-part | `/people/2` | desktop | person-read-in-part-desktop |  |
@@ -368,6 +370,8 @@
 | follow-ups-next | `/follow-ups/next` | phone | follow-ups-next-phone |  |
 | follow-ups-next-not-now | `/follow-ups/next` | desktop | follow-ups-next-not-now-desktop |  |
 | follow-ups-next-not-now | `/follow-ups/next` | phone | follow-ups-next-not-now-phone |  |
+| follow-ups-calendar | `/follow-ups/calendar` | desktop | follow-ups-calendar-desktop |  |
+| follow-ups-calendar | `/follow-ups/calendar` | phone | follow-ups-calendar-phone |  |
 | follow-up-new | `/follow-ups/new?message=1805` | desktop | follow-up-new-desktop |  |
 | follow-up-new | `/follow-ups/new?message=1805` | phone | follow-up-new-phone |  |
 | you-style | `/you/style` | desktop | you-style-desktop |  |
