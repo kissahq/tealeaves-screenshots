@@ -1,6 +1,6 @@
-# pr-695 against main: 14 changed, 22 new, 0 gone
+# pr-695 against main: 16 changed, 20 new, 0 gone
 
-Main's pictures are of 4bdce749, and this run has main at e53655fb: what changed on main in between is listed too.
+
 
 | Picture | Before | After |
 |---|---|---|
@@ -10,8 +10,10 @@ Main's pictures are of 4bdce749, and this run has main at e53655fb: what changed
 | chat-delete-maybe-search-desktop | <img src="../main/chat-delete-maybe-search-desktop.webp" width="400"> | <img src="chat-delete-maybe-search-desktop.webp" width="400"> |
 | chat-delete-maybe-search-phone | <img src="../main/chat-delete-maybe-search-phone.webp" width="400"> | <img src="chat-delete-maybe-search-phone.webp" width="400"> |
 | chat-delete-phone | <img src="../main/chat-delete-phone.webp" width="400"> | <img src="chat-delete-phone.webp" width="400"> |
-| docs-install-phone | <img src="../main/docs-install-phone.webp" width="400"> | <img src="docs-install-phone.webp" width="400"> |
-| docs-privacy-desktop | <img src="../main/docs-privacy-desktop.webp" width="400"> | <img src="docs-privacy-desktop.webp" width="400"> |
+| docs-home-desktop | <img src="../main/docs-home-desktop.webp" width="400"> | <img src="docs-home-desktop.webp" width="400"> |
+| docs-versions-next-dark-desktop | <img src="../main/docs-versions-next-dark-desktop.webp" width="400"> | <img src="docs-versions-next-dark-desktop.webp" width="400"> |
+| docs-versions-next-desktop | <img src="../main/docs-versions-next-desktop.webp" width="400"> | <img src="docs-versions-next-desktop.webp" width="400"> |
+| docs-versions-release-desktop | <img src="../main/docs-versions-release-desktop.webp" width="400"> | <img src="docs-versions-release-desktop.webp" width="400"> |
 | person-forget-desktop | <img src="../main/person-forget-desktop.webp" width="400"> | <img src="person-forget-desktop.webp" width="400"> |
 | person-forget-phone | <img src="../main/person-forget-phone.webp" width="400"> | <img src="person-forget-phone.webp" width="400"> |
 | settings-account-dark-desktop | <img src="../main/settings-account-dark-desktop.webp" width="400"> | <img src="settings-account-dark-desktop.webp" width="400"> |
@@ -33,10 +35,8 @@ Main's pictures are of 4bdce749, and this run has main at e53655fb: what changed
 | search-recent-narrowed-dark-phone | new | <img src="search-recent-narrowed-dark-phone.webp" width="400"> |
 | search-recent-narrowed-desktop | new | <img src="search-recent-narrowed-desktop.webp" width="400"> |
 | search-recent-narrowed-phone | new | <img src="search-recent-narrowed-phone.webp" width="400"> |
-| search-recent-none-dark-desktop | new | <img src="search-recent-none-dark-desktop.webp" width="400"> |
-| search-recent-none-dark-phone | new | <img src="search-recent-none-dark-phone.webp" width="400"> |
-| search-recent-none-desktop | new | <img src="search-recent-none-desktop.webp" width="400"> |
-| search-recent-none-phone | new | <img src="search-recent-none-phone.webp" width="400"> |
+| search-recent-off-dark-desktop | new | <img src="search-recent-off-dark-desktop.webp" width="400"> |
+| search-recent-off-dark-phone | new | <img src="search-recent-off-dark-phone.webp" width="400"> |
 | search-recent-off-desktop | new | <img src="search-recent-off-desktop.webp" width="400"> |
 | search-recent-off-phone | new | <img src="search-recent-off-phone.webp" width="400"> |
 | search-recent-phone | new | <img src="search-recent-phone.webp" width="400"> |
