@@ -82,6 +82,14 @@
 | search-nothing | `/search` | phone | search-nothing-phone |  |
 | search-half-ready | `/search` | desktop | search-half-ready-desktop |  |
 | search-half-ready | `/search` | phone | search-half-ready-phone |  |
+| search-recent | `/search` | desktop | search-recent-desktop |  |
+| search-recent | `/search` | phone | search-recent-phone |  |
+| search-recent-narrowed | `/search` | desktop | search-recent-narrowed-desktop |  |
+| search-recent-narrowed | `/search` | phone | search-recent-narrowed-phone |  |
+| search-recent-off | `/search` | desktop | search-recent-off-desktop |  |
+| search-recent-off | `/search` | phone | search-recent-off-phone |  |
+| search-recent-list | `/search?recent=1` | desktop | search-recent-list-desktop |  |
+| search-recent-list | `/search?recent=1` | phone | search-recent-list-phone |  |
 | search-read-only | `/search` | desktop | search-read-only-desktop |  |
 | search-read-only | `/search` | phone | search-read-only-phone |  |
 | ask-dark | `/ask` | desktop | ask-dark-desktop |  |
@@ -277,6 +285,8 @@
 | demo-status | `/status` | phone | demo-status-phone |  |
 | demo-search | `/search` | desktop | demo-search-desktop |  |
 | demo-search | `/search` | phone | demo-search-phone |  |
+| demo-settings-account | `/settings/account` | desktop | demo-settings-account-desktop |  |
+| demo-settings-account | `/settings/account` | phone | demo-settings-account-phone |  |
 | demo-ask-dark | `/ask` | desktop | demo-ask-dark-desktop |  |
 | demo-ask-dark | `/ask` | phone | demo-ask-dark-phone |  |
 | demo-chats | `/chats` | desktop | demo-chats-desktop |  |
@@ -382,6 +392,14 @@
 | search-nothing-dark | `/search` | phone | search-nothing-dark-phone |  |
 | search-half-ready-dark | `/search` | desktop | search-half-ready-dark-desktop |  |
 | search-half-ready-dark | `/search` | phone | search-half-ready-dark-phone |  |
+| search-recent-dark | `/search` | desktop | search-recent-dark-desktop |  |
+| search-recent-dark | `/search` | phone | search-recent-dark-phone |  |
+| search-recent-narrowed-dark | `/search` | desktop | search-recent-narrowed-dark-desktop |  |
+| search-recent-narrowed-dark | `/search` | phone | search-recent-narrowed-dark-phone |  |
+| search-recent-off-dark | `/search` | desktop | search-recent-off-dark-desktop |  |
+| search-recent-off-dark | `/search` | phone | search-recent-off-dark-phone |  |
+| overview-recent | `/` | desktop | overview-recent-desktop |  |
+| overview-recent | `/` | phone | overview-recent-phone |  |
 | ask | `/ask` | desktop | ask-desktop |  |
 | ask | `/ask` | phone | ask-phone |  |
 | ask-outside | `/ask` | desktop | ask-outside-desktop |  |
@@ -572,6 +590,8 @@
 | demo-overview-dark | `/` | phone | demo-overview-dark-phone |  |
 | demo-import | `/import` | desktop | demo-import-desktop |  |
 | demo-import | `/import` | phone | demo-import-phone |  |
+| demo-search-recent | `/search` | desktop | demo-search-recent-desktop |  |
+| demo-search-recent | `/search` | phone | demo-search-recent-phone |  |
 | demo-ask | `/ask` | desktop | demo-ask-desktop |  |
 | demo-ask | `/ask` | phone | demo-ask-phone |  |
 | demo-ask-waiting | `/ask/2` | desktop | demo-ask-waiting-desktop |  |

@@ -357,6 +357,28 @@
 | search-nothing | page numbers are as wide as their list | yes |
 | search-nothing | every table has a name | yes |
 | search-nothing | Tab reaches every control, each with a ring and in view | yes |
+| search-recent | axe finds nothing, in light and dark, on a desktop and a phone | yes |
+| search-recent | nothing is wider than the screen, from 320 px | yes |
+| search-recent | nor with a font a tenth wider | yes |
+| search-recent | nor on a phone with text at 150 and 200% | yes |
+| search-recent | nor beside the menu on a wide screen | yes |
+| search-recent | where no text is crushed beside something | yes |
+| search-recent | where all text grows with it | yes |
+| search-recent | and a tag on two lines can be read | yes |
+| search-recent | page numbers are as wide as their list | yes |
+| search-recent | every table has a name | yes |
+| search-recent | Tab reaches every control, each with a ring and in view | yes |
+| search-recent-off | axe finds nothing, in light and dark, on a desktop and a phone | yes |
+| search-recent-off | nothing is wider than the screen, from 320 px | yes |
+| search-recent-off | nor with a font a tenth wider | yes |
+| search-recent-off | nor on a phone with text at 150 and 200% | yes |
+| search-recent-off | nor beside the menu on a wide screen | yes |
+| search-recent-off | where no text is crushed beside something | yes |
+| search-recent-off | where all text grows with it | yes |
+| search-recent-off | and a tag on two lines can be read | yes |
+| search-recent-off | page numbers are as wide as their list | yes |
+| search-recent-off | every table has a name | yes |
+| search-recent-off | Tab reaches every control, each with a ring and in view | yes |
 | search-read-only | axe finds nothing, in light and dark, on a desktop and a phone | yes |
 | search-read-only | nothing is wider than the screen, from 320 px | yes |
 | search-read-only | nor with a font a tenth wider | yes |
@@ -1204,6 +1226,17 @@
 | demo-import | page numbers are as wide as their list | yes |
 | demo-import | every table has a name | yes |
 | demo-import | Tab reaches every control, each with a ring and in view | yes |
+| demo-search-recent | axe finds nothing, in light and dark, on a desktop and a phone | yes |
+| demo-search-recent | nothing is wider than the screen, from 320 px | yes |
+| demo-search-recent | nor with a font a tenth wider | yes |
+| demo-search-recent | nor on a phone with text at 150 and 200% | yes |
+| demo-search-recent | nor beside the menu on a wide screen | yes |
+| demo-search-recent | where no text is crushed beside something | yes |
+| demo-search-recent | where all text grows with it | yes |
+| demo-search-recent | and a tag on two lines can be read | yes |
+| demo-search-recent | page numbers are as wide as their list | yes |
+| demo-search-recent | every table has a name | yes |
+| demo-search-recent | Tab reaches every control, each with a ring and in view | yes |
 | demo-ask | axe finds nothing, in light and dark, on a desktop and a phone | yes |
 | demo-ask | nothing is wider than the screen, from 320 px | yes |
 | demo-ask | nor with a font a tenth wider | yes |
@@ -1659,6 +1692,28 @@
 | search-half-ready | page numbers are as wide as their list | yes |
 | search-half-ready | every table has a name | yes |
 | search-half-ready | Tab reaches every control, each with a ring and in view | yes |
+| search-recent-narrowed | axe finds nothing, in light and dark, on a desktop and a phone | yes |
+| search-recent-narrowed | nothing is wider than the screen, from 320 px | yes |
+| search-recent-narrowed | nor with a font a tenth wider | yes |
+| search-recent-narrowed | nor on a phone with text at 150 and 200% | yes |
+| search-recent-narrowed | nor beside the menu on a wide screen | yes |
+| search-recent-narrowed | where no text is crushed beside something | yes |
+| search-recent-narrowed | where all text grows with it | yes |
+| search-recent-narrowed | and a tag on two lines can be read | yes |
+| search-recent-narrowed | page numbers are as wide as their list | yes |
+| search-recent-narrowed | every table has a name | yes |
+| search-recent-narrowed | Tab reaches every control, each with a ring and in view | yes |
+| search-recent-list | axe finds nothing, in light and dark, on a desktop and a phone | yes |
+| search-recent-list | nothing is wider than the screen, from 320 px | yes |
+| search-recent-list | nor with a font a tenth wider | yes |
+| search-recent-list | nor on a phone with text at 150 and 200% | yes |
+| search-recent-list | nor beside the menu on a wide screen | yes |
+| search-recent-list | where no text is crushed beside something | yes |
+| search-recent-list | where all text grows with it | yes |
+| search-recent-list | and a tag on two lines can be read | yes |
+| search-recent-list | page numbers are as wide as their list | yes |
+| search-recent-list | every table has a name | yes |
+| search-recent-list | Tab reaches every control, each with a ring and in view | yes |
 | ask | axe finds nothing, in light and dark, on a desktop and a phone | yes |
 | ask | nothing is wider than the screen, from 320 px | yes |
 | ask | nor with a font a tenth wider | yes |
@@ -2506,6 +2561,17 @@
 | demo-search | page numbers are as wide as their list | yes |
 | demo-search | every table has a name | yes |
 | demo-search | Tab reaches every control, each with a ring and in view | yes |
+| demo-settings-account | axe finds nothing, in light and dark, on a desktop and a phone | yes |
+| demo-settings-account | nothing is wider than the screen, from 320 px | yes |
+| demo-settings-account | nor with a font a tenth wider | yes |
+| demo-settings-account | nor on a phone with text at 150 and 200% | yes |
+| demo-settings-account | nor beside the menu on a wide screen | yes |
+| demo-settings-account | where no text is crushed beside something | yes |
+| demo-settings-account | where all text grows with it | yes |
+| demo-settings-account | and a tag on two lines can be read | yes |
+| demo-settings-account | page numbers are as wide as their list | yes |
+| demo-settings-account | every table has a name | yes |
+| demo-settings-account | Tab reaches every control, each with a ring and in view | yes |
 | demo-ask-waiting | axe finds nothing, in light and dark, on a desktop and a phone | yes |
 | demo-ask-waiting | nothing is wider than the screen, from 320 px | yes |
 | demo-ask-waiting | nor with a font a tenth wider | yes |
