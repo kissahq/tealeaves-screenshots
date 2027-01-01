@@ -1,4 +1,4 @@
-# screens-duet-593-next against main: 46 changed, 8 new, 0 gone
+# screens-duet-593-next against main: 45 changed, 8 new, 0 gone
 
 
 
@@ -11,9 +11,8 @@
 | demo-overview-desktop | <img src="../main/demo-overview-desktop.webp" width="400"> | <img src="demo-overview-desktop.webp" width="400"> |
 | demo-overview-phone | <img src="../main/demo-overview-phone.webp" width="400"> | <img src="demo-overview-phone.webp" width="400"> |
 | docs-install-phone | <img src="../main/docs-install-phone.webp" width="400"> | <img src="docs-install-phone.webp" width="400"> |
-| docs-versions-next-desktop | <img src="../main/docs-versions-next-desktop.webp" width="400"> | <img src="docs-versions-next-desktop.webp" width="400"> |
+| docs-privacy-desktop | <img src="../main/docs-privacy-desktop.webp" width="400"> | <img src="docs-privacy-desktop.webp" width="400"> |
 | docs-versions-release-dark-desktop | <img src="../main/docs-versions-release-dark-desktop.webp" width="400"> | <img src="docs-versions-release-dark-desktop.webp" width="400"> |
-| docs-versions-release-desktop | <img src="../main/docs-versions-release-desktop.webp" width="400"> | <img src="docs-versions-release-desktop.webp" width="400"> |
 | no-model-overview-desktop | <img src="../main/no-model-overview-desktop.webp" width="400"> | <img src="no-model-overview-desktop.webp" width="400"> |
 | no-model-overview-phone | <img src="../main/no-model-overview-phone.webp" width="400"> | <img src="no-model-overview-phone.webp" width="400"> |
 | no-model-overview-setting-up-desktop | <img src="../main/no-model-overview-setting-up-desktop.webp" width="400"> | <img src="no-model-overview-setting-up-desktop.webp" width="400"> |
