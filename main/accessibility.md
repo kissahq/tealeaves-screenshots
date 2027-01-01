@@ -566,6 +566,17 @@
 | chat-kept-out | page numbers are as wide as their list | yes |
 | chat-kept-out | every table has a name | yes |
 | chat-kept-out | Tab reaches every control, each with a ring and in view | yes |
+| chat-from-before | axe finds nothing, in light and dark, on a desktop and a phone | yes |
+| chat-from-before | nothing is wider than the screen, from 320 px | yes |
+| chat-from-before | nor with a font a tenth wider | yes |
+| chat-from-before | nor on a phone with text at 150 and 200% | yes |
+| chat-from-before | nor beside the menu on a wide screen | yes |
+| chat-from-before | where no text is crushed beside something | yes |
+| chat-from-before | where all text grows with it | yes |
+| chat-from-before | and a tag on two lines can be read | yes |
+| chat-from-before | page numbers are as wide as their list | yes |
+| chat-from-before | every table has a name | yes |
+| chat-from-before | Tab reaches every control, each with a ring and in view | yes |
 | chat-delete-maybe-outside | axe finds nothing, in light and dark, on a desktop and a phone | yes |
 | chat-delete-maybe-outside | nothing is wider than the screen, from 320 px | yes |
 | chat-delete-maybe-outside | nor with a font a tenth wider | yes |
@@ -1901,6 +1912,17 @@
 | chat-older | page numbers are as wide as their list | yes |
 | chat-older | every table has a name | yes |
 | chat-older | Tab reaches every control, each with a ring and in view | yes |
+| chat-not-yours | axe finds nothing, in light and dark, on a desktop and a phone | yes |
+| chat-not-yours | nothing is wider than the screen, from 320 px | yes |
+| chat-not-yours | nor with a font a tenth wider | yes |
+| chat-not-yours | nor on a phone with text at 150 and 200% | yes |
+| chat-not-yours | nor beside the menu on a wide screen | yes |
+| chat-not-yours | where no text is crushed beside something | yes |
+| chat-not-yours | where all text grows with it | yes |
+| chat-not-yours | and a tag on two lines can be read | yes |
+| chat-not-yours | page numbers are as wide as their list | yes |
+| chat-not-yours | every table has a name | yes |
+| chat-not-yours | Tab reaches every control, each with a ring and in view | yes |
 | chat-delete | axe finds nothing, in light and dark, on a desktop and a phone | yes |
 | chat-delete | nothing is wider than the screen, from 320 px | yes |
 | chat-delete | nor with a font a tenth wider | yes |

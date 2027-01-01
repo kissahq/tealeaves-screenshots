@@ -134,6 +134,8 @@
 | chat | `/chats/1` | phone | chat-phone |  |
 | chat-older | `/chats/1?page=2` | desktop | chat-older-desktop |  |
 | chat-older | `/chats/1?page=2` | phone | chat-older-phone |  |
+| chat-not-yours | `/chats/19` | desktop | chat-not-yours-desktop |  |
+| chat-not-yours | `/chats/19` | phone | chat-not-yours-phone |  |
 | chat-delete | `/chats/1/delete` | desktop | chat-delete-desktop |  |
 | chat-delete | `/chats/1/delete` | phone | chat-delete-phone |  |
 | chat-delete-maybe-search | `/chats/1/delete` | desktop | chat-delete-maybe-search-desktop |  |
@@ -446,6 +448,8 @@
 | chat-dark | `/chats/1` | phone | chat-dark-phone |  |
 | chat-kept-out | `/chats/1` | desktop | chat-kept-out-desktop |  |
 | chat-kept-out | `/chats/1` | phone | chat-kept-out-phone |  |
+| chat-from-before | `/chats/20` | desktop | chat-from-before-desktop |  |
+| chat-from-before | `/chats/20` | phone | chat-from-before-phone |  |
 | chat-delete-maybe-outside | `/chats/1/delete` | desktop | chat-delete-maybe-outside-desktop |  |
 | chat-delete-maybe-outside | `/chats/1/delete` | phone | chat-delete-maybe-outside-phone |  |
 | person-merged | `/people/2` | desktop | person-merged-desktop |  |
