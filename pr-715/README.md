@@ -4,8 +4,8 @@
 
 | Picture | Before | After |
 |---|---|---|
-| docs-privacy-desktop | <img src="../main/docs-privacy-desktop.webp" width="400"> | <img src="docs-privacy-desktop.webp" width="400"> |
 | docs-versions-release-dark-desktop | <img src="../main/docs-versions-release-dark-desktop.webp" width="400"> | <img src="docs-versions-release-dark-desktop.webp" width="400"> |
+| motion-fold-desktop | <img src="../main/motion-fold-desktop.webp" width="400"> | <img src="motion-fold-desktop.webp" width="400"> |
 | motion-fold-phone | <img src="../main/motion-fold-phone.webp" width="400"> | <img src="motion-fold-phone.webp" width="400"> |
 | recovery-desktop | <img src="../main/recovery-desktop.webp" width="400"> | <img src="recovery-desktop.webp" width="400"> |
 | recovery-phone | <img src="../main/recovery-phone.webp" width="400"> | <img src="recovery-phone.webp" width="400"> |
