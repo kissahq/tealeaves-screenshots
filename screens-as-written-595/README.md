@@ -1,4 +1,4 @@
-# screens-as-written-595 against main: 136 changed, 26 new, 0 gone
+# screens-as-written-595 against main: 124 changed, 18 new, 0 gone
 
 
 
@@ -36,22 +36,12 @@
 | demo-apps-phone | <img src="../main/demo-apps-phone.webp" width="400"> | <img src="demo-apps-phone.webp" width="400"> |
 | demo-run-desktop | <img src="../main/demo-run-desktop.webp" width="400"> | <img src="demo-run-desktop.webp" width="400"> |
 | demo-run-phone | <img src="../main/demo-run-phone.webp" width="400"> | <img src="demo-run-phone.webp" width="400"> |
-| demo-settings-account-desktop | <img src="../main/demo-settings-account-desktop.webp" width="400"> | <img src="demo-settings-account-desktop.webp" width="400"> |
-| demo-settings-account-phone | <img src="../main/demo-settings-account-phone.webp" width="400"> | <img src="demo-settings-account-phone.webp" width="400"> |
 | demo-settings-models-desktop | <img src="../main/demo-settings-models-desktop.webp" width="400"> | <img src="demo-settings-models-desktop.webp" width="400"> |
 | demo-settings-models-phone | <img src="../main/demo-settings-models-phone.webp" width="400"> | <img src="demo-settings-models-phone.webp" width="400"> |
-| docs-home-phone | <img src="../main/docs-home-phone.webp" width="400"> | <img src="docs-home-phone.webp" width="400"> |
 | docs-privacy-dark-desktop | <img src="../main/docs-privacy-dark-desktop.webp" width="400"> | <img src="docs-privacy-dark-desktop.webp" width="400"> |
 | docs-privacy-dark-phone | <img src="../main/docs-privacy-dark-phone.webp" width="400"> | <img src="docs-privacy-dark-phone.webp" width="400"> |
 | docs-privacy-desktop | <img src="../main/docs-privacy-desktop.webp" width="400"> | <img src="docs-privacy-desktop.webp" width="400"> |
 | docs-privacy-phone | <img src="../main/docs-privacy-phone.webp" width="400"> | <img src="docs-privacy-phone.webp" width="400"> |
-| docs-versions-next-dark-desktop | <img src="../main/docs-versions-next-dark-desktop.webp" width="400"> | <img src="docs-versions-next-dark-desktop.webp" width="400"> |
-| import-one-taken-as-you-desktop | <img src="../main/import-one-taken-as-you-desktop.webp" width="400"> | <img src="import-one-taken-as-you-desktop.webp" width="400"> |
-| import-one-taken-as-you-phone | <img src="../main/import-one-taken-as-you-phone.webp" width="400"> | <img src="import-one-taken-as-you-phone.webp" width="400"> |
-| import-whose-desktop | <img src="../main/import-whose-desktop.webp" width="400"> | <img src="import-whose-desktop.webp" width="400"> |
-| import-whose-phone | <img src="../main/import-whose-phone.webp" width="400"> | <img src="import-whose-phone.webp" width="400"> |
-| motion-fold-dark-desktop | <img src="../main/motion-fold-dark-desktop.webp" width="400"> | <img src="motion-fold-dark-desktop.webp" width="400"> |
-| motion-fold-desktop | <img src="../main/motion-fold-desktop.webp" width="400"> | <img src="motion-fold-desktop.webp" width="400"> |
 | no-model-settings-models-desktop | <img src="../main/no-model-settings-models-desktop.webp" width="400"> | <img src="no-model-settings-models-desktop.webp" width="400"> |
 | no-model-settings-models-phone | <img src="../main/no-model-settings-models-phone.webp" width="400"> | <img src="no-model-settings-models-phone.webp" width="400"> |
 | no-model-settings-sharing-desktop | <img src="../main/no-model-settings-sharing-desktop.webp" width="400"> | <img src="no-model-settings-sharing-desktop.webp" width="400"> |
@@ -77,10 +67,6 @@
 | run-checked-phone | <img src="../main/run-checked-phone.webp" width="400"> | <img src="run-checked-phone.webp" width="400"> |
 | run-desktop | <img src="../main/run-desktop.webp" width="400"> | <img src="run-desktop.webp" width="400"> |
 | run-phone | <img src="../main/run-phone.webp" width="400"> | <img src="run-phone.webp" width="400"> |
-| settings-account-dark-desktop | <img src="../main/settings-account-dark-desktop.webp" width="400"> | <img src="settings-account-dark-desktop.webp" width="400"> |
-| settings-account-dark-phone | <img src="../main/settings-account-dark-phone.webp" width="400"> | <img src="settings-account-dark-phone.webp" width="400"> |
-| settings-account-desktop | <img src="../main/settings-account-desktop.webp" width="400"> | <img src="settings-account-desktop.webp" width="400"> |
-| settings-account-phone | <img src="../main/settings-account-phone.webp" width="400"> | <img src="settings-account-phone.webp" width="400"> |
 | settings-checks-details-desktop | <img src="../main/settings-checks-details-desktop.webp" width="400"> | <img src="settings-checks-details-desktop.webp" width="400"> |
 | settings-checks-details-phone | <img src="../main/settings-checks-details-phone.webp" width="400"> | <img src="settings-checks-details-phone.webp" width="400"> |
 | settings-models-by-meaning-desktop | <img src="../main/settings-models-by-meaning-desktop.webp" width="400"> | <img src="settings-models-by-meaning-desktop.webp" width="400"> |
@@ -94,6 +80,8 @@
 | settings-models-downloading-phone | <img src="../main/settings-models-downloading-phone.webp" width="400"> | <img src="settings-models-downloading-phone.webp" width="400"> |
 | settings-models-large-text-desktop | <img src="../main/settings-models-large-text-desktop.webp" width="400"> | <img src="settings-models-large-text-desktop.webp" width="400"> |
 | settings-models-large-text-phone | <img src="../main/settings-models-large-text-phone.webp" width="400"> | <img src="settings-models-large-text-phone.webp" width="400"> |
+| settings-models-make-again-outside-desktop | <img src="../main/settings-models-make-again-outside-desktop.webp" width="400"> | <img src="settings-models-make-again-outside-desktop.webp" width="400"> |
+| settings-models-make-again-outside-phone | <img src="../main/settings-models-make-again-outside-phone.webp" width="400"> | <img src="settings-models-make-again-outside-phone.webp" width="400"> |
 | settings-models-missing-desktop | <img src="../main/settings-models-missing-desktop.webp" width="400"> | <img src="settings-models-missing-desktop.webp" width="400"> |
 | settings-models-missing-phone | <img src="../main/settings-models-missing-phone.webp" width="400"> | <img src="settings-models-missing-phone.webp" width="400"> |
 | settings-models-new-desktop | <img src="../main/settings-models-new-desktop.webp" width="400"> | <img src="settings-models-new-desktop.webp" width="400"> |
@@ -140,22 +128,14 @@
 | settings-sharing-yes-dark-phone | <img src="../main/settings-sharing-yes-dark-phone.webp" width="400"> | <img src="settings-sharing-yes-dark-phone.webp" width="400"> |
 | settings-sharing-yes-desktop | <img src="../main/settings-sharing-yes-desktop.webp" width="400"> | <img src="settings-sharing-yes-desktop.webp" width="400"> |
 | settings-sharing-yes-phone | <img src="../main/settings-sharing-yes-phone.webp" width="400"> | <img src="settings-sharing-yes-phone.webp" width="400"> |
-| import-asks-about-a-guess-desktop | new | <img src="import-asks-about-a-guess-desktop.webp" width="400"> |
-| import-asks-about-a-guess-phone | new | <img src="import-asks-about-a-guess-phone.webp" width="400"> |
 | requests-own-decision-desktop | new | <img src="requests-own-decision-desktop.webp" width="400"> |
 | requests-own-decision-phone | new | <img src="requests-own-decision-phone.webp" width="400"> |
-| settings-account-yours-desktop | new | <img src="settings-account-yours-desktop.webp" width="400"> |
-| settings-account-yours-phone | new | <img src="settings-account-yours-phone.webp" width="400"> |
 | settings-as-written-dark-desktop | new | <img src="settings-as-written-dark-desktop.webp" width="400"> |
 | settings-as-written-dark-phone | new | <img src="settings-as-written-dark-phone.webp" width="400"> |
 | settings-as-written-desktop | new | <img src="settings-as-written-desktop.webp" width="400"> |
 | settings-as-written-phone | new | <img src="settings-as-written-phone.webp" width="400"> |
-| settings-not-me-dark-desktop | new | <img src="settings-not-me-dark-desktop.webp" width="400"> |
-| settings-not-me-dark-phone | new | <img src="settings-not-me-dark-phone.webp" width="400"> |
-| settings-not-me-desktop | new | <img src="settings-not-me-desktop.webp" width="400"> |
 | settings-not-me-older-desktop | new | <img src="settings-not-me-older-desktop.webp" width="400"> |
 | settings-not-me-older-phone | new | <img src="settings-not-me-older-phone.webp" width="400"> |
-| settings-not-me-phone | new | <img src="settings-not-me-phone.webp" width="400"> |
 | settings-privacy-level-dark-desktop | new | <img src="settings-privacy-level-dark-desktop.webp" width="400"> |
 | settings-privacy-level-dark-phone | new | <img src="settings-privacy-level-dark-phone.webp" width="400"> |
 | settings-privacy-level-desktop | new | <img src="settings-privacy-level-desktop.webp" width="400"> |
