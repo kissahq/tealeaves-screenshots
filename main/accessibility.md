@@ -313,6 +313,39 @@
 | events | page numbers are as wide as their list | yes |
 | events | every table has a name | yes |
 | events | Tab reaches every control, each with a ring and in view | yes |
+| search | axe finds nothing, in light and dark, on a desktop and a phone | yes |
+| search | nothing is wider than the screen, from 320 px | yes |
+| search | nor with a font a tenth wider | yes |
+| search | nor on a phone with text at 150 and 200% | yes |
+| search | nor beside the menu on a wide screen | yes |
+| search | where no text is crushed beside something | yes |
+| search | where all text grows with it | yes |
+| search | and a tag on two lines can be read | yes |
+| search | page numbers are as wide as their list | yes |
+| search | every table has a name | yes |
+| search | Tab reaches every control, each with a ring and in view | yes |
+| search-person | axe finds nothing, in light and dark, on a desktop and a phone | yes |
+| search-person | nothing is wider than the screen, from 320 px | yes |
+| search-person | nor with a font a tenth wider | yes |
+| search-person | nor on a phone with text at 150 and 200% | yes |
+| search-person | nor beside the menu on a wide screen | yes |
+| search-person | where no text is crushed beside something | yes |
+| search-person | where all text grows with it | yes |
+| search-person | and a tag on two lines can be read | yes |
+| search-person | page numbers are as wide as their list | yes |
+| search-person | every table has a name | yes |
+| search-person | Tab reaches every control, each with a ring and in view | yes |
+| search-half-ready | axe finds nothing, in light and dark, on a desktop and a phone | yes |
+| search-half-ready | nothing is wider than the screen, from 320 px | yes |
+| search-half-ready | nor with a font a tenth wider | yes |
+| search-half-ready | nor on a phone with text at 150 and 200% | yes |
+| search-half-ready | nor beside the menu on a wide screen | yes |
+| search-half-ready | where no text is crushed beside something | yes |
+| search-half-ready | where all text grows with it | yes |
+| search-half-ready | and a tag on two lines can be read | yes |
+| search-half-ready | page numbers are as wide as their list | yes |
+| search-half-ready | every table has a name | yes |
+| search-half-ready | Tab reaches every control, each with a ring and in view | yes |
 | ask | axe finds nothing, in light and dark, on a desktop and a phone | yes |
 | ask | nothing is wider than the screen, from 320 px | yes |
 | ask | nor with a font a tenth wider | yes |
@@ -1149,116 +1182,127 @@
 | demo-status | page numbers are as wide as their list | yes |
 | demo-status | every table has a name | yes |
 | demo-status | Tab reaches every control, each with a ring and in view | yes |
-| demo-ask | axe finds nothing, in light and dark, on a desktop and a phone | yes |
-| demo-ask | nothing is wider than the screen, from 320 px | yes |
-| demo-ask | nor with a font a tenth wider | yes |
-| demo-ask | nor on a phone with text at 150 and 200% | yes |
-| demo-ask | nor beside the menu on a wide screen | yes |
-| demo-ask | where no text is crushed beside something | yes |
-| demo-ask | where all text grows with it | yes |
-| demo-ask | and a tag on two lines can be read | yes |
-| demo-ask | page numbers are as wide as their list | yes |
-| demo-ask | every table has a name | yes |
-| demo-ask | Tab reaches every control, each with a ring and in view | yes |
-| demo-chats | axe finds nothing, in light and dark, on a desktop and a phone | yes |
-| demo-chats | nothing is wider than the screen, from 320 px | yes |
-| demo-chats | nor with a font a tenth wider | yes |
-| demo-chats | nor on a phone with text at 150 and 200% | yes |
-| demo-chats | nor beside the menu on a wide screen | yes |
-| demo-chats | where no text is crushed beside something | yes |
-| demo-chats | where all text grows with it | yes |
-| demo-chats | and a tag on two lines can be read | yes |
-| demo-chats | page numbers are as wide as their list | yes |
-| demo-chats | every table has a name | yes |
-| demo-chats | Tab reaches every control, each with a ring and in view | yes |
-| demo-apps | axe finds nothing, in light and dark, on a desktop and a phone | yes |
-| demo-apps | nothing is wider than the screen, from 320 px | yes |
-| demo-apps | nor with a font a tenth wider | yes |
-| demo-apps | nor on a phone with text at 150 and 200% | yes |
-| demo-apps | nor beside the menu on a wide screen | yes |
-| demo-apps | where no text is crushed beside something | yes |
-| demo-apps | where all text grows with it | yes |
-| demo-apps | and a tag on two lines can be read | yes |
-| demo-apps | page numbers are as wide as their list | yes |
-| demo-apps | every table has a name | yes |
-| demo-apps | Tab reaches every control, each with a ring and in view | yes |
-| demo-settings-analysis | axe finds nothing, in light and dark, on a desktop and a phone | yes |
-| demo-settings-analysis | nothing is wider than the screen, from 320 px | yes |
-| demo-settings-analysis | nor with a font a tenth wider | yes |
-| demo-settings-analysis | nor on a phone with text at 150 and 200% | yes |
-| demo-settings-analysis | nor beside the menu on a wide screen | yes |
-| demo-settings-analysis | where no text is crushed beside something | yes |
-| demo-settings-analysis | where all text grows with it | yes |
-| demo-settings-analysis | and a tag on two lines can be read | yes |
-| demo-settings-analysis | page numbers are as wide as their list | yes |
-| demo-settings-analysis | every table has a name | yes |
-| demo-settings-analysis | Tab reaches every control, each with a ring and in view | yes |
-| demo-person | axe finds nothing, in light and dark, on a desktop and a phone | yes |
-| demo-person | nothing is wider than the screen, from 320 px | yes |
-| demo-person | nor with a font a tenth wider | yes |
-| demo-person | nor on a phone with text at 150 and 200% | yes |
-| demo-person | nor beside the menu on a wide screen | yes |
-| demo-person | where no text is crushed beside something | yes |
-| demo-person | where all text grows with it | yes |
-| demo-person | and a tag on two lines can be read | yes |
-| demo-person | page numbers are as wide as their list | yes |
-| demo-person | every table has a name | yes |
-| demo-person | Tab reaches every control, each with a ring and in view | yes |
-| demo-checks-reviewer | axe finds nothing, in light and dark, on a desktop and a phone | yes |
-| demo-checks-reviewer | nothing is wider than the screen, from 320 px | yes |
-| demo-checks-reviewer | nor with a font a tenth wider | yes |
-| demo-checks-reviewer | nor on a phone with text at 150 and 200% | yes |
-| demo-checks-reviewer | nor beside the menu on a wide screen | yes |
-| demo-checks-reviewer | where no text is crushed beside something | yes |
-| demo-checks-reviewer | where all text grows with it | yes |
-| demo-checks-reviewer | and a tag on two lines can be read | yes |
-| demo-checks-reviewer | page numbers are as wide as their list | yes |
-| demo-checks-reviewer | every table has a name | yes |
-| demo-checks-reviewer | Tab reaches every control, each with a ring and in view | yes |
-| apps-another-port | axe finds nothing, in light and dark, on a desktop and a phone | yes |
-| apps-another-port | nothing is wider than the screen, from 320 px | yes |
-| apps-another-port | nor with a font a tenth wider | yes |
-| apps-another-port | nor on a phone with text at 150 and 200% | yes |
-| apps-another-port | nor beside the menu on a wide screen | yes |
-| apps-another-port | where no text is crushed beside something | yes |
-| apps-another-port | where all text grows with it | yes |
-| apps-another-port | and a tag on two lines can be read | yes |
-| apps-another-port | page numbers are as wide as their list | yes |
-| apps-another-port | every table has a name | yes |
-| apps-another-port | Tab reaches every control, each with a ring and in view | yes |
-| no-model-overview-setting-up | axe finds nothing, in light and dark, on a desktop and a phone | yes |
-| no-model-overview-setting-up | nothing is wider than the screen, from 320 px | yes |
-| no-model-overview-setting-up | nor with a font a tenth wider | yes |
-| no-model-overview-setting-up | nor on a phone with text at 150 and 200% | yes |
-| no-model-overview-setting-up | nor beside the menu on a wide screen | yes |
-| no-model-overview-setting-up | where no text is crushed beside something | yes |
-| no-model-overview-setting-up | where all text grows with it | yes |
-| no-model-overview-setting-up | and a tag on two lines can be read | yes |
-| no-model-overview-setting-up | page numbers are as wide as their list | yes |
-| no-model-overview-setting-up | every table has a name | yes |
-| no-model-overview-setting-up | Tab reaches every control, each with a ring and in view | yes |
-| no-model-ask | axe finds nothing, in light and dark, on a desktop and a phone | yes |
-| no-model-ask | nothing is wider than the screen, from 320 px | yes |
-| no-model-ask | nor with a font a tenth wider | yes |
-| no-model-ask | nor on a phone with text at 150 and 200% | yes |
-| no-model-ask | nor beside the menu on a wide screen | yes |
-| no-model-ask | where no text is crushed beside something | yes |
-| no-model-ask | where all text grows with it | yes |
-| no-model-ask | and a tag on two lines can be read | yes |
-| no-model-ask | page numbers are as wide as their list | yes |
-| no-model-ask | every table has a name | yes |
-| no-model-ask | Tab reaches every control, each with a ring and in view | yes |
-| no-model-settings-sharing | axe finds nothing, in light and dark, on a desktop and a phone | yes |
-| no-model-settings-sharing | nothing is wider than the screen, from 320 px | yes |
-| no-model-settings-sharing | nor with a font a tenth wider | yes |
-| no-model-settings-sharing | nor on a phone with text at 150 and 200% | yes |
-| no-model-settings-sharing | nor beside the menu on a wide screen | yes |
-| no-model-settings-sharing | where no text is crushed beside something | yes |
-| no-model-settings-sharing | where all text grows with it | yes |
-| no-model-settings-sharing | and a tag on two lines can be read | yes |
-| no-model-settings-sharing | page numbers are as wide as their list | yes |
-| no-model-settings-sharing | every table has a name | yes |
-| no-model-settings-sharing | Tab reaches every control, each with a ring and in view | yes |
+| demo-search | axe finds nothing, in light and dark, on a desktop and a phone | yes |
+| demo-search | nothing is wider than the screen, from 320 px | yes |
+| demo-search | nor with a font a tenth wider | yes |
+| demo-search | nor on a phone with text at 150 and 200% | yes |
+| demo-search | nor beside the menu on a wide screen | yes |
+| demo-search | where no text is crushed beside something | yes |
+| demo-search | where all text grows with it | yes |
+| demo-search | and a tag on two lines can be read | yes |
+| demo-search | page numbers are as wide as their list | yes |
+| demo-search | every table has a name | yes |
+| demo-search | Tab reaches every control, each with a ring and in view | yes |
+| demo-ask-waiting | axe finds nothing, in light and dark, on a desktop and a phone | yes |
+| demo-ask-waiting | nothing is wider than the screen, from 320 px | yes |
+| demo-ask-waiting | nor with a font a tenth wider | yes |
+| demo-ask-waiting | nor on a phone with text at 150 and 200% | yes |
+| demo-ask-waiting | nor beside the menu on a wide screen | yes |
+| demo-ask-waiting | where no text is crushed beside something | yes |
+| demo-ask-waiting | where all text grows with it | yes |
+| demo-ask-waiting | and a tag on two lines can be read | yes |
+| demo-ask-waiting | page numbers are as wide as their list | yes |
+| demo-ask-waiting | every table has a name | yes |
+| demo-ask-waiting | Tab reaches every control, each with a ring and in view | yes |
+| demo-requests-checks | axe finds nothing, in light and dark, on a desktop and a phone | yes |
+| demo-requests-checks | nothing is wider than the screen, from 320 px | yes |
+| demo-requests-checks | nor with a font a tenth wider | yes |
+| demo-requests-checks | nor on a phone with text at 150 and 200% | yes |
+| demo-requests-checks | nor beside the menu on a wide screen | yes |
+| demo-requests-checks | where no text is crushed beside something | yes |
+| demo-requests-checks | where all text grows with it | yes |
+| demo-requests-checks | and a tag on two lines can be read | yes |
+| demo-requests-checks | page numbers are as wide as their list | yes |
+| demo-requests-checks | every table has a name | yes |
+| demo-requests-checks | Tab reaches every control, each with a ring and in view | yes |
+| demo-settings-models | axe finds nothing, in light and dark, on a desktop and a phone | yes |
+| demo-settings-models | nothing is wider than the screen, from 320 px | yes |
+| demo-settings-models | nor with a font a tenth wider | yes |
+| demo-settings-models | nor on a phone with text at 150 and 200% | yes |
+| demo-settings-models | nor beside the menu on a wide screen | yes |
+| demo-settings-models | where no text is crushed beside something | yes |
+| demo-settings-models | where all text grows with it | yes |
+| demo-settings-models | and a tag on two lines can be read | yes |
+| demo-settings-models | page numbers are as wide as their list | yes |
+| demo-settings-models | every table has a name | yes |
+| demo-settings-models | Tab reaches every control, each with a ring and in view | yes |
+| demo-settings-schedules | axe finds nothing, in light and dark, on a desktop and a phone | yes |
+| demo-settings-schedules | nothing is wider than the screen, from 320 px | yes |
+| demo-settings-schedules | nor with a font a tenth wider | yes |
+| demo-settings-schedules | nor on a phone with text at 150 and 200% | yes |
+| demo-settings-schedules | nor beside the menu on a wide screen | yes |
+| demo-settings-schedules | where no text is crushed beside something | yes |
+| demo-settings-schedules | where all text grows with it | yes |
+| demo-settings-schedules | and a tag on two lines can be read | yes |
+| demo-settings-schedules | page numbers are as wide as their list | yes |
+| demo-settings-schedules | every table has a name | yes |
+| demo-settings-schedules | Tab reaches every control, each with a ring and in view | yes |
+| demo-run | axe finds nothing, in light and dark, on a desktop and a phone | yes |
+| demo-run | nothing is wider than the screen, from 320 px | yes |
+| demo-run | nor with a font a tenth wider | yes |
+| demo-run | nor on a phone with text at 150 and 200% | yes |
+| demo-run | nor beside the menu on a wide screen | yes |
+| demo-run | where no text is crushed beside something | yes |
+| demo-run | where all text grows with it | yes |
+| demo-run | and a tag on two lines can be read | yes |
+| demo-run | page numbers are as wide as their list | yes |
+| demo-run | every table has a name | yes |
+| demo-run | Tab reaches every control, each with a ring and in view | yes |
+| demo-sign-in | axe finds nothing, in light and dark, on a desktop and a phone | yes |
+| demo-sign-in | nothing is wider than the screen, from 320 px | yes |
+| demo-sign-in | nor with a font a tenth wider | yes |
+| demo-sign-in | nor on a phone with text at 150 and 200% | yes |
+| demo-sign-in | nor beside the menu on a wide screen | yes |
+| demo-sign-in | where no text is crushed beside something | yes |
+| demo-sign-in | where all text grows with it | yes |
+| demo-sign-in | and a tag on two lines can be read | yes |
+| demo-sign-in | page numbers are as wide as their list | yes |
+| demo-sign-in | every table has a name | yes |
+| demo-sign-in | Tab reaches every control, each with a ring and in view | yes |
+| no-model-overview | axe finds nothing, in light and dark, on a desktop and a phone | yes |
+| no-model-overview | nothing is wider than the screen, from 320 px | yes |
+| no-model-overview | nor with a font a tenth wider | yes |
+| no-model-overview | nor on a phone with text at 150 and 200% | yes |
+| no-model-overview | nor beside the menu on a wide screen | yes |
+| no-model-overview | where no text is crushed beside something | yes |
+| no-model-overview | where all text grows with it | yes |
+| no-model-overview | and a tag on two lines can be read | yes |
+| no-model-overview | page numbers are as wide as their list | yes |
+| no-model-overview | every table has a name | yes |
+| no-model-overview | Tab reaches every control, each with a ring and in view | yes |
+| no-model-status | axe finds nothing, in light and dark, on a desktop and a phone | yes |
+| no-model-status | nothing is wider than the screen, from 320 px | yes |
+| no-model-status | nor with a font a tenth wider | yes |
+| no-model-status | nor on a phone with text at 150 and 200% | yes |
+| no-model-status | nor beside the menu on a wide screen | yes |
+| no-model-status | where no text is crushed beside something | yes |
+| no-model-status | where all text grows with it | yes |
+| no-model-status | and a tag on two lines can be read | yes |
+| no-model-status | page numbers are as wide as their list | yes |
+| no-model-status | every table has a name | yes |
+| no-model-status | Tab reaches every control, each with a ring and in view | yes |
+| no-model-settings-models | axe finds nothing, in light and dark, on a desktop and a phone | yes |
+| no-model-settings-models | nothing is wider than the screen, from 320 px | yes |
+| no-model-settings-models | nor with a font a tenth wider | yes |
+| no-model-settings-models | nor on a phone with text at 150 and 200% | yes |
+| no-model-settings-models | nor beside the menu on a wide screen | yes |
+| no-model-settings-models | where no text is crushed beside something | yes |
+| no-model-settings-models | where all text grows with it | yes |
+| no-model-settings-models | and a tag on two lines can be read | yes |
+| no-model-settings-models | page numbers are as wide as their list | yes |
+| no-model-settings-models | every table has a name | yes |
+| no-model-settings-models | Tab reaches every control, each with a ring and in view | yes |
+| no-model-checks | axe finds nothing, in light and dark, on a desktop and a phone | yes |
+| no-model-checks | nothing is wider than the screen, from 320 px | yes |
+| no-model-checks | nor with a font a tenth wider | yes |
+| no-model-checks | nor on a phone with text at 150 and 200% | yes |
+| no-model-checks | nor beside the menu on a wide screen | yes |
+| no-model-checks | where no text is crushed beside something | yes |
+| no-model-checks | where all text grows with it | yes |
+| no-model-checks | and a tag on two lines can be read | yes |
+| no-model-checks | page numbers are as wide as their list | yes |
+| no-model-checks | every table has a name | yes |
+| no-model-checks | Tab reaches every control, each with a ring and in view | yes |
 # What a screen reader, a keyboard and a narrow phone need, on every page of the demo seed
 
 | Page | Check | Holds |
@@ -1560,6 +1604,39 @@
 | events-edit | page numbers are as wide as their list | yes |
 | events-edit | every table has a name | yes |
 | events-edit | Tab reaches every control, each with a ring and in view | yes |
+| search-found | axe finds nothing, in light and dark, on a desktop and a phone | yes |
+| search-found | nothing is wider than the screen, from 320 px | yes |
+| search-found | nor with a font a tenth wider | yes |
+| search-found | nor on a phone with text at 150 and 200% | yes |
+| search-found | nor beside the menu on a wide screen | yes |
+| search-found | where no text is crushed beside something | yes |
+| search-found | where all text grows with it | yes |
+| search-found | and a tag on two lines can be read | yes |
+| search-found | page numbers are as wide as their list | yes |
+| search-found | every table has a name | yes |
+| search-found | Tab reaches every control, each with a ring and in view | yes |
+| search-nothing | axe finds nothing, in light and dark, on a desktop and a phone | yes |
+| search-nothing | nothing is wider than the screen, from 320 px | yes |
+| search-nothing | nor with a font a tenth wider | yes |
+| search-nothing | nor on a phone with text at 150 and 200% | yes |
+| search-nothing | nor beside the menu on a wide screen | yes |
+| search-nothing | where no text is crushed beside something | yes |
+| search-nothing | where all text grows with it | yes |
+| search-nothing | and a tag on two lines can be read | yes |
+| search-nothing | page numbers are as wide as their list | yes |
+| search-nothing | every table has a name | yes |
+| search-nothing | Tab reaches every control, each with a ring and in view | yes |
+| search-read-only | axe finds nothing, in light and dark, on a desktop and a phone | yes |
+| search-read-only | nothing is wider than the screen, from 320 px | yes |
+| search-read-only | nor with a font a tenth wider | yes |
+| search-read-only | nor on a phone with text at 150 and 200% | yes |
+| search-read-only | nor beside the menu on a wide screen | yes |
+| search-read-only | where no text is crushed beside something | yes |
+| search-read-only | where all text grows with it | yes |
+| search-read-only | and a tag on two lines can be read | yes |
+| search-read-only | page numbers are as wide as their list | yes |
+| search-read-only | every table has a name | yes |
+| search-read-only | Tab reaches every control, each with a ring and in view | yes |
 | ask-outside | axe finds nothing, in light and dark, on a desktop and a phone | yes |
 | ask-outside | nothing is wider than the screen, from 320 px | yes |
 | ask-outside | nor with a font a tenth wider | yes |
@@ -2396,113 +2473,113 @@
 | demo-import | page numbers are as wide as their list | yes |
 | demo-import | every table has a name | yes |
 | demo-import | Tab reaches every control, each with a ring and in view | yes |
-| demo-ask-waiting | axe finds nothing, in light and dark, on a desktop and a phone | yes |
-| demo-ask-waiting | nothing is wider than the screen, from 320 px | yes |
-| demo-ask-waiting | nor with a font a tenth wider | yes |
-| demo-ask-waiting | nor on a phone with text at 150 and 200% | yes |
-| demo-ask-waiting | nor beside the menu on a wide screen | yes |
-| demo-ask-waiting | where no text is crushed beside something | yes |
-| demo-ask-waiting | where all text grows with it | yes |
-| demo-ask-waiting | and a tag on two lines can be read | yes |
-| demo-ask-waiting | page numbers are as wide as their list | yes |
-| demo-ask-waiting | every table has a name | yes |
-| demo-ask-waiting | Tab reaches every control, each with a ring and in view | yes |
-| demo-requests-checks | axe finds nothing, in light and dark, on a desktop and a phone | yes |
-| demo-requests-checks | nothing is wider than the screen, from 320 px | yes |
-| demo-requests-checks | nor with a font a tenth wider | yes |
-| demo-requests-checks | nor on a phone with text at 150 and 200% | yes |
-| demo-requests-checks | nor beside the menu on a wide screen | yes |
-| demo-requests-checks | where no text is crushed beside something | yes |
-| demo-requests-checks | where all text grows with it | yes |
-| demo-requests-checks | and a tag on two lines can be read | yes |
-| demo-requests-checks | page numbers are as wide as their list | yes |
-| demo-requests-checks | every table has a name | yes |
-| demo-requests-checks | Tab reaches every control, each with a ring and in view | yes |
-| demo-settings-models | axe finds nothing, in light and dark, on a desktop and a phone | yes |
-| demo-settings-models | nothing is wider than the screen, from 320 px | yes |
-| demo-settings-models | nor with a font a tenth wider | yes |
-| demo-settings-models | nor on a phone with text at 150 and 200% | yes |
-| demo-settings-models | nor beside the menu on a wide screen | yes |
-| demo-settings-models | where no text is crushed beside something | yes |
-| demo-settings-models | where all text grows with it | yes |
-| demo-settings-models | and a tag on two lines can be read | yes |
-| demo-settings-models | page numbers are as wide as their list | yes |
-| demo-settings-models | every table has a name | yes |
-| demo-settings-models | Tab reaches every control, each with a ring and in view | yes |
-| demo-settings-schedules | axe finds nothing, in light and dark, on a desktop and a phone | yes |
-| demo-settings-schedules | nothing is wider than the screen, from 320 px | yes |
-| demo-settings-schedules | nor with a font a tenth wider | yes |
-| demo-settings-schedules | nor on a phone with text at 150 and 200% | yes |
-| demo-settings-schedules | nor beside the menu on a wide screen | yes |
-| demo-settings-schedules | where no text is crushed beside something | yes |
-| demo-settings-schedules | where all text grows with it | yes |
-| demo-settings-schedules | and a tag on two lines can be read | yes |
-| demo-settings-schedules | page numbers are as wide as their list | yes |
-| demo-settings-schedules | every table has a name | yes |
-| demo-settings-schedules | Tab reaches every control, each with a ring and in view | yes |
-| demo-run | axe finds nothing, in light and dark, on a desktop and a phone | yes |
-| demo-run | nothing is wider than the screen, from 320 px | yes |
-| demo-run | nor with a font a tenth wider | yes |
-| demo-run | nor on a phone with text at 150 and 200% | yes |
-| demo-run | nor beside the menu on a wide screen | yes |
-| demo-run | where no text is crushed beside something | yes |
-| demo-run | where all text grows with it | yes |
-| demo-run | and a tag on two lines can be read | yes |
-| demo-run | page numbers are as wide as their list | yes |
-| demo-run | every table has a name | yes |
-| demo-run | Tab reaches every control, each with a ring and in view | yes |
-| demo-sign-in | axe finds nothing, in light and dark, on a desktop and a phone | yes |
-| demo-sign-in | nothing is wider than the screen, from 320 px | yes |
-| demo-sign-in | nor with a font a tenth wider | yes |
-| demo-sign-in | nor on a phone with text at 150 and 200% | yes |
-| demo-sign-in | nor beside the menu on a wide screen | yes |
-| demo-sign-in | where no text is crushed beside something | yes |
-| demo-sign-in | where all text grows with it | yes |
-| demo-sign-in | and a tag on two lines can be read | yes |
-| demo-sign-in | page numbers are as wide as their list | yes |
-| demo-sign-in | every table has a name | yes |
-| demo-sign-in | Tab reaches every control, each with a ring and in view | yes |
-| no-model-overview | axe finds nothing, in light and dark, on a desktop and a phone | yes |
-| no-model-overview | nothing is wider than the screen, from 320 px | yes |
-| no-model-overview | nor with a font a tenth wider | yes |
-| no-model-overview | nor on a phone with text at 150 and 200% | yes |
-| no-model-overview | nor beside the menu on a wide screen | yes |
-| no-model-overview | where no text is crushed beside something | yes |
-| no-model-overview | where all text grows with it | yes |
-| no-model-overview | and a tag on two lines can be read | yes |
-| no-model-overview | page numbers are as wide as their list | yes |
-| no-model-overview | every table has a name | yes |
-| no-model-overview | Tab reaches every control, each with a ring and in view | yes |
-| no-model-status | axe finds nothing, in light and dark, on a desktop and a phone | yes |
-| no-model-status | nothing is wider than the screen, from 320 px | yes |
-| no-model-status | nor with a font a tenth wider | yes |
-| no-model-status | nor on a phone with text at 150 and 200% | yes |
-| no-model-status | nor beside the menu on a wide screen | yes |
-| no-model-status | where no text is crushed beside something | yes |
-| no-model-status | where all text grows with it | yes |
-| no-model-status | and a tag on two lines can be read | yes |
-| no-model-status | page numbers are as wide as their list | yes |
-| no-model-status | every table has a name | yes |
-| no-model-status | Tab reaches every control, each with a ring and in view | yes |
-| no-model-settings-models | axe finds nothing, in light and dark, on a desktop and a phone | yes |
-| no-model-settings-models | nothing is wider than the screen, from 320 px | yes |
-| no-model-settings-models | nor with a font a tenth wider | yes |
-| no-model-settings-models | nor on a phone with text at 150 and 200% | yes |
-| no-model-settings-models | nor beside the menu on a wide screen | yes |
-| no-model-settings-models | where no text is crushed beside something | yes |
-| no-model-settings-models | where all text grows with it | yes |
-| no-model-settings-models | and a tag on two lines can be read | yes |
-| no-model-settings-models | page numbers are as wide as their list | yes |
-| no-model-settings-models | every table has a name | yes |
-| no-model-settings-models | Tab reaches every control, each with a ring and in view | yes |
-| no-model-checks | axe finds nothing, in light and dark, on a desktop and a phone | yes |
-| no-model-checks | nothing is wider than the screen, from 320 px | yes |
-| no-model-checks | nor with a font a tenth wider | yes |
-| no-model-checks | nor on a phone with text at 150 and 200% | yes |
-| no-model-checks | nor beside the menu on a wide screen | yes |
-| no-model-checks | where no text is crushed beside something | yes |
-| no-model-checks | where all text grows with it | yes |
-| no-model-checks | and a tag on two lines can be read | yes |
-| no-model-checks | page numbers are as wide as their list | yes |
-| no-model-checks | every table has a name | yes |
-| no-model-checks | Tab reaches every control, each with a ring and in view | yes |
+| demo-ask | axe finds nothing, in light and dark, on a desktop and a phone | yes |
+| demo-ask | nothing is wider than the screen, from 320 px | yes |
+| demo-ask | nor with a font a tenth wider | yes |
+| demo-ask | nor on a phone with text at 150 and 200% | yes |
+| demo-ask | nor beside the menu on a wide screen | yes |
+| demo-ask | where no text is crushed beside something | yes |
+| demo-ask | where all text grows with it | yes |
+| demo-ask | and a tag on two lines can be read | yes |
+| demo-ask | page numbers are as wide as their list | yes |
+| demo-ask | every table has a name | yes |
+| demo-ask | Tab reaches every control, each with a ring and in view | yes |
+| demo-chats | axe finds nothing, in light and dark, on a desktop and a phone | yes |
+| demo-chats | nothing is wider than the screen, from 320 px | yes |
+| demo-chats | nor with a font a tenth wider | yes |
+| demo-chats | nor on a phone with text at 150 and 200% | yes |
+| demo-chats | nor beside the menu on a wide screen | yes |
+| demo-chats | where no text is crushed beside something | yes |
+| demo-chats | where all text grows with it | yes |
+| demo-chats | and a tag on two lines can be read | yes |
+| demo-chats | page numbers are as wide as their list | yes |
+| demo-chats | every table has a name | yes |
+| demo-chats | Tab reaches every control, each with a ring and in view | yes |
+| demo-apps | axe finds nothing, in light and dark, on a desktop and a phone | yes |
+| demo-apps | nothing is wider than the screen, from 320 px | yes |
+| demo-apps | nor with a font a tenth wider | yes |
+| demo-apps | nor on a phone with text at 150 and 200% | yes |
+| demo-apps | nor beside the menu on a wide screen | yes |
+| demo-apps | where no text is crushed beside something | yes |
+| demo-apps | where all text grows with it | yes |
+| demo-apps | and a tag on two lines can be read | yes |
+| demo-apps | page numbers are as wide as their list | yes |
+| demo-apps | every table has a name | yes |
+| demo-apps | Tab reaches every control, each with a ring and in view | yes |
+| demo-settings-analysis | axe finds nothing, in light and dark, on a desktop and a phone | yes |
+| demo-settings-analysis | nothing is wider than the screen, from 320 px | yes |
+| demo-settings-analysis | nor with a font a tenth wider | yes |
+| demo-settings-analysis | nor on a phone with text at 150 and 200% | yes |
+| demo-settings-analysis | nor beside the menu on a wide screen | yes |
+| demo-settings-analysis | where no text is crushed beside something | yes |
+| demo-settings-analysis | where all text grows with it | yes |
+| demo-settings-analysis | and a tag on two lines can be read | yes |
+| demo-settings-analysis | page numbers are as wide as their list | yes |
+| demo-settings-analysis | every table has a name | yes |
+| demo-settings-analysis | Tab reaches every control, each with a ring and in view | yes |
+| demo-person | axe finds nothing, in light and dark, on a desktop and a phone | yes |
+| demo-person | nothing is wider than the screen, from 320 px | yes |
+| demo-person | nor with a font a tenth wider | yes |
+| demo-person | nor on a phone with text at 150 and 200% | yes |
+| demo-person | nor beside the menu on a wide screen | yes |
+| demo-person | where no text is crushed beside something | yes |
+| demo-person | where all text grows with it | yes |
+| demo-person | and a tag on two lines can be read | yes |
+| demo-person | page numbers are as wide as their list | yes |
+| demo-person | every table has a name | yes |
+| demo-person | Tab reaches every control, each with a ring and in view | yes |
+| demo-checks-reviewer | axe finds nothing, in light and dark, on a desktop and a phone | yes |
+| demo-checks-reviewer | nothing is wider than the screen, from 320 px | yes |
+| demo-checks-reviewer | nor with a font a tenth wider | yes |
+| demo-checks-reviewer | nor on a phone with text at 150 and 200% | yes |
+| demo-checks-reviewer | nor beside the menu on a wide screen | yes |
+| demo-checks-reviewer | where no text is crushed beside something | yes |
+| demo-checks-reviewer | where all text grows with it | yes |
+| demo-checks-reviewer | and a tag on two lines can be read | yes |
+| demo-checks-reviewer | page numbers are as wide as their list | yes |
+| demo-checks-reviewer | every table has a name | yes |
+| demo-checks-reviewer | Tab reaches every control, each with a ring and in view | yes |
+| apps-another-port | axe finds nothing, in light and dark, on a desktop and a phone | yes |
+| apps-another-port | nothing is wider than the screen, from 320 px | yes |
+| apps-another-port | nor with a font a tenth wider | yes |
+| apps-another-port | nor on a phone with text at 150 and 200% | yes |
+| apps-another-port | nor beside the menu on a wide screen | yes |
+| apps-another-port | where no text is crushed beside something | yes |
+| apps-another-port | where all text grows with it | yes |
+| apps-another-port | and a tag on two lines can be read | yes |
+| apps-another-port | page numbers are as wide as their list | yes |
+| apps-another-port | every table has a name | yes |
+| apps-another-port | Tab reaches every control, each with a ring and in view | yes |
+| no-model-overview-setting-up | axe finds nothing, in light and dark, on a desktop and a phone | yes |
+| no-model-overview-setting-up | nothing is wider than the screen, from 320 px | yes |
+| no-model-overview-setting-up | nor with a font a tenth wider | yes |
+| no-model-overview-setting-up | nor on a phone with text at 150 and 200% | yes |
+| no-model-overview-setting-up | nor beside the menu on a wide screen | yes |
+| no-model-overview-setting-up | where no text is crushed beside something | yes |
+| no-model-overview-setting-up | where all text grows with it | yes |
+| no-model-overview-setting-up | and a tag on two lines can be read | yes |
+| no-model-overview-setting-up | page numbers are as wide as their list | yes |
+| no-model-overview-setting-up | every table has a name | yes |
+| no-model-overview-setting-up | Tab reaches every control, each with a ring and in view | yes |
+| no-model-ask | axe finds nothing, in light and dark, on a desktop and a phone | yes |
+| no-model-ask | nothing is wider than the screen, from 320 px | yes |
+| no-model-ask | nor with a font a tenth wider | yes |
+| no-model-ask | nor on a phone with text at 150 and 200% | yes |
+| no-model-ask | nor beside the menu on a wide screen | yes |
+| no-model-ask | where no text is crushed beside something | yes |
+| no-model-ask | where all text grows with it | yes |
+| no-model-ask | and a tag on two lines can be read | yes |
+| no-model-ask | page numbers are as wide as their list | yes |
+| no-model-ask | every table has a name | yes |
+| no-model-ask | Tab reaches every control, each with a ring and in view | yes |
+| no-model-settings-sharing | axe finds nothing, in light and dark, on a desktop and a phone | yes |
+| no-model-settings-sharing | nothing is wider than the screen, from 320 px | yes |
+| no-model-settings-sharing | nor with a font a tenth wider | yes |
+| no-model-settings-sharing | nor on a phone with text at 150 and 200% | yes |
+| no-model-settings-sharing | nor beside the menu on a wide screen | yes |
+| no-model-settings-sharing | where no text is crushed beside something | yes |
+| no-model-settings-sharing | where all text grows with it | yes |
+| no-model-settings-sharing | and a tag on two lines can be read | yes |
+| no-model-settings-sharing | page numbers are as wide as their list | yes |
+| no-model-settings-sharing | every table has a name | yes |
+| no-model-settings-sharing | Tab reaches every control, each with a ring and in view | yes |
