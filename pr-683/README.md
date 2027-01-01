@@ -1,4 +1,4 @@
-# pr-683 against main: 11 changed, 4 new, 0 gone
+# pr-683 against main: 10 changed, 4 new, 0 gone
 
 
 
@@ -7,7 +7,6 @@
 | chats-left-out-desktop | <img src="../main/chats-left-out-desktop.webp" width="400"> | <img src="chats-left-out-desktop.webp" width="400"> |
 | chats-left-out-phone | <img src="../main/chats-left-out-phone.webp" width="400"> | <img src="chats-left-out-phone.webp" width="400"> |
 | docs-install-phone | <img src="../main/docs-install-phone.webp" width="400"> | <img src="docs-install-phone.webp" width="400"> |
-| docs-versions-next-desktop | <img src="../main/docs-versions-next-desktop.webp" width="400"> | <img src="docs-versions-next-desktop.webp" width="400"> |
 | docs-versions-release-dark-desktop | <img src="../main/docs-versions-release-dark-desktop.webp" width="400"> | <img src="docs-versions-release-dark-desktop.webp" width="400"> |
 | import-one-whose-dark-desktop | <img src="../main/import-one-whose-dark-desktop.webp" width="400"> | <img src="import-one-whose-dark-desktop.webp" width="400"> |
 | import-one-whose-dark-phone | <img src="../main/import-one-whose-dark-phone.webp" width="400"> | <img src="import-one-whose-dark-phone.webp" width="400"> |
