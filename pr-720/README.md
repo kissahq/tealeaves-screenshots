@@ -1,6 +1,6 @@
-# pr-720 against main: 112 changed, 10 new, 0 gone
+# pr-720 against main: 104 changed, 10 new, 0 gone
 
-Main's pictures are of e0b73ca5, and this run has main at cc3982c8: what changed on main in between is listed too.
+Main's pictures are of 616a0d38, and this run has main at f5031752: what changed on main in between is listed too.
 
 | Picture | Before | After |
 |---|---|---|
@@ -22,12 +22,6 @@ Main's pictures are of e0b73ca5, and this run has main at cc3982c8: what changed
 | apps-revoke-phone | <img src="../main/apps-revoke-phone.webp" width="400"> | <img src="apps-revoke-phone.webp" width="400"> |
 | apps-server-token-off-desktop | <img src="../main/apps-server-token-off-desktop.webp" width="400"> | <img src="apps-server-token-off-desktop.webp" width="400"> |
 | apps-server-token-off-phone | <img src="../main/apps-server-token-off-phone.webp" width="400"> | <img src="apps-server-token-off-phone.webp" width="400"> |
-| chat-delete-desktop | <img src="../main/chat-delete-desktop.webp" width="400"> | <img src="chat-delete-desktop.webp" width="400"> |
-| chat-delete-maybe-outside-desktop | <img src="../main/chat-delete-maybe-outside-desktop.webp" width="400"> | <img src="chat-delete-maybe-outside-desktop.webp" width="400"> |
-| chat-delete-maybe-outside-phone | <img src="../main/chat-delete-maybe-outside-phone.webp" width="400"> | <img src="chat-delete-maybe-outside-phone.webp" width="400"> |
-| chat-delete-maybe-search-desktop | <img src="../main/chat-delete-maybe-search-desktop.webp" width="400"> | <img src="chat-delete-maybe-search-desktop.webp" width="400"> |
-| chat-delete-maybe-search-phone | <img src="../main/chat-delete-maybe-search-phone.webp" width="400"> | <img src="chat-delete-maybe-search-phone.webp" width="400"> |
-| chat-delete-phone | <img src="../main/chat-delete-phone.webp" width="400"> | <img src="chat-delete-phone.webp" width="400"> |
 | demo-apps-desktop | <img src="../main/demo-apps-desktop.webp" width="400"> | <img src="demo-apps-desktop.webp" width="400"> |
 | demo-apps-phone | <img src="../main/demo-apps-phone.webp" width="400"> | <img src="demo-apps-phone.webp" width="400"> |
 | demo-run-desktop | <img src="../main/demo-run-desktop.webp" width="400"> | <img src="demo-run-desktop.webp" width="400"> |
@@ -38,17 +32,15 @@ Main's pictures are of e0b73ca5, and this run has main at cc3982c8: what changed
 | docs-privacy-dark-phone | <img src="../main/docs-privacy-dark-phone.webp" width="400"> | <img src="docs-privacy-dark-phone.webp" width="400"> |
 | docs-privacy-desktop | <img src="../main/docs-privacy-desktop.webp" width="400"> | <img src="docs-privacy-desktop.webp" width="400"> |
 | docs-privacy-phone | <img src="../main/docs-privacy-phone.webp" width="400"> | <img src="docs-privacy-phone.webp" width="400"> |
+| docs-versions-next-desktop | <img src="../main/docs-versions-next-desktop.webp" width="400"> | <img src="docs-versions-next-desktop.webp" width="400"> |
+| docs-versions-release-desktop | <img src="../main/docs-versions-release-desktop.webp" width="400"> | <img src="docs-versions-release-desktop.webp" width="400"> |
 | no-model-settings-models-desktop | <img src="../main/no-model-settings-models-desktop.webp" width="400"> | <img src="no-model-settings-models-desktop.webp" width="400"> |
 | no-model-settings-models-phone | <img src="../main/no-model-settings-models-phone.webp" width="400"> | <img src="no-model-settings-models-phone.webp" width="400"> |
 | no-model-settings-sharing-desktop | <img src="../main/no-model-settings-sharing-desktop.webp" width="400"> | <img src="no-model-settings-sharing-desktop.webp" width="400"> |
 | overview-jobs-waiting-desktop | <img src="../main/overview-jobs-waiting-desktop.webp" width="400"> | <img src="overview-jobs-waiting-desktop.webp" width="400"> |
 | overview-jobs-waiting-phone | <img src="../main/overview-jobs-waiting-phone.webp" width="400"> | <img src="overview-jobs-waiting-phone.webp" width="400"> |
-| person-forget-desktop | <img src="../main/person-forget-desktop.webp" width="400"> | <img src="person-forget-desktop.webp" width="400"> |
-| person-forget-phone | <img src="../main/person-forget-phone.webp" width="400"> | <img src="person-forget-phone.webp" width="400"> |
 | regression-desktop | <img src="../main/regression-desktop.webp" width="400"> | <img src="regression-desktop.webp" width="400"> |
 | regression-phone | <img src="../main/regression-phone.webp" width="400"> | <img src="regression-phone.webp" width="400"> |
-| requests-checks-text-desktop | <img src="../main/requests-checks-text-desktop.webp" width="400"> | <img src="requests-checks-text-desktop.webp" width="400"> |
-| requests-checks-text-phone | <img src="../main/requests-checks-text-phone.webp" width="400"> | <img src="requests-checks-text-phone.webp" width="400"> |
 | requests-waiting-dark-desktop | <img src="../main/requests-waiting-dark-desktop.webp" width="400"> | <img src="requests-waiting-dark-desktop.webp" width="400"> |
 | requests-waiting-dark-phone | <img src="../main/requests-waiting-dark-phone.webp" width="400"> | <img src="requests-waiting-dark-phone.webp" width="400"> |
 | requests-waiting-desktop | <img src="../main/requests-waiting-desktop.webp" width="400"> | <img src="requests-waiting-desktop.webp" width="400"> |
