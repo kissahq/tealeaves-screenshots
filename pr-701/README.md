@@ -4,9 +4,9 @@
 
 | Picture | Before | After |
 |---|---|---|
+| docs-home-desktop | <img src="../main/docs-home-desktop.webp" width="400"> | <img src="docs-home-desktop.webp" width="400"> |
 | docs-privacy-desktop | <img src="../main/docs-privacy-desktop.webp" width="400"> | <img src="docs-privacy-desktop.webp" width="400"> |
-| docs-versions-next-desktop | <img src="../main/docs-versions-next-desktop.webp" width="400"> | <img src="docs-versions-next-desktop.webp" width="400"> |
-| docs-versions-release-desktop | <img src="../main/docs-versions-release-desktop.webp" width="400"> | <img src="docs-versions-release-desktop.webp" width="400"> |
+| docs-versions-release-dark-desktop | <img src="../main/docs-versions-release-dark-desktop.webp" width="400"> | <img src="docs-versions-release-dark-desktop.webp" width="400"> |
 | follow-ups-next-dark-desktop | <img src="../main/follow-ups-next-dark-desktop.webp" width="400"> | <img src="follow-ups-next-dark-desktop.webp" width="400"> |
 | follow-ups-next-dark-phone | <img src="../main/follow-ups-next-dark-phone.webp" width="400"> | <img src="follow-ups-next-dark-phone.webp" width="400"> |
 | follow-ups-next-desktop | <img src="../main/follow-ups-next-desktop.webp" width="400"> | <img src="follow-ups-next-desktop.webp" width="400"> |
