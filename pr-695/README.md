@@ -1,4 +1,4 @@
-# pr-695 against main: 16 changed, 20 new, 0 gone
+# pr-695 against main: 17 changed, 20 new, 0 gone
 
 
 
@@ -10,10 +10,11 @@
 | chat-delete-maybe-search-desktop | <img src="../main/chat-delete-maybe-search-desktop.webp" width="400"> | <img src="chat-delete-maybe-search-desktop.webp" width="400"> |
 | chat-delete-maybe-search-phone | <img src="../main/chat-delete-maybe-search-phone.webp" width="400"> | <img src="chat-delete-maybe-search-phone.webp" width="400"> |
 | chat-delete-phone | <img src="../main/chat-delete-phone.webp" width="400"> | <img src="chat-delete-phone.webp" width="400"> |
-| docs-home-desktop | <img src="../main/docs-home-desktop.webp" width="400"> | <img src="docs-home-desktop.webp" width="400"> |
-| docs-versions-next-dark-desktop | <img src="../main/docs-versions-next-dark-desktop.webp" width="400"> | <img src="docs-versions-next-dark-desktop.webp" width="400"> |
+| docs-privacy-desktop | <img src="../main/docs-privacy-desktop.webp" width="400"> | <img src="docs-privacy-desktop.webp" width="400"> |
 | docs-versions-next-desktop | <img src="../main/docs-versions-next-desktop.webp" width="400"> | <img src="docs-versions-next-desktop.webp" width="400"> |
-| docs-versions-release-desktop | <img src="../main/docs-versions-release-desktop.webp" width="400"> | <img src="docs-versions-release-desktop.webp" width="400"> |
+| docs-versions-release-dark-desktop | <img src="../main/docs-versions-release-dark-desktop.webp" width="400"> | <img src="docs-versions-release-dark-desktop.webp" width="400"> |
+| motion-fold-dark-desktop | <img src="../main/motion-fold-dark-desktop.webp" width="400"> | <img src="motion-fold-dark-desktop.webp" width="400"> |
+| motion-fold-phone | <img src="../main/motion-fold-phone.webp" width="400"> | <img src="motion-fold-phone.webp" width="400"> |
 | person-forget-desktop | <img src="../main/person-forget-desktop.webp" width="400"> | <img src="person-forget-desktop.webp" width="400"> |
 | person-forget-phone | <img src="../main/person-forget-phone.webp" width="400"> | <img src="person-forget-phone.webp" width="400"> |
 | settings-account-dark-desktop | <img src="../main/settings-account-dark-desktop.webp" width="400"> | <img src="settings-account-dark-desktop.webp" width="400"> |
