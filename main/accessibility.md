@@ -1424,6 +1424,17 @@
 | no-model-overview-setting-up | page numbers are as wide as their list | yes |
 | no-model-overview-setting-up | every table has a name | yes |
 | no-model-overview-setting-up | Tab reaches every control, each with a ring and in view | yes |
+| no-model-status-search-only | axe finds nothing, in light and dark, on a desktop and a phone | yes |
+| no-model-status-search-only | nothing is wider than the screen, from 320 px | yes |
+| no-model-status-search-only | nor with a font a tenth wider | yes |
+| no-model-status-search-only | nor on a phone with text at 150 and 200% | yes |
+| no-model-status-search-only | nor beside the menu on a wide screen | yes |
+| no-model-status-search-only | where no text is crushed beside something | yes |
+| no-model-status-search-only | where all text grows with it | yes |
+| no-model-status-search-only | and a tag on two lines can be read | yes |
+| no-model-status-search-only | page numbers are as wide as their list | yes |
+| no-model-status-search-only | every table has a name | yes |
+| no-model-status-search-only | Tab reaches every control, each with a ring and in view | yes |
 | no-model-ask | axe finds nothing, in light and dark, on a desktop and a phone | yes |
 | no-model-ask | nothing is wider than the screen, from 320 px | yes |
 | no-model-ask | nor with a font a tenth wider | yes |
@@ -2858,6 +2869,17 @@
 | no-model-status | page numbers are as wide as their list | yes |
 | no-model-status | every table has a name | yes |
 | no-model-status | Tab reaches every control, each with a ring and in view | yes |
+| no-model-models-search-only | axe finds nothing, in light and dark, on a desktop and a phone | yes |
+| no-model-models-search-only | nothing is wider than the screen, from 320 px | yes |
+| no-model-models-search-only | nor with a font a tenth wider | yes |
+| no-model-models-search-only | nor on a phone with text at 150 and 200% | yes |
+| no-model-models-search-only | nor beside the menu on a wide screen | yes |
+| no-model-models-search-only | where no text is crushed beside something | yes |
+| no-model-models-search-only | where all text grows with it | yes |
+| no-model-models-search-only | and a tag on two lines can be read | yes |
+| no-model-models-search-only | page numbers are as wide as their list | yes |
+| no-model-models-search-only | every table has a name | yes |
+| no-model-models-search-only | Tab reaches every control, each with a ring and in view | yes |
 | no-model-settings-models | axe finds nothing, in light and dark, on a desktop and a phone | yes |
 | no-model-settings-models | nothing is wider than the screen, from 320 px | yes |
 | no-model-settings-models | nor with a font a tenth wider | yes |

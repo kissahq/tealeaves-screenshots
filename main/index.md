@@ -324,6 +324,8 @@
 | no-model-overview | `/` | phone | no-model-overview-phone |  |
 | no-model-status | `/status` | desktop | no-model-status-desktop |  |
 | no-model-status | `/status` | phone | no-model-status-phone |  |
+| no-model-status-search-only | `/status` | desktop | no-model-status-search-only-desktop |  |
+| no-model-status-search-only | `/status` | phone | no-model-status-search-only-phone |  |
 | no-model-ask | `/ask` | desktop | no-model-ask-desktop |  |
 | no-model-ask | `/ask` | phone | no-model-ask-phone |  |
 | no-model-settings-sharing | `/settings/sharing` | desktop | no-model-settings-sharing-desktop |  |
@@ -655,6 +657,8 @@
 | no-model-overview-setting-up | `/` | phone | no-model-overview-setting-up-phone |  |
 | no-model-status-dark | `/status` | desktop | no-model-status-dark-desktop |  |
 | no-model-status-dark | `/status` | phone | no-model-status-dark-phone |  |
+| no-model-models-search-only | `/settings/models` | desktop | no-model-models-search-only-desktop |  |
+| no-model-models-search-only | `/settings/models` | phone | no-model-models-search-only-phone |  |
 | no-model-settings-models | `/settings/models` | desktop | no-model-settings-models-desktop |  |
 | no-model-settings-models | `/settings/models` | phone | no-model-settings-models-phone |  |
 | no-model-checks | `/requests/checks` | desktop | no-model-checks-desktop |  |
