@@ -114,6 +114,12 @@
 | ask-waiting-gpu-held | `/ask/2` | phone | ask-waiting-gpu-held-phone |  |
 | ask-all | `/ask/all` | desktop | ask-all-desktop |  |
 | ask-all | `/ask/all` | phone | ask-all-phone |  |
+| ask-outside-ok | `/ask/2` | desktop | ask-outside-ok-desktop |  |
+| ask-outside-ok | `/ask/2` | phone | ask-outside-ok-phone |  |
+| ask-outside-not-set | `/ask` | desktop | ask-outside-not-set-desktop |  |
+| ask-outside-not-set | `/ask` | phone | ask-outside-not-set-phone |  |
+| settings-sharing-asks-outside | `/settings/sharing` | desktop | settings-sharing-asks-outside-desktop |  |
+| settings-sharing-asks-outside | `/settings/sharing` | phone | settings-sharing-asks-outside-phone |  |
 | readme-overview | `/` | desktop | readme-overview-desktop |  |
 | readme-conversation | `/conversations/130` | desktop | readme-conversation-desktop |  |
 | readme-person | `/people/2` | desktop | readme-person-desktop |  |
@@ -442,6 +448,12 @@
 | ask-gpu-held | `/ask` | phone | ask-gpu-held-phone |  |
 | ask-waiting-names-unchecked | `/ask/2` | desktop | ask-waiting-names-unchecked-desktop |  |
 | ask-waiting-names-unchecked | `/ask/2` | phone | ask-waiting-names-unchecked-phone |  |
+| ask-outside-model | `/ask` | desktop | ask-outside-model-desktop |  |
+| ask-outside-model | `/ask` | phone | ask-outside-model-phone |  |
+| ask-outside-ok-dark | `/ask/2` | desktop | ask-outside-ok-dark-desktop |  |
+| ask-outside-ok-dark | `/ask/2` | phone | ask-outside-ok-dark-phone |  |
+| ask-outside-checks | `/ask` | desktop | ask-outside-checks-desktop |  |
+| ask-outside-checks | `/ask` | phone | ask-outside-checks-phone |  |
 | conversation | `/conversations/130` | desktop | conversation-desktop |  |
 | conversation | `/conversations/130` | phone | conversation-phone |  |
 | readme-overview-dark | `/` | desktop | readme-overview-dark-desktop |  |
