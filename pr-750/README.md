@@ -1,4 +1,4 @@
-# pr-750 against main: 43 changed, 2 new, 0 gone
+# pr-750 against main: 44 changed, 2 new, 0 gone
 
 
 
@@ -42,8 +42,9 @@
 | demo-ask-dark-phone | <img src="../main/demo-ask-dark-phone.webp" width="400"> | <img src="demo-ask-dark-phone.webp" width="400"> |
 | demo-ask-desktop | <img src="../main/demo-ask-desktop.webp" width="400"> | <img src="demo-ask-desktop.webp" width="400"> |
 | demo-ask-phone | <img src="../main/demo-ask-phone.webp" width="400"> | <img src="demo-ask-phone.webp" width="400"> |
-| docs-install-phone | <img src="../main/docs-install-phone.webp" width="400"> | <img src="docs-install-phone.webp" width="400"> |
+| docs-home-desktop | <img src="../main/docs-home-desktop.webp" width="400"> | <img src="docs-home-desktop.webp" width="400"> |
 | docs-versions-next-dark-desktop | <img src="../main/docs-versions-next-dark-desktop.webp" width="400"> | <img src="docs-versions-next-dark-desktop.webp" width="400"> |
+| docs-versions-next-desktop | <img src="../main/docs-versions-next-desktop.webp" width="400"> | <img src="docs-versions-next-desktop.webp" width="400"> |
 | docs-versions-release-dark-desktop | <img src="../main/docs-versions-release-dark-desktop.webp" width="400"> | <img src="docs-versions-release-dark-desktop.webp" width="400"> |
 | no-model-ask-desktop | <img src="../main/no-model-ask-desktop.webp" width="400"> | <img src="no-model-ask-desktop.webp" width="400"> |
 | no-model-ask-phone | <img src="../main/no-model-ask-phone.webp" width="400"> | <img src="no-model-ask-phone.webp" width="400"> |
