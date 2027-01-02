@@ -1,0 +1,1 @@
+design-631/open-diary: linked from kissahq/tealeaves#631, the design for 0.15.0
