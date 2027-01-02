@@ -1,4 +1,4 @@
-# pr-741 against main: 15 changed, 10 new, 0 gone
+# pr-741 against main: 14 changed, 10 new, 0 gone
 
 
 
@@ -10,7 +10,6 @@
 | demo-run-phone | <img src="../main/demo-run-phone.webp" width="400"> | <img src="demo-run-phone.webp" width="400"> |
 | docs-versions-release-dark-desktop | <img src="../main/docs-versions-release-dark-desktop.webp" width="400"> | <img src="docs-versions-release-dark-desktop.webp" width="400"> |
 | motion-fold-dark-desktop | <img src="../main/motion-fold-dark-desktop.webp" width="400"> | <img src="motion-fold-dark-desktop.webp" width="400"> |
-| motion-fold-phone | <img src="../main/motion-fold-phone.webp" width="400"> | <img src="motion-fold-phone.webp" width="400"> |
 | regression-desktop | <img src="../main/regression-desktop.webp" width="400"> | <img src="regression-desktop.webp" width="400"> |
 | regression-phone | <img src="../main/regression-phone.webp" width="400"> | <img src="regression-phone.webp" width="400"> |
 | run-checked-desktop | <img src="../main/run-checked-desktop.webp" width="400"> | <img src="run-checked-desktop.webp" width="400"> |
