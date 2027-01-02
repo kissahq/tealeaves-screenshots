@@ -1,4 +1,4 @@
-# pr-751 against main: 45 changed, 14 new, 0 gone
+# pr-751 against main: 43 changed, 14 new, 0 gone
 
 
 
@@ -7,8 +7,6 @@
 | demo-settings-models-desktop | <img src="../main/demo-settings-models-desktop.webp" width="400"> | <img src="demo-settings-models-desktop.webp" width="400"> |
 | demo-settings-models-phone | <img src="../main/demo-settings-models-phone.webp" width="400"> | <img src="demo-settings-models-phone.webp" width="400"> |
 | docs-home-desktop | <img src="../main/docs-home-desktop.webp" width="400"> | <img src="docs-home-desktop.webp" width="400"> |
-| docs-versions-next-dark-desktop | <img src="../main/docs-versions-next-dark-desktop.webp" width="400"> | <img src="docs-versions-next-dark-desktop.webp" width="400"> |
-| docs-versions-next-desktop | <img src="../main/docs-versions-next-desktop.webp" width="400"> | <img src="docs-versions-next-desktop.webp" width="400"> |
 | no-model-models-search-only-desktop | <img src="../main/no-model-models-search-only-desktop.webp" width="400"> | <img src="no-model-models-search-only-desktop.webp" width="400"> |
 | no-model-models-search-only-phone | <img src="../main/no-model-models-search-only-phone.webp" width="400"> | <img src="no-model-models-search-only-phone.webp" width="400"> |
 | no-model-settings-models-desktop | <img src="../main/no-model-settings-models-desktop.webp" width="400"> | <img src="no-model-settings-models-desktop.webp" width="400"> |
