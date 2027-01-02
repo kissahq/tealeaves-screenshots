@@ -121,6 +121,22 @@
 | narrow | and it saves as it is pressed | yes |
 | narrow | they are kept again | yes |
 | narrow | none was in an address | yes |
+| desktop | a quick model's answer comes with the page | yes |
+| desktop | nothing is listed twice | yes |
+| desktop | a slow one doesn't hold the page up, which says what it does | yes |
+| desktop | the words' own list is there | yes |
+| desktop | it is filled in below | yes |
+| desktop | nothing above it moves, nor the focus | yes |
+| desktop | and a screen reader is told how many | yes |
+| desktop | a reload brings it again | yes |
+| phone | a quick model's answer comes with the page | yes |
+| phone | nothing is listed twice | yes |
+| phone | a slow one doesn't hold the page up, which says what it does | yes |
+| phone | the words' own list is there | yes |
+| phone | it is filled in below | yes |
+| phone | nothing above it moves, nor the focus | yes |
+| phone | and a screen reader is told how many | yes |
+| phone | a reload brings it again | yes |
 | two tabs | after a Forget the open page shows none of them | yes |
 | two tabs | after the switch in another tab the open page shows none of them | yes |
 | two tabs | one removed in another tab is gone here | yes |
