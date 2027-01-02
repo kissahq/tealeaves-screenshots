@@ -1,6 +1,6 @@
-# pr-723 against main: 28 changed, 6 new, 0 gone
+# pr-723 against main: 26 changed, 6 new, 0 gone
 
-Main's pictures are of 5d8d20ab, and this run has main at 53bdc3ea: what changed on main in between is listed too.
+
 
 | Picture | Before | After |
 |---|---|---|
@@ -8,9 +8,7 @@ Main's pictures are of 5d8d20ab, and this run has main at 53bdc3ea: what changed
 | docs-privacy-dark-phone | <img src="../main/docs-privacy-dark-phone.webp" width="400"> | <img src="docs-privacy-dark-phone.webp" width="400"> |
 | docs-privacy-desktop | <img src="../main/docs-privacy-desktop.webp" width="400"> | <img src="docs-privacy-desktop.webp" width="400"> |
 | docs-privacy-phone | <img src="../main/docs-privacy-phone.webp" width="400"> | <img src="docs-privacy-phone.webp" width="400"> |
-| docs-versions-next-dark-desktop | <img src="../main/docs-versions-next-dark-desktop.webp" width="400"> | <img src="docs-versions-next-dark-desktop.webp" width="400"> |
 | docs-versions-next-desktop | <img src="../main/docs-versions-next-desktop.webp" width="400"> | <img src="docs-versions-next-desktop.webp" width="400"> |
-| docs-versions-release-desktop | <img src="../main/docs-versions-release-desktop.webp" width="400"> | <img src="docs-versions-release-desktop.webp" width="400"> |
 | no-model-settings-sharing-desktop | <img src="../main/no-model-settings-sharing-desktop.webp" width="400"> | <img src="no-model-settings-sharing-desktop.webp" width="400"> |
 | settings-checks-details-desktop | <img src="../main/settings-checks-details-desktop.webp" width="400"> | <img src="settings-checks-details-desktop.webp" width="400"> |
 | settings-checks-details-phone | <img src="../main/settings-checks-details-phone.webp" width="400"> | <img src="settings-checks-details-phone.webp" width="400"> |
