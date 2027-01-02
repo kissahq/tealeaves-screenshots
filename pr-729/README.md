@@ -1,10 +1,9 @@
-# pr-729 against main: 18 changed, 0 new, 0 gone
+# pr-729 against main: 17 changed, 0 new, 0 gone
 
 
 
 | Picture | Before | After |
 |---|---|---|
-| docs-versions-next-dark-desktop | <img src="../main/docs-versions-next-dark-desktop.webp" width="400"> | <img src="docs-versions-next-dark-desktop.webp" width="400"> |
 | no-model-settings-sharing-desktop | <img src="../main/no-model-settings-sharing-desktop.webp" width="400"> | <img src="no-model-settings-sharing-desktop.webp" width="400"> |
 | settings-checks-details-desktop | <img src="../main/settings-checks-details-desktop.webp" width="400"> | <img src="settings-checks-details-desktop.webp" width="400"> |
 | settings-checks-details-phone | <img src="../main/settings-checks-details-phone.webp" width="400"> | <img src="settings-checks-details-phone.webp" width="400"> |
