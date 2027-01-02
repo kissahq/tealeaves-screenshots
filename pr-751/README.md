@@ -1,4 +1,4 @@
-# pr-751 against main: 43 changed, 14 new, 0 gone
+# pr-751 against main: 45 changed, 14 new, 0 gone
 
 
 
@@ -6,7 +6,7 @@
 |---|---|---|
 | demo-settings-models-desktop | <img src="../main/demo-settings-models-desktop.webp" width="400"> | <img src="demo-settings-models-desktop.webp" width="400"> |
 | demo-settings-models-phone | <img src="../main/demo-settings-models-phone.webp" width="400"> | <img src="demo-settings-models-phone.webp" width="400"> |
-| docs-home-desktop | <img src="../main/docs-home-desktop.webp" width="400"> | <img src="docs-home-desktop.webp" width="400"> |
+| motion-fold-dark-phone | <img src="../main/motion-fold-dark-phone.webp" width="400"> | <img src="motion-fold-dark-phone.webp" width="400"> |
 | no-model-models-search-only-desktop | <img src="../main/no-model-models-search-only-desktop.webp" width="400"> | <img src="no-model-models-search-only-desktop.webp" width="400"> |
 | no-model-models-search-only-phone | <img src="../main/no-model-models-search-only-phone.webp" width="400"> | <img src="no-model-models-search-only-phone.webp" width="400"> |
 | no-model-settings-models-desktop | <img src="../main/no-model-settings-models-desktop.webp" width="400"> | <img src="no-model-settings-models-desktop.webp" width="400"> |
@@ -22,6 +22,8 @@
 | settings-models-downloading-phone | <img src="../main/settings-models-downloading-phone.webp" width="400"> | <img src="settings-models-downloading-phone.webp" width="400"> |
 | settings-models-large-text-desktop | <img src="../main/settings-models-large-text-desktop.webp" width="400"> | <img src="settings-models-large-text-desktop.webp" width="400"> |
 | settings-models-large-text-phone | <img src="../main/settings-models-large-text-phone.webp" width="400"> | <img src="settings-models-large-text-phone.webp" width="400"> |
+| settings-models-make-again-outside-desktop | <img src="../main/settings-models-make-again-outside-desktop.webp" width="400"> | <img src="settings-models-make-again-outside-desktop.webp" width="400"> |
+| settings-models-make-again-outside-phone | <img src="../main/settings-models-make-again-outside-phone.webp" width="400"> | <img src="settings-models-make-again-outside-phone.webp" width="400"> |
 | settings-models-missing-desktop | <img src="../main/settings-models-missing-desktop.webp" width="400"> | <img src="settings-models-missing-desktop.webp" width="400"> |
 | settings-models-missing-phone | <img src="../main/settings-models-missing-phone.webp" width="400"> | <img src="settings-models-missing-phone.webp" width="400"> |
 | settings-models-new-desktop | <img src="../main/settings-models-new-desktop.webp" width="400"> | <img src="settings-models-new-desktop.webp" width="400"> |
