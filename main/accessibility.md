@@ -918,6 +918,17 @@
 | settings-privacy-level | page numbers are as wide as their list | yes |
 | settings-privacy-level | every table has a name | yes |
 | settings-privacy-level | Tab reaches every control, each with a ring and in view | yes |
+| settings-sharing-as-written | axe finds nothing, in light and dark, on a desktop and a phone | yes |
+| settings-sharing-as-written | nothing is wider than the screen, from 320 px | yes |
+| settings-sharing-as-written | nor with a font a tenth wider | yes |
+| settings-sharing-as-written | nor on a phone with text at 150 and 200% | yes |
+| settings-sharing-as-written | nor beside the menu on a wide screen | yes |
+| settings-sharing-as-written | where no text is crushed beside something | yes |
+| settings-sharing-as-written | where all text grows with it | yes |
+| settings-sharing-as-written | and a tag on two lines can be read | yes |
+| settings-sharing-as-written | page numbers are as wide as their list | yes |
+| settings-sharing-as-written | every table has a name | yes |
+| settings-sharing-as-written | Tab reaches every control, each with a ring and in view | yes |
 | settings-sharing-own-decision | axe finds nothing, in light and dark, on a desktop and a phone | yes |
 | settings-sharing-own-decision | nothing is wider than the screen, from 320 px | yes |
 | settings-sharing-own-decision | nor with a font a tenth wider | yes |
@@ -2330,6 +2341,17 @@
 | settings-sharing-outside | page numbers are as wide as their list | yes |
 | settings-sharing-outside | every table has a name | yes |
 | settings-sharing-outside | Tab reaches every control, each with a ring and in view | yes |
+| settings-as-written | axe finds nothing, in light and dark, on a desktop and a phone | yes |
+| settings-as-written | nothing is wider than the screen, from 320 px | yes |
+| settings-as-written | nor with a font a tenth wider | yes |
+| settings-as-written | nor on a phone with text at 150 and 200% | yes |
+| settings-as-written | nor beside the menu on a wide screen | yes |
+| settings-as-written | where no text is crushed beside something | yes |
+| settings-as-written | where all text grows with it | yes |
+| settings-as-written | and a tag on two lines can be read | yes |
+| settings-as-written | page numbers are as wide as their list | yes |
+| settings-as-written | every table has a name | yes |
+| settings-as-written | Tab reaches every control, each with a ring and in view | yes |
 | settings-privacy-level-env | axe finds nothing, in light and dark, on a desktop and a phone | yes |
 | settings-privacy-level-env | nothing is wider than the screen, from 320 px | yes |
 | settings-privacy-level-env | nor with a font a tenth wider | yes |
